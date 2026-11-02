@@ -1,0 +1,3 @@
+"0","ris_out <- write_refs(CTD_deduplicated,"
+"0","           format= ""bib"","
+"0","           file = T) # to export a file, otherwise it prints a character"
