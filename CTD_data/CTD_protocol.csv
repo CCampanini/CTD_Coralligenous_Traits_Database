@@ -1,0 +1,34 @@
+protocolID;protocol;protocolDescription
+0;No method;
+1;Ruler measurement;The use of a ruler.
+2;Not specified;
+3;Depth gauge;Diving depth gauge measurement.
+4;Protected area website / report;Search online to verify the protection status
+5;Observation field;Direct observation in the field.
+6;Image analysis;Typically revolves around opening an image analysis software, such as ImageJ or Photoshop, setting a scale, and using geometrical tools to measure linear dimensions, outlines, counts or areas.
+7;Observation in aquaria;
+8;Box-counting method;involves laying a square mesh grid of various sizes (r), over the gorgonian image (fractal) to count how many boxes (N) are required to cover it completely
+9;Image analysis on consecutive years;Images were digitized to measure growth between every consecutive year that the corals were imaged
+10;Calculated from distance/length and depth variation;
+11;Gut content analysis;
+12;Examination of collected specimens;
+13;Dissection ;
+14;In situ temperature recording (instrument not specified);
+15;Micrometer;
+16;Measures of colony size on substrata of known age;By obtaining measures of colony size on susbtrata of known age it is possible to calculate the age of individual/colony
+17;Estimated from measured size and estimated age;
+18;Repeated size measurements in the field;Reapeted measure of size (typically using a tape, ruler..)
+19;Estimated from known values of size and growth rate;
+20;Microscopy;Observations or measurement made with a microscope
+21;Observation field + image analysis;
+22;Age estimation derived from colony height according to a height-age equation;
+23;Growth rings count at the microscope and conversion to age using a  trunk diameter-age equation;
+24;Biomass estimation derived from colony height according to a biomass-height equation;
+25;Specimen analysis;
+26;CT tomography;
+27;Stable isotope analysis;
+28;Chromatography;
+29;Histology;
+30;Radiocarbon dating;
+31;Caliper measurement;
+32;Scale;

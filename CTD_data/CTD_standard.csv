@@ -1,0 +1,36 @@
+standard_id;standard;unit;standardDescription
+0;No standard;No unit;
+1;Size;cm;
+2;Depth;m;
+3;Year;Gregorian calendar;
+4;ISO 8601;yyyy-mm-dd;
+5;Colony height ;cm;
+6;Colony width;cm;
+7;Projected side area;cm^2;The projected area when seen from the side, perpendicular to the main growth direction of the colony 
+8;Basal diameter;mm;
+9;Fractal dimension (ratio);x:y;A geometrical index of colony complexity based measures of the change in rugosity with changing scale of measurement
+10;Biomass;g;
+11;Extension rate;cm yr^-1;
+12;Percentage;%;
+13;Size;?m;
+14;Celsius;°C;
+15;Period ;dd/mm-dd/mm;
+17;Body length;cm;
+18;Speed;cm min^-1;
+19;Time;year;
+20;Distance;m;
+21;Mature gonads per polyp;No unit;
+22;Year (age);year;
+23;Duration ;Months;
+24;Females / males;No unit;
+25;Dry weight ;g;
+26;Protein deposition in nanomoles per day;nmol mg_protein^-1 d^-1;
+27;Duration ;Days;
+28;Isotopic ratio;parts per thousand (‰);
+29;Duration ;hours;
+30;Growth rate in area ;cm^2 year^-1;
+31;Radial growth rate;mm year^-1;
+32;Colony area;cm^2;
+33;Diameter;cm;
+34;Wet weight;g;
+35;The number of eggs (oocytes) in a polyp.;No unit;

@@ -1,0 +1,1124 @@
+observationID;access;contributorID;scientificName;taxonID;originalTaxonNameInResource;originalAphiaID;location_id;location;latitude;longitude;location_conf_type_id;location_confidence;resourceID;secondaryResourceID;habitat;observationNotes
+51;0;1;Paramuricea clavata;1;Paramuricea clavata;125387;32;Maledetti shoal R2, Ligurian Sea, Italy ;44.2275;8.4436;5;<1 km;3;;;
+52;0;1;Paramuricea clavata;1;Paramuricea clavata;125387;33;Maledetti shoal R3, Ligurian Sea, Italy ;44.228;8.4458;5;<1 km;3;;;
+53;0;1;Paramuricea clavata;1;Paramuricea clavata;125387;34;Maledetti shoal R4, Ligurian Sea, Italy ;44.2232;8.4356;5;<1 km;3;;;
+54;0;1;Corallium rubrum;6;Corallium rubrum;125416;35;Maledetti shoal R5, Ligurian Sea, Italy ;44.2249;8.4376;5;<1 km;3;;;
+55;0;1;Paramuricea clavata;1;Paramuricea clavata;125387;36;Maledetti shoal R6, Ligurian Sea, Italy ;44.2268;8.4419;5;<1 km;3;;;
+64;0;1;Adeonella spp.;10;Adeonella sp.;110815;39;Cala piccola, Argentario, Tuscany, Italy;42.4053;11.0561;6;Exact coordinates;5;;;Aggregated for genus - Site-specific value not explicited in original text, but provided from the author upon request
+65;0;1;Adeonella spp.;10;Adeonella sp.;110815;40;Asinara Island, Sardinia, Italy;41.134;8.29106;6;Exact coordinates;5;;;Aggregated for genus - Site-specific value not explicited in original text, but provided from the author upon request
+66;0;1;Adeonella spp.;10;Adeonella sp.;110815;41;Capraia, Tuscan Archipelago, Italy;43.0144;9.86828;6;Exact coordinates;5;;;Aggregated for genus - Site-specific value not explicited in original text, but provided from the author upon request
+67;0;1;Adeonella spp.;10;Adeonella sp.;110815;42;Isola Rossa, Costa Paradiso, NW Sardinia, Italy;41.1867;8.95867;6;Exact coordinates;5;;;Aggregated for genus - Site-specific value not explicited in original text, but provided from the author upon request
+68;0;1;Adeonella spp.;10;Adeonella sp.;110815;43;lo Scoglietto, Elba Island, Tuscan Archipelago, Italy;42.8299;10.3321;6;Exact coordinates;5;;;Aggregated for genus - Site-specific value not explicited in original text, but provided from the author upon request
+69;0;1;Adeonella spp.;10;Adeonella sp.;110815;44;Punta Gabbianara, Giglio Island, Tuscan Archipelago, Italy;42.367;10.93;6;Exact coordinates;5;;;Aggregated for genus - Site-specific value not explicited in original text, but provided from the author upon request
+70;0;1;Adeonella spp.;10;Adeonella sp.;110815;45;Gorgona Scalo, Gorgona Island, Tuscan Archipelago, Italy;43.4289;9.91068;6;Exact coordinates;5;;;Aggregated for genus - Site-specific value not explicited in original text, but provided from the author upon request
+71;0;1;Adeonella spp.;10;Adeonella sp.;110815;46;Livorno, Tuscany, Tyrrhenian Sea, Italy;43.4211;10.2893;6;Exact coordinates;5;;;Aggregated for genus - Site-specific value not explicited in original text, but provided from the author upon request
+72;0;1;Adeonella spp.;10;Adeonella sp.;110815;47;Montecristo Island, Tuscan Archipelago, Italy;42.3086;10.3513;6;Exact coordinates;5;;;Aggregated for genus - Site-specific value not explicited in original text, but provided from the author upon request
+73;0;1;Adeonella spp.;10;Adeonella sp.;110815;48;Scoglio del Catalano, Oristano, Sardinia, Italy;39.8833;8.27684;6;Exact coordinates;5;;;Aggregated for genus - Site-specific value not explicited in original text, but provided from the author upon request
+74;0;1;Adeonella spp.;10;Adeonella sp.;110815;49;Piombino, Tuscany, Tyrrhenian Sea, Italy;43.0289;10.4839;6;Exact coordinates;5;;;Aggregated for genus - Site-specific value not explicited in original text, but provided from the author upon request
+75;0;1;Adeonella spp.;10;Adeonella sp.;110815;50;Ponza Island, Pontine Islands, Tyrrhenian Sea, Italy;40.8578;12.9405;6;Exact coordinates;5;;;Aggregated for genus - Site-specific value not explicited in original text, but provided from the author upon request
+76;0;1;Adeonella spp.;10;Adeonella sp.;110815;51;Villasimius, Sardinia, Tyrrhenian Sea, Italy;39.0741;9.38202;6;Exact coordinates;5;;;Aggregated for genus - Site-specific value not explicited in original text, but provided from the author upon request
+78;0;1;Caulerpa cylindracea;16;Caulerpa cylindracea;660621;53;Egadi Islands Marine Protected Area, Italy;37.9724;12.1991;2;> 10 km;9;;;
+79;0;1;Myriapora truncata;11;Myriapora truncata;111435;39;Cala piccola, Argentario, Tuscany, Italy;42.4053;11.0561;6;Exact coordinates;5;;;Site-specific value not explicited in original text, but provided from the author upon request
+80;0;1;Lophocladia trichoclados;20;Lophocladia lallemandii;144835;55;Lachea Island, Marine Protected Area Isole Ciclopi, Sicily, Italy;37.5613;15.1515;6;Exact coordinates;11;;;
+1116;0;1;Lophocladia trichoclados;20;Lophocladia lallemandii;144835;0;Global estimate;;;NA;;11;;;
+81;0;1;Antithamnion amphigeneum;17;Antithamnion amphigeneum;494896;55;Lachea Island, Marine Protected Area Isole Ciclopi, Sicily, Italy;37.5613;15.1515;6;Exact coordinates;11;;;
+1117;0;1;Antithamnion amphigeneum;17;Antithamnion amphigeneum;494896;0;Global estimate;;;NA;;11;;;
+82;0;1;Asparagopsis armata;18;Asparagopsis armata;144438;55;Lachea Island, Marine Protected Area Isole Ciclopi, Sicily, Italy;37.5613;15.1515;6;Exact coordinates;11;;;
+1118;0;1;Asparagopsis armata;18;Asparagopsis armata;144438;0;Global estimate;;;NA;;11;;;
+83;0;1;Caulerpa cylindracea;16;Caulerpa cylindracea;660621;55;Lachea Island, Marine Protected Area Isole Ciclopi, Sicily, Italy;37.5613;15.1515;6;Exact coordinates;11;;;
+1119;0;1;Caulerpa cylindracea;16;Caulerpa cylindracea;660621;0;Global estimate;;;NA;;11;;;
+84;0;1;Bonnemaisonia hamifera;19;Bonnemaisonia hamifera;144442;55;Lachea Island, Marine Protected Area Isole Ciclopi, Sicily, Italy;37.5613;15.1515;6;Exact coordinates;11;;;
+1120;0;1;Bonnemaisonia hamifera;19;Bonnemaisonia hamifera;144442;0;Global estimate;;;NA;;11;;;
+99;0;1;Obelia bidentata;33;Obelia bidentata;117385;57;Punta del Faro, Portofino Promontory, Ligurian Sea, Italy;44.2987;9.219;5;<1 km;13;;;
+1121;0;1;Obelia dichotoma;34;Obelia dichotoma;117386;57;Punta del Faro, Portofino Promontory, Ligurian Sea, Italy;44.2987;9.219;5;<1 km;13;;;
+138;0;1;Myriapora truncata;11;Myriapora truncata;111435;40;Asinara Island, Sardinia, Italy;41.134;8.29106;6;Exact coordinates;5;;;Site-specific value not explicited in original text, but provided from the author upon request
+139;0;1;Myriapora truncata;11;Myriapora truncata;111435;41;Capraia, Tuscan Archipelago, Italy;43.0144;9.86828;6;Exact coordinates;5;;;Site-specific value not explicited in original text, but provided from the author upon request
+140;0;1;Myriapora truncata;11;Myriapora truncata;111435;42;Isola Rossa, Costa Paradiso, NW Sardinia, Italy;41.1867;8.95867;6;Exact coordinates;5;;;Site-specific value not explicited in original text, but provided from the author upon request
+141;0;1;Myriapora truncata;11;Myriapora truncata;111435;43;lo Scoglietto, Elba Island, Tuscan Archipelago, Italy;42.8299;10.3321;6;Exact coordinates;5;;;Site-specific value not explicited in original text, but provided from the author upon request
+142;0;1;Myriapora truncata;11;Myriapora truncata;111435;44;Punta Gabbianara, Giglio Island, Tuscan Archipelago, Italy;42.367;10.93;6;Exact coordinates;5;;;Site-specific value not explicited in original text, but provided from the author upon request
+143;0;1;Myriapora truncata;11;Myriapora truncata;111435;45;Gorgona Scalo, Gorgona Island, Tuscan Archipelago, Italy;43.4289;9.91068;6;Exact coordinates;5;;;Site-specific value not explicited in original text, but provided from the author upon request
+144;0;1;Myriapora truncata;11;Myriapora truncata;111435;46;Livorno, Tuscany, Tyrrhenian Sea, Italy;43.4211;10.2893;6;Exact coordinates;5;;;Site-specific value not explicited in original text, but provided from the author upon request
+145;0;1;Myriapora truncata;11;Myriapora truncata;111435;47;Montecristo Island, Tuscan Archipelago, Italy;42.3086;10.3513;6;Exact coordinates;5;;;Site-specific value not explicited in original text, but provided from the author upon request
+146;0;1;Myriapora truncata;11;Myriapora truncata;111435;48;Scoglio del Catalano, Oristano, Sardinia, Italy;39.8833;8.27684;6;Exact coordinates;5;;;Site-specific value not explicited in original text, but provided from the author upon request
+147;0;1;Myriapora truncata;11;Myriapora truncata;111435;49;Piombino, Tuscany, Tyrrhenian Sea, Italy;43.0289;10.4839;6;Exact coordinates;5;;;Site-specific value not explicited in original text, but provided from the author upon request
+148;0;1;Myriapora truncata;11;Myriapora truncata;111435;50;Ponza Island, Pontine Islands, Tyrrhenian Sea, Italy;40.8578;12.9405;6;Exact coordinates;5;;;Site-specific value not explicited in original text, but provided from the author upon request
+149;0;1;Myriapora truncata;11;Myriapora truncata;111435;51;Villasimius, Sardinia, Tyrrhenian Sea, Italy;39.0741;9.38202;6;Exact coordinates;5;;;Site-specific value not explicited in original text, but provided from the author upon request
+150;0;1;Pentapora fascialis;12;Pentapora fascialis;111082;39;Cala piccola, Argentario, Tuscany, Italy;42.4053;11.0561;6;Exact coordinates;5;;;Site-specific value not explicited in original text, but provided from the author upon request
+151;0;1;Pentapora fascialis;12;Pentapora fascialis;111082;40;Asinara Island, Sardinia, Italy;41.134;8.29106;6;Exact coordinates;5;;;Site-specific value not explicited in original text, but provided from the author upon request
+152;0;1;Pentapora fascialis;12;Pentapora fascialis;111082;44;Punta Gabbianara, Giglio Island, Tuscan Archipelago, Italy;42.367;10.93;6;Exact coordinates;5;;;Site-specific value not explicited in original text, but provided from the author upon request
+153;0;1;Pentapora fascialis;12;Pentapora fascialis;111082;45;Gorgona Scalo, Gorgona Island, Tuscan Archipelago, Italy;43.4289;9.91068;6;Exact coordinates;5;;;Site-specific value not explicited in original text, but provided from the author upon request
+154;0;1;Pentapora fascialis;12;Pentapora fascialis;111082;46;Livorno, Tuscany, Tyrrhenian Sea, Italy;43.4211;10.2893;6;Exact coordinates;5;;;Site-specific value not explicited in original text, but provided from the author upon request
+155;0;1;Pentapora fascialis;12;Pentapora fascialis;111082;47;Montecristo Island, Tuscan Archipelago, Italy;42.3086;10.3513;6;Exact coordinates;5;;;Site-specific value not explicited in original text, but provided from the author upon request
+156;0;1;Pentapora fascialis;12;Pentapora fascialis;111082;48;Scoglio del Catalano, Oristano, Sardinia, Italy;39.8833;8.27684;6;Exact coordinates;5;;;Site-specific value not explicited in original text, but provided from the author upon request
+157;0;1;Pentapora fascialis;12;Pentapora fascialis;111082;49;Piombino, Tuscany, Tyrrhenian Sea, Italy;43.0289;10.4839;6;Exact coordinates;5;;;Site-specific value not explicited in original text, but provided from the author upon request
+158;0;1;Pentapora fascialis;12;Pentapora fascialis;111082;50;Ponza Island, Pontine Islands, Tyrrhenian Sea, Italy;40.8578;12.9405;6;Exact coordinates;5;;;Site-specific value not explicited in original text, but provided from the author upon request
+159;0;1;Pentapora fascialis;12;Pentapora fascialis;111082;51;Villasimius, Sardinia, Tyrrhenian Sea, Italy;39.0741;9.38202;6;Exact coordinates;5;;;Site-specific value not explicited in original text, but provided from the author upon request
+160;0;1;Reteporella spp.;14;Reteporella sp.;110956;39;Cala piccola, Argentario, Tuscany, Italy;42.4053;11.0561;6;Exact coordinates;5;;;Aggregated for genus - Site-specific value not explicited in original text, but provided from the author upon request
+161;0;1;Reteporella spp.;14;Reteporella sp.;110956;40;Asinara Island, Sardinia, Italy;41.134;8.29106;6;Exact coordinates;5;;;Aggregated for genus - Site-specific value not explicited in original text, but provided from the author upon request
+162;0;1;Reteporella spp.;14;Reteporella sp.;110956;41;Capraia, Tuscan Archipelago, Italy;43.0144;9.86828;6;Exact coordinates;5;;;Aggregated for genus - Site-specific value not explicited in original text, but provided from the author upon request
+163;0;1;Reteporella spp.;14;Reteporella sp.;110956;42;Isola Rossa, Costa Paradiso, NW Sardinia, Italy;41.1867;8.95867;6;Exact coordinates;5;;;Aggregated for genus - Site-specific value not explicited in original text, but provided from the author upon request
+164;0;1;Reteporella spp.;14;Reteporella sp.;110956;43;lo Scoglietto, Elba Island, Tuscan Archipelago, Italy;42.8299;10.3321;6;Exact coordinates;5;;;Aggregated for genus - Site-specific value not explicited in original text, but provided from the author upon request
+165;0;1;Reteporella spp.;14;Reteporella sp.;110956;44;Punta Gabbianara, Giglio Island, Tuscan Archipelago, Italy;42.367;10.93;6;Exact coordinates;5;;;Aggregated for genus - Site-specific value not explicited in original text, but provided from the author upon request
+166;0;1;Reteporella spp.;14;Reteporella sp.;110956;45;Gorgona Scalo, Gorgona Island, Tuscan Archipelago, Italy;43.4289;9.91068;6;Exact coordinates;5;;;Aggregated for genus - Site-specific value not explicited in original text, but provided from the author upon request
+167;0;1;Reteporella spp.;14;Reteporella sp.;110956;46;Livorno, Tuscany, Tyrrhenian Sea, Italy;43.4211;10.2893;6;Exact coordinates;5;;;Aggregated for genus - Site-specific value not explicited in original text, but provided from the author upon request
+168;0;1;Reteporella spp.;14;Reteporella sp.;110956;47;Montecristo Island, Tuscan Archipelago, Italy;42.3086;10.3513;6;Exact coordinates;5;;;Aggregated for genus - Site-specific value not explicited in original text, but provided from the author upon request
+169;0;1;Reteporella spp.;14;Reteporella sp.;110956;48;Scoglio del Catalano, Oristano, Sardinia, Italy;39.8833;8.27684;6;Exact coordinates;5;;;Aggregated for genus - Site-specific value not explicited in original text, but provided from the author upon request
+170;0;1;Reteporella spp.;14;Reteporella sp.;110956;49;Piombino, Tuscany, Tyrrhenian Sea, Italy;43.0289;10.4839;6;Exact coordinates;5;;;Aggregated for genus - Site-specific value not explicited in original text, but provided from the author upon request
+171;0;1;Reteporella spp.;14;Reteporella sp.;110956;50;Ponza Island, Pontine Islands, Tyrrhenian Sea, Italy;40.8578;12.9405;6;Exact coordinates;5;;;Aggregated for genus - Site-specific value not explicited in original text, but provided from the author upon request
+172;0;1;Reteporella spp.;14;Reteporella sp.;110956;51;Villasimius, Sardinia, Tyrrhenian Sea, Italy;39.0741;9.38202;6;Exact coordinates;5;;;Aggregated for genus - Site-specific value not explicited in original text, but provided from the author upon request
+173;0;1;Smittina cervicornis;74;Smittina cervicornis;111551;39;Cala piccola, Argentario, Tuscany, Italy;42.4053;11.0561;6;Exact coordinates;5;;;Site-specific value not explicited in original text, but provided from the author upon request
+174;0;1;Smittina cervicornis;74;Smittina cervicornis;111551;40;Asinara Island, Sardinia, Italy;41.134;8.29106;6;Exact coordinates;5;;;Site-specific value not explicited in original text, but provided from the author upon request
+175;0;1;Smittina cervicornis;74;Smittina cervicornis;111551;42;Isola Rossa, Costa Paradiso, NW Sardinia, Italy;41.1867;8.95867;6;Exact coordinates;5;;;Site-specific value not explicited in original text, but provided from the author upon request
+176;0;1;Smittina cervicornis;74;Smittina cervicornis;111551;43;lo Scoglietto, Elba Island, Tuscan Archipelago, Italy;42.8299;10.3321;6;Exact coordinates;5;;;Site-specific value not explicited in original text, but provided from the author upon request
+177;0;1;Smittina cervicornis;74;Smittina cervicornis;111551;44;Punta Gabbianara, Giglio Island, Tuscan Archipelago, Italy;42.367;10.93;6;Exact coordinates;5;;;Site-specific value not explicited in original text, but provided from the author upon request
+178;0;1;Smittina cervicornis;74;Smittina cervicornis;111551;45;Gorgona Scalo, Gorgona Island, Tuscan Archipelago, Italy;43.4289;9.91068;6;Exact coordinates;5;;;Site-specific value not explicited in original text, but provided from the author upon request
+179;0;1;Smittina cervicornis;74;Smittina cervicornis;111551;46;Livorno, Tuscany, Tyrrhenian Sea, Italy;43.4211;10.2893;6;Exact coordinates;5;;;Site-specific value not explicited in original text, but provided from the author upon request
+180;0;1;Smittina cervicornis;74;Smittina cervicornis;111551;47;Montecristo Island, Tuscan Archipelago, Italy;42.3086;10.3513;6;Exact coordinates;5;;;Site-specific value not explicited in original text, but provided from the author upon request
+181;0;1;Smittina cervicornis;74;Smittina cervicornis;111551;48;Scoglio del Catalano, Oristano, Sardinia, Italy;39.8833;8.27684;6;Exact coordinates;5;;;Site-specific value not explicited in original text, but provided from the author upon request
+182;0;1;Smittina cervicornis;74;Smittina cervicornis;111551;49;Piombino, Tuscany, Tyrrhenian Sea, Italy;43.0289;10.4839;6;Exact coordinates;5;;;Site-specific value not explicited in original text, but provided from the author upon request
+183;0;1;Smittina cervicornis;74;Smittina cervicornis;111551;50;Ponza Island, Pontine Islands, Tyrrhenian Sea, Italy;40.8578;12.9405;6;Exact coordinates;5;;;Site-specific value not explicited in original text, but provided from the author upon request
+184;0;1;Smittina cervicornis;74;Smittina cervicornis;111551;51;Villasimius, Sardinia, Tyrrhenian Sea, Italy;39.0741;9.38202;6;Exact coordinates;5;;;Site-specific value not explicited in original text, but provided from the author upon request
+1122;0;1;Neogoniolithon hauckii;306;Neogoniolithon hauckii;1872880;143;Illa Grossa Bay, Columbretes Island, Spain;39.897083;0.6869;6;Exact coordinates;130;;;(39°53.825?N, 0°41.214?E)
+1123;0;1;Neogoniolithon hauckii;306;Neogoniolithon hauckii;1872880;143;Illa Grossa Bay, Columbretes Island, Spain;39.897083;0.6869;6;Exact coordinates;130;;;(39°53.825?N, 0°41.214?E)
+1124;0;1;Neogoniolithon hauckii;306;Neogoniolithon hauckii;1872880;143;Illa Grossa Bay, Columbretes Island, Spain;39.897083;0.6869;6;Exact coordinates;130;;;(39°53.825?N, 0°41.214?E)
+1125;0;1;Neogoniolithon hauckii;306;Neogoniolithon hauckii;1872880;143;Illa Grossa Bay, Columbretes Island, Spain;39.897083;0.6869;6;Exact coordinates;130;;;(39°53.825?N, 0°41.214?E)
+195;0;1;Neogoniolithon hauckii;306;Neogoniolithon mamillosum;145195;0;Global estimate;;;NA;;127;130;;
+201;0;1;Eunicella singularis;2;Eunicella singularis;125365;58;Harbour of Port Vendres, Port Vendres, NW Med, France;42.5213;3.1146;5;<1 km;17;;NS;
+1126;0;1;Dysidea;136;Dysidea sp. ;131745;0;Global estimate;;;NA;;20;;;
+295;0;1;Dysidea avara;203;Dysidea avara;132321;0;Global estimate;;;NA;;20;;;
+330;0;4;Eunicella verrucosa;5;Eunicella verrucosa;125366;76;Tavolara-Punta Coda Cavallo;40.8932;9.7132;5;<1 km;28;;;From original text Tavolara-Punta Coda Cavallo N25
+331;0;4;Eunicella verrucosa;5;Eunicella verrucosa;125366;76;Tavolara-Punta Coda Cavallo;40.8932;9.7132;5;<1 km;28;;;From original text Tavolara-Punta Coda Cavallo N27
+332;0;4;Eunicella verrucosa;5;Eunicella verrucosa;125366;76;Tavolara-Punta Coda Cavallo;40.8932;9.7132;5;<1 km;28;;;From original text Tavolara-Punta Coda Cavallo N28
+333;0;4;Eunicella verrucosa;5;Eunicella verrucosa;125366;76;Tavolara-Punta Coda Cavallo;40.8932;9.7132;5;<1 km;28;;;From original text Tavolara-Punta Coda Cavallo N29
+334;0;4;Eunicella verrucosa;5;Eunicella verrucosa;125366;76;Tavolara-Punta Coda Cavallo;40.8932;9.7132;5;<1 km;28;;;From original text Tavolara-Punta Coda Cavallo N30
+335;0;4;Eunicella verrucosa;5;Eunicella verrucosa;125366;76;Tavolara-Punta Coda Cavallo;40.8932;9.7132;5;<1 km;28;;;From original text Tavolara-Punta Coda Cavallo N32
+336;0;4;Eunicella verrucosa;5;Eunicella verrucosa;125366;76;Tavolara-Punta Coda Cavallo;40.8932;9.7132;5;<1 km;28;;;From original text Tavolara-Punta Coda Cavallo N33
+337;0;4;Eunicella verrucosa;5;Eunicella verrucosa;125366;76;Tavolara-Punta Coda Cavallo;40.8932;9.7132;5;<1 km;28;;;From original text Tavolara-Punta Coda Cavallo N34
+338;0;4;Eunicella verrucosa;5;Eunicella verrucosa;125366;76;Tavolara-Punta Coda Cavallo;40.8932;9.7132;5;<1 km;28;;;From original text Tavolara-Punta Coda Cavallo N37
+339;0;4;Eunicella verrucosa;5;Eunicella verrucosa;125366;76;Tavolara-Punta Coda Cavallo;40.8932;9.7132;5;<1 km;28;;;From original text Tavolara-Punta Coda Cavallo N73
+340;0;4;Eunicella verrucosa;5;Eunicella verrucosa;125366;76;Tavolara-Punta Coda Cavallo;40.8932;9.7132;5;<1 km;28;;;From original text Tavolara-Punta Coda Cavallo N74
+341;0;4;Eunicella verrucosa;5;Eunicella verrucosa;125366;76;Tavolara-Punta Coda Cavallo;40.8932;9.7132;5;<1 km;28;;;From original text Tavolara-Punta Coda Cavallo N75
+342;0;4;Eunicella verrucosa;5;Eunicella verrucosa;125366;76;Tavolara-Punta Coda Cavallo;40.8932;9.7132;5;<1 km;28;;;From original text Tavolara-Punta Coda Cavallo N83
+343;0;4;Eunicella verrucosa;5;Eunicella verrucosa;125366;76;Tavolara-Punta Coda Cavallo;40.8932;9.7132;5;<1 km;28;;;From original text Tavolara-Punta Coda Cavallo N95
+344;0;4;Eunicella verrucosa;5;Eunicella verrucosa;125366;76;Tavolara-Punta Coda Cavallo;40.8932;9.7132;5;<1 km;28;;;From original text Tavolara-Punta Coda Cavallo N99
+345;0;4;Eunicella verrucosa;5;Eunicella verrucosa;125366;76;Tavolara-Punta Coda Cavallo;40.8932;9.7132;5;<1 km;28;;;From original text Tavolara-Punta Coda Cavallo N100
+346;0;4;Eunicella verrucosa;5;Eunicella verrucosa;125366;76;Tavolara-Punta Coda Cavallo;40.8932;9.7132;5;<1 km;28;;;From original text Tavolara-Punta Coda Cavallo N101
+347;0;4;Eunicella verrucosa;5;Eunicella verrucosa;125366;76;Tavolara-Punta Coda Cavallo;40.8932;9.7132;5;<1 km;28;;;From original text Tavolara-Punta Coda Cavallo N102
+348;0;4;Eunicella verrucosa;5;Eunicella verrucosa;125366;76;Tavolara-Punta Coda Cavallo;40.8932;9.7132;5;<1 km;28;;;From original text Tavolara-Punta Coda Cavallo N118
+349;0;4;Eunicella verrucosa;5;Eunicella verrucosa;125366;76;Tavolara-Punta Coda Cavallo;40.8932;9.7132;5;<1 km;28;;;From original text Tavolara-Punta Coda Cavallo N119
+350;0;4;Eunicella verrucosa;5;Eunicella verrucosa;125366;76;Tavolara-Punta Coda Cavallo;40.8932;9.7132;5;<1 km;28;;;From original text Tavolara-Punta Coda Cavallo N120
+351;0;4;Eunicella verrucosa;5;Eunicella verrucosa;125366;76;Tavolara-Punta Coda Cavallo;40.8932;9.7132;5;<1 km;28;;;From original text Tavolara-Punta Coda Cavallo N140
+352;0;4;Eunicella verrucosa;5;Eunicella verrucosa;125366;76;Tavolara-Punta Coda Cavallo;40.8932;9.7132;5;<1 km;28;;;From original text Tavolara-Punta Coda Cavallo N148
+353;0;4;Eunicella verrucosa;5;Eunicella verrucosa;125366;76;Tavolara-Punta Coda Cavallo;40.8932;9.7132;5;<1 km;28;;;From original text Tavolara-Punta Coda Cavallo N150
+354;0;4;Eunicella verrucosa;5;Eunicella verrucosa;125366;76;Tavolara-Punta Coda Cavallo;40.8932;9.7132;5;<1 km;28;;;From original text Tavolara-Punta Coda Cavallo N151
+355;0;4;Eunicella verrucosa;5;Eunicella verrucosa;125366;76;Tavolara-Punta Coda Cavallo;40.8932;9.7132;5;<1 km;28;;;From original text Tavolara-Punta Coda Cavallo N159
+356;0;4;Eunicella verrucosa;5;Eunicella verrucosa;125366;76;Tavolara-Punta Coda Cavallo;40.8932;9.7132;5;<1 km;28;;;From original text Tavolara-Punta Coda Cavallo N160
+357;0;4;Eunicella verrucosa;5;Eunicella verrucosa;125366;76;Tavolara-Punta Coda Cavallo;40.8932;9.7132;5;<1 km;28;;;From original text Tavolara-Punta Coda Cavallo N165
+358;0;4;Eunicella verrucosa;5;Eunicella verrucosa;125366;76;Tavolara-Punta Coda Cavallo;40.8932;9.7132;5;<1 km;28;;;From original text Tavolara-Punta Coda Cavallo N171
+359;0;4;Eunicella verrucosa;5;Eunicella verrucosa;125366;76;Tavolara-Punta Coda Cavallo;40.8932;9.7132;5;<1 km;28;;;From original text Tavolara-Punta Coda Cavallo N180
+360;0;4;Eunicella verrucosa;5;Eunicella verrucosa;125366;76;Tavolara-Punta Coda Cavallo;40.8932;9.7132;5;<1 km;28;;;From original text Tavolara-Punta Coda Cavallo N182
+375;0;4;Balssia gasti;213;Balssia gasti;107609;76;Tavolara-Punta Coda Cavallo;40.8932;9.7132;5;<1 km;28;;;
+1127;0;4;Balssia gasti;213;Balssia gasti;107609;76;Tavolara-Punta Coda Cavallo;40.8932;9.7132;5;<1 km;30;;;
+1128;0;4;Balssia gasti;213;Balssia gasti;107609;76;Tavolara-Punta Coda Cavallo;40.8932;9.7132;5;<1 km;131;28;;
+388;0;4;Scalarispongia scalaris;219;Scalarispongia (Cacospongia) scalaris;ND;79;Riou Archipelago, Marseille, France;43.1777;5.3972;6;Exact coordinates;31;;;No record for said subgenus is found. Scalarispongia scalaris is the accepted name
+400;0;4;Gregariella semigranata;310;Gregariella semigranata;140453;81;Marzamemi village, Sicily;36.7277;15.1652;6;Exact coordinates;33;;;
+401;0;4;Axinella polypoides;181;Axinella polypoides;132487;0;Global estimate;;;NA;;34;;;
+432;0;4;Eurypon vescicularis;160;Eurypon vescicularis;133125;83;Santo Stefano Shoal;43.8361;7.9293;5;<1 km;35;;;Species is referred to as Eurypon vesciculare in original text
+490;0;4;Eurypon vescicularis;160;Eurypon vescicularis;133125;57;Punta del Faro, Portofino Promontory, Ligurian Sea, Italy;44.2987;9.219;5;<1 km;35;;;Species is referred to as Eurypon vesciculare in original text
+494;0;4;Phorbas tenacior;176;Phorbas tenacior;133693;57;Punta del Faro, Portofino Promontory, Ligurian Sea, Italy;44.2987;9.219;5;<1 km;35;;;
+509;0;4;Cliona schmidtii;96;Cliona schmidtii;134139;85;Punta Manara;44.2474;9.4052;5;<1 km;35;;;Species referred to as Cliona schmitdi in original text
+514;0;4;Eurypon vescicularis;160;Eurypon vescicularis;133125;85;Punta Manara;44.2474;9.4052;5;<1 km;35;;;Species is referred to as Eurypon vesciculare in original text
+543;0;4;Cliona schmidtii;96;Cliona schmidtii;134139;86;Porto Cesareo MPA, Ionian Sea;40.2132;17.8689;5;<1 km;36;;;Species referred to as Cliona schmitdi in original text
+683;0;4;Paramuricea clavata;1;Paramuricea clavata;125387;91;Palazzinu, Scandola MPA, Corsica;42.3794;8.5533;5;<1 km;38;;;
+688;0;4;Paramuricea clavata;1;Paramuricea clavata;125387;91;Palazzinu, Scandola MPA, Corsica;42.3794;8.5533;5;<1 km;38;;;
+759;0;4;Acar clathrata;245;Acar clathrata;236692;92;Aegadian Archipelago, NW of Levanzo;38.016;12.2403;5;<1 km;40;;wreck;
+760;0;4;Tetrarca tetragona;246;Arca tetragona;138789;92;Aegadian Archipelago, NW of Levanzo;38.016;12.2403;5;<1 km;NS;40;wreck;
+761;0;4;Asperarca nodulosa;247;Asperarca nodulosa;138791;92;Aegadian Archipelago, NW of Levanzo;38.016;12.2403;5;<1 km;40;;wreck;
+762;0;4;Asperarca nodulosa;247;Asperarca nodulosa;138791;92;Aegadian Archipelago, NW of Levanzo;38.016;12.2403;5;<1 km;40;;wreck;
+763;0;4;Asperarca secreta;248;Asperarca secreta;138792;92;Aegadian Archipelago, NW of Levanzo;38.016;12.2403;5;<1 km;NS;40;wreck;
+764;0;4;Chama gryphoides;249;Chama gryphoides;139119;92;Aegadian Archipelago, NW of Levanzo;38.016;12.2403;5;<1 km;NS;40;wreck;
+765;0;4;Pteria hirundo;61;Pteria hirundo;140891;92;Aegadian Archipelago, NW of Levanzo;38.016;12.2403;5;<1 km;NS;40;wreck;
+766;0;4;Striarca lactea;250;Striarca lactea;140571;92;Aegadian Archipelago, NW of Levanzo;38.016;12.2403;5;<1 km;NS;40;wreck;
+767;0;4;Striarca lactea;250;Striarca lactea;140571;92;Aegadian Archipelago, NW of Levanzo;38.016;12.2403;5;<1 km;NS;40;wreck;
+768;0;4;Bathyvermilia eliasoni;251;Bathyvermilia eliasoni;536656;92;Aegadian Archipelago, NW of Levanzo;38.016;12.2403;5;<1 km;NS;40;wreck;
+769;0;4;Filograna sp.;68;Filograna sp.;129563;92;Aegadian Archipelago, NW of Levanzo;38.016;12.2403;5;<1 km;NS;40;wreck;
+772;0;4;Filogranula annulata;252;Spirobranchus sp.;130990;92;Aegadian Archipelago, NW of Levanzo;38.016;12.2403;5;<1 km;NS;40;wreck;
+773;0;4;Filogranula calyculata;253;Cerithiopsis sp.;130991;92;Aegadian Archipelago, NW of Levanzo;38.016;12.2403;5;<1 km;NS;40;wreck;
+774;0;4;Filogranula gracilis;254;Cerithium sp.;130992;92;Aegadian Archipelago, NW of Levanzo;38.016;12.2403;5;<1 km;NS;40;wreck;
+775;0;4;Hyalopomatus marenzelleri;255;Chauvetia sp.;130995;92;Aegadian Archipelago, NW of Levanzo;38.016;12.2403;5;<1 km;NS;40;wreck;
+776;0;4;Janua heterostropha;256;Jujubinus sp.;884193;92;Aegadian Archipelago, NW of Levanzo;38.016;12.2403;5;<1 km;NS;40;wreck;
+778;0;4;Josephella marenzelleri;257;Adeonella sp.;131018;92;Aegadian Archipelago, NW of Levanzo;38.016;12.2403;5;<1 km;NS;40;wreck;
+780;0;4;Metavermilia multicristata;258;Metavermilia multicristata;131020;92;Aegadian Archipelago, NW of Levanzo;38.016;12.2403;5;<1 km;NS;40;wreck;
+782;0;4;Pileolaria militaris;260;Pileolaria militaris;131220;92;Aegadian Archipelago, NW of Levanzo;38.016;12.2403;5;<1 km;NS;40;wreck;
+783;0;4;Placostegus crystallinus;261;Placostegus crystallinus;131023;92;Aegadian Archipelago, NW of Levanzo;38.016;12.2403;5;<1 km;NS;40;wreck;
+784;0;4;Placostegus tridentatus;262;Placostegus tridentatus;131025;92;Aegadian Archipelago, NW of Levanzo;38.016;12.2403;5;<1 km;NS;40;wreck;
+785;0;4;Protula tubularia;263;Protula tubularia;131035;92;Aegadian Archipelago, NW of Levanzo;38.016;12.2403;5;<1 km;NS;40;wreck;
+786;0;4;Semivermilia agglutinata;264;Semivermilia agglutinata;131042;92;Aegadian Archipelago, NW of Levanzo;38.016;12.2403;5;<1 km;NS;40;wreck;
+788;0;4;Semivermilia crenata;265;Semivermilia crenata;131043;92;Aegadian Archipelago, NW of Levanzo;38.016;12.2403;5;<1 km;NS;40;wreck;
+789;0;4;Semivermilia cribrata;266;Semivermilia cribrata;131044;92;Aegadian Archipelago, NW of Levanzo;38.016;12.2403;5;<1 km;NS;40;wreck;
+790;0;4;Serpula cavernicola;267;Serpula cavernicola;131047;92;Aegadian Archipelago, NW of Levanzo;38.016;12.2403;5;<1 km;NS;40;wreck;
+791;0;4;Serpula concharum;268;Serpula concharum;131048;92;Aegadian Archipelago, NW of Levanzo;38.016;12.2403;5;<1 km;NS;40;wreck;
+792;0;4;Serpula lobiancoi;269;Serpula lobiancoi;131050;92;Aegadian Archipelago, NW of Levanzo;38.016;12.2403;5;<1 km;NS;40;wreck;
+794;0;4;Serpula vermicularis;67;Serpula vermicularis;131051;92;Aegadian Archipelago, NW of Levanzo;38.016;12.2403;5;<1 km;NS;40;wreck;
+796;0;4;Spiraserpula massiliensis;270;Spiraserpula massiliensis;131052;92;Aegadian Archipelago, NW of Levanzo;38.016;12.2403;5;<1 km;NS;40;wreck;
+798;0;4;Spirobranchus sp.;271;Spirobranchus sp.;129582;92;Aegadian Archipelago, NW of Levanzo;38.016;12.2403;5;<1 km;NS;40;wreck;
+799;0;4;Spirobranchus lima;272;Spirobranchus lima;131053;92;Aegadian Archipelago, NW of Levanzo;38.016;12.2403;5;<1 km;NS;40;wreck;
+800;0;4;Spirobranchus polytrema;273;Spirobranchus polytrema;131054;92;Aegadian Archipelago, NW of Levanzo;38.016;12.2403;5;<1 km;NS;40;wreck;
+801;0;4;Spirobranchus triqueter;274;Spirobranchus triqueter;555935;92;Aegadian Archipelago, NW of Levanzo;38.016;12.2403;5;<1 km;NS;40;wreck;
+803;0;4;Vermiliopsis infundibulum;276;Vermiliopsis infundibulum;131058;92;Aegadian Archipelago, NW of Levanzo;38.016;12.2403;5;<1 km;NS;40;wreck;
+804;0;4;Vermiliopsis labiata;277;Vermiliopsis labiata;131059;92;Aegadian Archipelago, NW of Levanzo;38.016;12.2403;5;<1 km;NS;40;wreck;
+805;0;4;Vermiliopsis monodiscus;278;Vermiliopsis monodiscus;131060;92;Aegadian Archipelago, NW of Levanzo;38.016;12.2403;5;<1 km;NS;40;wreck;
+808;0;4;Adeonella pallasii;281;Adeonella pallasii;221499;92;Aegadian Archipelago, NW of Levanzo;38.016;12.2403;5;<1 km;NS;40;wreck;
+811;0;4;Aplousina filum;282;Aplousina filum;111192;92;Aegadian Archipelago, NW of Levanzo;38.016;12.2403;5;<1 km;NS;40;wreck;
+814;0;4;Cellaria fistulosa;49;Cellaria fistulosa;111257;92;Aegadian Archipelago, NW of Levanzo;38.016;12.2403;5;<1 km;NS;40;wreck;
+817;0;4;Celleporina caliciformis;283;Celleporina caliciformis;221538;92;Aegadian Archipelago, NW of Levanzo;38.016;12.2403;5;<1 km;NS;40;wreck;
+820;0;4;Celleporina caminata;284;Celleporina caminata;111271;92;Aegadian Archipelago, NW of Levanzo;38.016;12.2403;5;<1 km;NS;40;wreck;
+823;0;4;Celleporina lucida;285;Celleporina lucida;111275;92;Aegadian Archipelago, NW of Levanzo;38.016;12.2403;5;<1 km;NS;40;wreck;
+832;0;4;Cribrilaria setiformis;288;Cribrilaria setiformis;471850;92;Aegadian Archipelago, NW of Levanzo;38.016;12.2403;5;<1 km;NS;40;wreck;
+835;0;4;Microporella verrucosa;289;Diporula verrucosa;111414;92;Aegadian Archipelago, NW of Levanzo;38.016;12.2403;5;<1 km;NS;40;wreck;
+838;0;4;Escharella variolosa;290;Escharella variolosa;111495;92;Aegadian Archipelago, NW of Levanzo;38.016;12.2403;5;<1 km;NS;40;wreck;
+841;0;4;Escharina vulgaris;55;Escharina vulgaris;111520;92;Aegadian Archipelago, NW of Levanzo;38.016;12.2403;5;<1 km;NS;40;wreck;
+844;0;4;Escharoides mamillata;291;Escharoides mamillata;111500;92;Aegadian Archipelago, NW of Levanzo;38.016;12.2403;5;<1 km;NS;40;wreck;
+850;0;4;Hippellozoon mediterraneum;292;Hippellozoon mediterraneum;111441;92;Aegadian Archipelago, NW of Levanzo;38.016;12.2403;5;<1 km;NS;40;wreck;
+853;0;4;Hornera frondiculata;293;Hornera frondiculata;111722;92;Aegadian Archipelago, NW of Levanzo;38.016;12.2403;5;<1 km;NS;40;wreck;
+859;0;4;Myriapora truncata;11;Myriapora truncata;111435;92;Aegadian Archipelago, NW of Levanzo;38.016;12.2403;5;<1 km;NS;40;wreck;
+862;0;4;Onychocella marioni;295;Onychocella marioni;111437;92;Aegadian Archipelago, NW of Levanzo;38.016;12.2403;5;<1 km;NS;40;wreck;
+865;0;4;Palmiskenea skenei;296;Palmiskenea skenei;111120;92;Aegadian Archipelago, NW of Levanzo;38.016;12.2403;5;<1 km;NS;40;wreck;
+868;0;4;Pentapora fascialis;12;Pentapora fascialis;111082;92;Aegadian Archipelago, NW of Levanzo;38.016;12.2403;5;<1 km;NS;40;wreck;
+871;0;4;Schizoretepora imperati;297;Schizoretepora imperati;111469;92;Aegadian Archipelago, NW of Levanzo;38.016;12.2403;5;<1 km;NS;40;wreck;
+874;0;4;Smittina cervicornis;74;Smittina cervicornis;111551;92;Aegadian Archipelago, NW of Levanzo;38.016;12.2403;5;<1 km;NS;40;wreck;
+881;0;4;Globivenus effossa;302;Globivenus effossa;141915;92;Aegadian Archipelago, NW of Levanzo;38.016;12.2403;5;<1 km;NS;40;wreck;
+883;0;4;Manupecten pesfelis;304;Manupecten pesfelis;225645;92;Aegadian Archipelago, NW of Levanzo;38.016;12.2403;5;<1 km;NS;40;wreck;
+884;0;4;Mimachlamys varia;305;Mimachlamys varia;236719;92;Aegadian Archipelago, NW of Levanzo;38.016;12.2403;5;<1 km;NS;40;wreck;
+888;0;4;Palliolum incomparabile;308;Palliolum incomparabile;140708;92;Aegadian Archipelago, NW of Levanzo;38.016;12.2403;5;<1 km;NS;40;wreck;
+889;0;4;Papillicardium papillosum;309;Papillicardium papillosum;181349;92;Aegadian Archipelago, NW of Levanzo;38.016;12.2403;5;<1 km;NS;40;wreck;
+892;0;4;Pododesmus squama;311;Pododesmus squama;138752;92;Aegadian Archipelago, NW of Levanzo;38.016;12.2403;5;<1 km;NS;40;wreck;
+895;0;4;Venus nux;313;Venus nux;141935;92;Aegadian Archipelago, NW of Levanzo;38.016;12.2403;5;<1 km;NS;40;wreck;
+896;0;4;Venus verrucosa;314;Venus verrucosa;141936;92;Aegadian Archipelago, NW of Levanzo;38.016;12.2403;5;<1 km;NS;40;wreck;
+898;0;4;Alvania hispidula;316;Alvania hispidula;141195;92;Aegadian Archipelago, NW of Levanzo;38.016;12.2403;5;<1 km;NS;40;wreck;
+899;0;4;Alvania subareolata;317;Alvania subareolata;141244;92;Aegadian Archipelago, NW of Levanzo;38.016;12.2403;5;<1 km;NS;40;wreck;
+903;0;4;Bittium reticulatum;347;Bittium reticulatum;139054;92;Aegadian Archipelago, NW of Levanzo;38.016;12.2403;5;<1 km;NS;40;wreck;
+904;0;4;Bolma rugosa;321;Bolma rugosa;141855;92;Aegadian Archipelago, NW of Levanzo;38.016;12.2403;5;<1 km;NS;40;wreck;
+905;0;4;Calliostoma conulus;322;Calliostoma conulus;141752;92;Aegadian Archipelago, NW of Levanzo;38.016;12.2403;5;<1 km;NS;40;wreck;
+907;0;4;Cerithiopsis sp.;324;Cerithiopsis sp.;137764;92;Aegadian Archipelago, NW of Levanzo;38.016;12.2403;5;<1 km;NS;40;wreck;
+908;0;4;Cerithium sp.;325;Cerithium sp.;137760;92;Aegadian Archipelago, NW of Levanzo;38.016;12.2403;5;<1 km;NS;40;wreck;
+910;0;4;Chauvetia sp.;327;Chauvetia sp.;137702;92;Aegadian Archipelago, NW of Levanzo;38.016;12.2403;5;<1 km;NS;40;wreck;
+911;0;4;Danilia tinei;328;Danilia tinei;146885;92;Aegadian Archipelago, NW of Levanzo;38.016;12.2403;5;<1 km;NS;40;wreck;
+912;0;4;Emarginula adriatica;329;Emarginula adriatica;139955;92;Aegadian Archipelago, NW of Levanzo;38.016;12.2403;5;<1 km;NS;40;wreck;
+913;0;4;Emarginula huzardii;330;Emarginula huzardii;139960;92;Aegadian Archipelago, NW of Levanzo;38.016;12.2403;5;<1 km;NS;40;wreck;
+915;0;4;Homalopoma sanguineum;332;Homalopoma sanguineum;141858;92;Aegadian Archipelago, NW of Levanzo;38.016;12.2403;5;<1 km;NS;40;wreck;
+916;0;4;Jujubinus exasperatus;333;Jujubinus exasperatus;141807;92;Aegadian Archipelago, NW of Levanzo;38.016;12.2403;5;<1 km;NS;40;wreck;
+917;0;4;Jujubinus sp.;334;Jujubinus sp.;138591;92;Aegadian Archipelago, NW of Levanzo;38.016;12.2403;5;<1 km;NS;40;wreck;
+918;0;4;Marshallora adversa;335;Marshallora adversa;141715;92;Aegadian Archipelago, NW of Levanzo;38.016;12.2403;5;<1 km;NS;40;wreck;
+919;0;4;Metaxia metaxa;336;Metaxia metaxa;419910;92;Aegadian Archipelago, NW of Levanzo;38.016;12.2403;5;<1 km;NS;40;wreck;
+920;0;4;Monophorus thiriotae;337;Monophorus thiriotae;141721;92;Aegadian Archipelago, NW of Levanzo;38.016;12.2403;5;<1 km;NS;40;wreck;
+921;0;4;Murexsul aradasii;338;Murexsul aradasii;407837;92;Aegadian Archipelago, NW of Levanzo;38.016;12.2403;5;<1 km;NS;40;wreck;
+925;0;4;Similiphora similior;342;Similiphora similior;141725;92;Aegadian Archipelago, NW of Levanzo;38.016;12.2403;5;<1 km;NS;40;wreck;
+926;0;4;Sticteulima jeffreysiana;343;Sticteulima jeffreysiana;139889;92;Aegadian Archipelago, NW of Levanzo;38.016;12.2403;5;<1 km;NS;40;wreck;
+928;0;4;Turritella turbona;345;Turritella turbona;141874;92;Aegadian Archipelago, NW of Levanzo;38.016;12.2403;5;<1 km;NS;40;wreck;
+930;0;4;Volvarina mitrella;346;Volvarina mitrella;140330;92;Aegadian Archipelago, NW of Levanzo;38.016;12.2403;5;<1 km;NS;40;wreck;
+1029;0;5;Paramuricea clavata;1;Paramuricea clavata;125387;10;Carall Bernat, Medes islands;42.042;3.2306;5;<1 km;45;;;Survey in 1990
+1134;0;5;Paramuricea clavata;1;Paramuricea clavata;125387;10;Carall Bernat, Medes islands;42.042;3.2306;5;<1 km;45;;;Survey in 1990
+1030;0;5;Paramuricea clavata;1;Paramuricea clavata;125387;10;Carall Bernat, Medes islands;42.042;3.2306;5;<1 km;45;;;Survey in 1991
+1135;0;5;Paramuricea clavata;1;Paramuricea clavata;125387;10;Carall Bernat, Medes islands;42.042;3.2306;5;<1 km;45;;;Survey in 1991
+1031;0;5;Paramuricea clavata;1;Paramuricea clavata;125387;10;Carall Bernat, Medes islands;42.042;3.2306;5;<1 km;45;;;Survey in 1992
+1136;0;5;Paramuricea clavata;1;Paramuricea clavata;125387;10;Carall Bernat, Medes islands;42.042;3.2306;5;<1 km;45;;;Survey in 1992
+1032;0;5;Paramuricea clavata;1;Paramuricea clavata;125387;10;Carall Bernat, Medes islands;42.042;3.2306;5;<1 km;45;;;
+1137;0;5;Paramuricea clavata;1;Paramuricea clavata;125387;10;Carall Bernat, Medes islands;42.042;3.2306;5;<1 km;45;;;
+1033;0;5;Paramuricea clavata;1;Paramuricea clavata;125387;10;Carall Bernat, Medes islands;42.042;3.2306;5;<1 km;45;;;
+1138;0;5;Paramuricea clavata;1;Paramuricea clavata;125387;10;Carall Bernat, Medes islands;42.042;3.2306;5;<1 km;45;;;
+1139;0;5;Paramuricea clavata;1;Paramuricea clavata;125387;10;Carall Bernat, Medes islands;42.042;3.2306;5;<1 km;45;;;
+960;0;5;Reteporella spp.;14;Reteporella spp.;110956;44;Punta Gabbianara, Giglio Island, Tuscan Archipelago, Italy;42.367;10.93;5;<1 km;46;;;Control/natural site
+961;0;5;Reteporella spp.;14;Reteporella spp.;110956;44;Punta Gabbianara, Giglio Island, Tuscan Archipelago, Italy;42.367;10.93;5;<1 km;46;;;Impacted site
+962;0;5;Reteporella spp.;14;Reteporella spp.;110956;44;Punta Gabbianara, Giglio Island, Tuscan Archipelago, Italy;42.367;10.93;5;<1 km;46;;;Control/natural site
+963;0;5;Reteporella spp.;14;Reteporella spp.;110956;44;Punta Gabbianara, Giglio Island, Tuscan Archipelago, Italy;42.367;10.93;5;<1 km;46;;;Impacted site
+975;0;5;Corallium rubrum;6;Corallium rubrum;125416;118;Cerbère-Banyuls Reserve, France;42.471667;3.164722;6;Exact coordinates;51;;;Cap Abeille (BCA)
+976;0;5;Corallium rubrum;6;Corallium rubrum;125416;118;Cerbère-Banyuls Reserve, France;42.471667;3.164722;6;Exact coordinates;51;;;Cap Béar (BCB)
+977;0;5;Corallium rubrum;6;Corallium rubrum;125416;118;Cerbère-Banyuls Reserve, France;42.471667;3.164722;6;Exact coordinates;51;;;Sec de Rédéris (BSR)
+978;0;5;Corallium rubrum;6;Corallium rubrum;125416;118;Cerbère-Banyuls Reserve, France;42.471667;3.164722;6;Exact coordinates;51;;;Canadells (CAN)
+979;0;5;Corallium rubrum;6;Corallium rubrum;125416;118;Cerbère-Banyuls Reserve, France;42.471667;3.164722;6;Exact coordinates;51;;;Sec à Joël (SAJ)
+980;0;5;Corallium rubrum;6;Corallium rubrum;125416;118;Cerbère-Banyuls Reserve, France;42.471667;3.164722;6;Exact coordinates;51;;;Sec à Yvan (SAY)
+981;0;5;Corallium rubrum;6;Corallium rubrum;125416;118;Cerbère-Banyuls Reserve, France;42.471667;3.164722;6;Exact coordinates;51;;;Cap Abeille (BCA)
+982;0;5;Corallium rubrum;6;Corallium rubrum;125416;118;Cerbère-Banyuls Reserve, France;42.471667;3.164722;6;Exact coordinates;51;;;Cap Béar (BCB)
+983;0;5;Corallium rubrum;6;Corallium rubrum;125416;118;Cerbère-Banyuls Reserve, France;42.471667;3.164722;6;Exact coordinates;51;;;Sec de Rédéris (BSR)
+984;0;5;Corallium rubrum;6;Corallium rubrum;125416;118;Cerbère-Banyuls Reserve, France;42.471667;3.164722;6;Exact coordinates;51;;;Canadells (CAN)
+985;0;5;Corallium rubrum;6;Corallium rubrum;125416;118;Cerbère-Banyuls Reserve, France;42.471667;3.164722;6;Exact coordinates;51;;;Sec à Joël (SAJ)
+986;0;5;Corallium rubrum;6;Corallium rubrum;125416;118;Cerbère-Banyuls Reserve, France;42.471667;3.164722;6;Exact coordinates;51;;;Sec à Yvan (SAY)
+987;0;5;Corallium rubrum;6;Corallium rubrum;125416;119;Calanques National Park, France;43.209444;5.449167;6;Exact coordinates;51;;;Castelviel (CAS)
+988;0;5;Corallium rubrum;6;Corallium rubrum;125416;119;Calanques National Park, France;43.209444;5.449167;6;Exact coordinates;51;;;Figuier (FIG)
+989;0;5;Corallium rubrum;6;Corallium rubrum;125416;119;Calanques National Park, France;43.209444;5.449167;6;Exact coordinates;51;;;Balise de l’Île Verte (IVB)
+990;0;5;Corallium rubrum;6;Corallium rubrum;125416;119;Calanques National Park, France;43.209444;5.449167;6;Exact coordinates;51;;;Grotte à Corail (MGC)
+991;0;5;Corallium rubrum;6;Corallium rubrum;125416;119;Calanques National Park, France;43.209444;5.449167;6;Exact coordinates;51;;;Pharillons de l’Île Maïre (MPH)
+992;0;5;Corallium rubrum;6;Corallium rubrum;125416;119;Calanques National Park, France;43.209444;5.449167;6;Exact coordinates;51;;;Petit Congloué (PCG)
+993;0;5;Corallium rubrum;6;Corallium rubrum;125416;119;Calanques National Park, France;43.209444;5.449167;6;Exact coordinates;51;;;Grotte Pérès (PGP)
+994;0;5;Corallium rubrum;6;Corallium rubrum;125416;119;Calanques National Park, France;43.209444;5.449167;6;Exact coordinates;51;;;Le Planier (PTP)
+995;0;5;Corallium rubrum;6;Corallium rubrum;125416;119;Calanques National Park, France;43.209444;5.449167;6;Exact coordinates;51;;;South Riou 20 m (RRS_20)
+996;0;5;Corallium rubrum;6;Corallium rubrum;125416;119;Calanques National Park, France;43.209444;5.449167;6;Exact coordinates;51;;;South Riou 40 m (RRS_40)
+997;0;5;Corallium rubrum;6;Corallium rubrum;125416;119;Calanques National Park, France;43.209444;5.449167;6;Exact coordinates;51;;;Castelviel (CAS)
+998;0;5;Corallium rubrum;6;Corallium rubrum;125416;119;Calanques National Park, France;43.209444;5.449167;6;Exact coordinates;51;;;Figuier (FIG)
+999;0;5;Corallium rubrum;6;Corallium rubrum;125416;119;Calanques National Park, France;43.209444;5.449167;6;Exact coordinates;51;;;Balise de l’Île Verte (IVB)
+1000;0;5;Corallium rubrum;6;Corallium rubrum;125416;119;Calanques National Park, France;43.209444;5.449167;6;Exact coordinates;51;;;Grotte à Corail (MGC)
+1001;0;5;Corallium rubrum;6;Corallium rubrum;125416;119;Calanques National Park, France;43.209444;5.449167;6;Exact coordinates;51;;;Pharillons de l’Île Maïre (MPH)
+1002;0;5;Corallium rubrum;6;Corallium rubrum;125416;119;Calanques National Park, France;43.209444;5.449167;6;Exact coordinates;51;;;Petit Congloué (PCG)
+1003;0;5;Corallium rubrum;6;Corallium rubrum;125416;119;Calanques National Park, France;43.209444;5.449167;6;Exact coordinates;51;;;Grotte Pérès (PGP)
+1004;0;5;Corallium rubrum;6;Corallium rubrum;125416;119;Calanques National Park, France;43.209444;5.449167;6;Exact coordinates;51;;;Le Planier (PTP)
+1005;0;5;Corallium rubrum;6;Corallium rubrum;125416;119;Calanques National Park, France;43.209444;5.449167;6;Exact coordinates;51;;;South Riou 20 m (RRS_20)
+1006;0;5;Corallium rubrum;6;Corallium rubrum;125416;119;Calanques National Park, France;43.209444;5.449167;6;Exact coordinates;51;;;South Riou 40 m (RRS_40)
+1;0;1;Paramuricea clavata;1;Paramuricea clavata;125387;1;Els 3 frares, Cap de Creus;42.3376;3.2949;NA;;1;;;
+2;0;1;Paramuricea clavata;1;Paramuricea clavata;125387;2;El bau de fora, Cap de Creus;42.3429;3.2779;NA;;1;;;
+3;0;1;Paramuricea clavata;1;Paramuricea clavata;125387;3;El gat, Cap de Creus;42.2419;3.2841;NA;;1;;;
+4;0;1;Paramuricea clavata;1;Paramuricea clavata;125387;4;Bau Cap trencat, Cap de Creus;42.2378;3.2277;NA;;1;;;
+5;0;1;Paramuricea clavata;1;Paramuricea clavata;125387;5;Els forcats, Cap de Creus;42.3144;3.3186;NA;;1;;;
+6;0;1;Paramuricea clavata;1;Paramuricea clavata;125387;6;Massa d'Or, Cap de Creus;42.3197;3.3319;NA;;1;;;
+7;0;1;Paramuricea clavata;1;Paramuricea clavata;125387;7;Punta Falconera, Cap de Creus;42.2376;3.2462;NA;;1;;;
+8;0;1;Paramuricea clavata;1;Paramuricea clavata;125387;8;Medallot, Medes islands;42.0517;3.2219;NA;;1;;;
+9;0;1;Paramuricea clavata;1;Paramuricea clavata;125387;9;Tascons, Medes islands;42.0422;3.2263;NA;;1;;;
+10;0;1;Paramuricea clavata;1;Paramuricea clavata;125387;10;Carall Bernat, Medes islands;42.0421;3.2326;NA;;1;;;
+11;0;1;Paramuricea clavata;1;Paramuricea clavata;125387;11;Pedra de Deu, Medes islands;;;NA;;1;;;
+12;0;1;Paramuricea clavata;1;Paramuricea clavata;125387;12;Pota de Llop, Medes islands;;;NA;;1;;;
+13;0;1;Paramuricea clavata;1;Paramuricea clavata;125387;9;Tascons, Medes islands;;;NA;;1;;;"""Tasconsf"" or ""Tascó fons"" in the original resource"
+14;0;1;Paramuricea clavata;1;Paramuricea clavata;125387;14;Tamariu Canyons, Costa Brava;;;NA;;1;;;
+15;0;1;Paramuricea clavata;1;Paramuricea clavata;125387;15;Columbretes islands;;;NA;;1;;;"""Columbretes-1"" in the original resource"
+16;0;1;Paramuricea clavata;1;Paramuricea clavata;125387;15;Columbretes islands;;;NA;;1;;;"""Columbretes-2"" in the original resource"
+17;0;1;Paramuricea clavata;1;Paramuricea clavata;125387;15;Columbretes islands;;;NA;;1;;;"""Columbretes-2"" in the original resource"
+18;0;1;Paramuricea clavata;1;Paramuricea clavata;125387;16;Hormigón, Cabo de Palos;;;NA;;1;;;
+19;0;1;Paramuricea clavata;1;Paramuricea clavata;125387;17;Mosquito, Cabo de Palos;;;NA;;1;;;
+20;0;1;Eunicella singularis;2;Eunicella singularis;125365;1;Els 3 frares, Cap de Creus;;;NA;;1;;;"""Tres frares"" in the original resource"
+21;0;1;Eunicella singularis;2;Eunicella singularis;125365;2;El bau de fora, Cap de Creus;;;NA;;1;;;"""Bau de fora"" in the original resource"
+22;0;1;Eunicella singularis;2;Eunicella singularis;125365;3;El gat, Cap de Creus;;;NA;;1;;;
+23;0;1;Eunicella singularis;2;Eunicella singularis;125365;5;Els forcats, Cap de Creus;;;NA;;1;;;
+24;0;1;Eunicella singularis;2;Eunicella singularis;125365;18;Cala Bona, Cap de Creus;;;NA;;1;;;
+25;0;1;Eunicella singularis;2;Eunicella singularis;125365;19;La Reparada, Cap de Creus;;;NA;;1;;;
+26;0;1;Eunicella singularis;2;Eunicella singularis;125365;20;Rossinyol, Montgri;;;NA;;1;;;
+27;0;1;Eunicella singularis;2;Eunicella singularis;125365;21;Punta Salines, Montgri;;;NA;;1;;;
+28;0;1;Eunicella singularis;2;Eunicella singularis;125365;22;Arquets, Montgri;;;NA;;1;;;
+29;0;1;Eunicella singularis;2;Eunicella singularis;125365;9;Tascons, Medes islands;;;NA;;1;;;
+30;0;1;Eunicella singularis;2;Eunicella singularis;125365;13;Reina, Medes islands;;;NA;;1;;;
+31;0;1;Eunicella singularis;2;Eunicella singularis;125365;8;Medallot, Medes islands;;;NA;;1;;;
+32;0;1;Eunicella singularis;2;Eunicella singularis;125365;11;Pedra de Deu, Medes islands;;;NA;;1;;;
+33;0;1;Eunicella singularis;2;Eunicella singularis;125365;23;Tarragona;;;NA;;1;;;
+34;0;1;Eunicella singularis;2;Eunicella singularis;125365;24;Gandia T74;;;NA;;1;;;
+35;0;1;Eunicella singularis;2;Eunicella singularis;125365;25;Gandia T52;;;NA;;1;;;
+36;0;1;Eunicella singularis;2;Eunicella singularis;125365;26;Gandia T57;;;NA;;1;;;
+37;0;1;Eunicella singularis;2;Eunicella singularis;125365;27;Valencia T5;;;NA;;1;;;
+38;0;1;Eunicella singularis;2;Eunicella singularis;125365;16;Hormigón, Cabo de Palos;;;NA;;1;;;
+39;0;1;Eunicella singularis;2;Eunicella singularis;125365;16;Hormigón, Cabo de Palos;;;NA;;1;;;
+40;0;1;Eunicella singularis;2;Eunicella singularis;125365;28;Hormiga;;;NA;;1;;;
+41;0;1;Leptogorgia sarmentosa;3;Leptogorgia sarmentosa;125369;29;Occhio di Dio, Tavolara Island, Sardinia;40.8963;9.7073;5;<1 km;2;;;
+42;0;1;Leptogorgia sarmentosa;3;Leptogorgia sarmentosa;125369;29;Occhio di Dio, Tavolara Island, Sardinia;40.8963;9.7073;5;<1 km;2;;;
+43;0;1;Leptogorgia sarmentosa;3;Leptogorgia sarmentosa;125369;29;Occhio di Dio, Tavolara Island, Sardinia;40.8963;9.7073;5;<1 km;2;;;
+44;0;1;Leptogorgia sarmentosa;3;Leptogorgia sarmentosa;125369;29;Occhio di Dio, Tavolara Island, Sardinia;40.8963;9.7073;5;<1 km;2;;;
+45;0;1;Leptogorgia sarmentosa;3;Leptogorgia sarmentosa;125369;29;Occhio di Dio, Tavolara Island, Sardinia;40.8963;9.7073;5;<1 km;2;;;
+46;0;1;Leptogorgia sarmentosa;3;Leptogorgia sarmentosa;125369;29;Occhio di Dio, Tavolara Island, Sardinia;40.8963;9.7073;5;<1 km;2;;;
+47;0;1;Leptogorgia sarmentosa;3;Leptogorgia sarmentosa;125369;29;Occhio di Dio, Tavolara Island, Sardinia;40.8963;9.7073;5;<1 km;2;;;
+48;0;1;Leptogorgia sarmentosa;3;Leptogorgia sarmentosa;125369;29;Occhio di Dio, Tavolara Island, Sardinia;40.8963;9.7073;5;<1 km;2;;;
+49;0;1;Paramuricea clavata;1;Paramuricea clavata;125387;30;Maledetti shoal, Ligurian Sea, Italy ;8.445;44.227;5;<1 km;3;;;
+50;0;1;Paramuricea clavata;1;Paramuricea clavata;125387;31;Maledetti shoal R1, Ligurian Sea, Italy ;44.2242;8.4368;NA;;3;;;
+56;0;1;Eunicella cavolini;4;Eunicella cavolini;125361;30;Maledetti shoal, Ligurian Sea, Italy ;;;NA;;3;;;
+57;0;1;Eunicella verrucosa;5;Eunicella verrucosa;125366;30;Maledetti shoal, Ligurian Sea, Italy ;;;NA;;3;;;
+58;0;1;Corallium rubrum;6;Corallium rubrum;125416;30;Maledetti shoal, Ligurian Sea, Italy ;;;NA;;3;;;
+59;0;1;Laminaria rodriguezii;7;Laminaria rodriguezii;145729;0;Global estimate;;;NA;;4;;;
+60;0;1;Laminaria rodriguezii;7;Laminaria rodriguezii;145729;0;Global estimate;;;NA;;4;;;
+61;0;1;Reteporella elegans;8;Reteporella elegans;111451;37;Gymnasium Cave, Plemmirio Marine Protected Area, SE Sicily;;;NA;;6;;;
+62;0;1;Cliona viridis;9;Cliona nigricans;134132;38;South side, Gallinara Island, Ligurian Sea, Italy;44.02379424;8.227156508;5;<1 km;7;;detritic bottoms;
+63;0;1;Adeonella sp.;10;Adeonella sp.;110815;0;Global estimate;;;NA;;5;;;
+77;0;1;Neanthes rubicunda;15;Neanthes rubicunda;334107;52;Strait of Messina, Italy;38.2013;15.5995;3;5-10 km;8;;;
+85;0;1;Marionia blainvillea;21;Marionia blainvillea;141730;56;Sv. Nedjelja, Boka Kotorska Bay, Montenegro, Adriatic Sea;42.458;18.6755;6;Exact coordinates;12;;;
+86;0;1;Marionia blainvillea;21;Marionia blainvillea;141730;0;Global estimate;;;NA;;12;NS;;
+87;0;1;Lithophyllum sp.;72;Lithophyllum sp.;144024;57;Punta del Faro, Portofino Promontory, Ligurian Sea, Italy;44.2987;9.219;5;<1 km;13;;;
+88;0;1;Peyssonnelia squamaria;22;Peyssonnelia squamaria;145288;57;Punta del Faro, Portofino Promontory, Ligurian Sea, Italy;44.2987;9.219;5;<1 km;13;;;
+89;0;1;Dictyota dichotoma;23;Dictyota dichotoma;145367;57;Punta del Faro, Portofino Promontory, Ligurian Sea, Italy;44.2987;9.219;5;<1 km;13;;;
+90;0;1;Halopteris filicina;24;Halopteris filicina;145906;57;Punta del Faro, Portofino Promontory, Ligurian Sea, Italy;44.2987;9.219;5;<1 km;13;;;
+91;0;1;Globigerina sp.;27;Globigerina sp.;112197;57;Punta del Faro, Portofino Promontory, Ligurian Sea, Italy;44.2987;9.219;5;<1 km;13;;;
+92;0;1;Pleraplysilla spinifera;25;Pleraplysilla spinifera;132317;57;Punta del Faro, Portofino Promontory, Ligurian Sea, Italy;44.2987;9.219;5;<1 km;13;;;
+93;0;1;Dysidea sp.;26;Dysidea sp.;131745;57;Punta del Faro, Portofino Promontory, Ligurian Sea, Italy;44.2987;9.219;5;<1 km;13;;;
+94;0;1;Campanularia hincksi;28;Campanularia hincksi;117364;57;Punta del Faro, Portofino Promontory, Ligurian Sea, Italy;44.2987;9.219;5;<1 km;13;;;
+95;0;1;Eudendrium glomeratum;29;Eudendrium glomeratum;117548;57;Punta del Faro, Portofino Promontory, Ligurian Sea, Italy;44.2987;9.219;5;<1 km;13;;;
+96;0;1;Eudendrium capillare;30;Eudendrium capillare;117544;57;Punta del Faro, Portofino Promontory, Ligurian Sea, Italy;44.2987;9.219;5;<1 km;13;;;
+97;0;1;Eudendrium armatum;31;Eudendrium armatum;117542;57;Punta del Faro, Portofino Promontory, Ligurian Sea, Italy;44.2987;9.219;5;<1 km;13;;;
+98;0;1;Eudendrium ramosum;32;Eudendrium ramosum;117555;57;Punta del Faro, Portofino Promontory, Ligurian Sea, Italy;44.2987;9.219;5;<1 km;13;;;
+100;0;1;Halecium tenellum;36;Halecium tenellum;117606;57;Punta del Faro, Portofino Promontory, Ligurian Sea, Italy;44.2987;9.219;5;<1 km;13;;;
+101;0;1;Halecium mediterraneum;37;Halecium mediterraneum;117594;57;Punta del Faro, Portofino Promontory, Ligurian Sea, Italy;44.2987;9.219;5;<1 km;13;;;
+102;0;1;Garveia grisea;35;Garveia grisea;117341;57;Punta del Faro, Portofino Promontory, Ligurian Sea, Italy;44.2987;9.219;5;<1 km;13;;;
+103;0;1;Filellum serpens;38;Filellum serpens;117690;57;Punta del Faro, Portofino Promontory, Ligurian Sea, Italy;44.2987;9.219;5;<1 km;13;;;
+104;0;1;Bimeria vestita;39;Bimeria vestita;117320;57;Punta del Faro, Portofino Promontory, Ligurian Sea, Italy;44.2987;9.219;5;<1 km;13;;;
+105;0;1;Bougainvillia muscus;40;Bougainvillia ramosa;117331;57;Punta del Faro, Portofino Promontory, Ligurian Sea, Italy;44.2987;9.219;5;<1 km;13;;;
+106;0;1;Alcyonium coralloides;41;Parerythropodium coralloides;182745;57;Punta del Faro, Portofino Promontory, Ligurian Sea, Italy;44.2987;9.219;5;<1 km;13;;;
+107;0;1;Pedicellina cernua;42;Pedicellina cernua;111806;57;Punta del Faro, Portofino Promontory, Ligurian Sea, Italy;44.2987;9.219;5;<1 km;13;;;
+108;0;1;Cellepora pumicosa;43;Cellepora pumicosa;111268;57;Punta del Faro, Portofino Promontory, Ligurian Sea, Italy;44.2987;9.219;5;<1 km;13;;;
+109;0;1;Frondipora verrucosa;44;Frondipora verrucosa;221575;57;Punta del Faro, Portofino Promontory, Ligurian Sea, Italy;44.2987;9.219;5;<1 km;13;;;
+110;0;1;Cradoscrupocellaria reptans;45;Scrupocellaria reptans;111247;57;Punta del Faro, Portofino Promontory, Ligurian Sea, Italy;44.2987;9.219;5;<1 km;13;;;
+111;0;1;Scrupocellaria scruposa;46;Scrupocellaria scruposa;111250;57;Punta del Faro, Portofino Promontory, Ligurian Sea, Italy;44.2987;9.219;5;<1 km;13;;;
+112;0;1;Bugulina fulva;47;Bugula fulva;111153;57;Punta del Faro, Portofino Promontory, Ligurian Sea, Italy;44.2987;9.219;5;<1 km;13;;;
+113;0;1;Cellaria salicornioides;48;Cellaria salicornioides;111259;57;Punta del Faro, Portofino Promontory, Ligurian Sea, Italy;44.2987;9.219;5;<1 km;13;;;
+114;0;1;Cellaria fistulosa;49;Cellaria fistulosa;111257;57;Punta del Faro, Portofino Promontory, Ligurian Sea, Italy;44.2987;9.219;5;<1 km;13;;;
+115;0;1;Adeonella calveti;50;Adeonella calveti;111055;57;Punta del Faro, Portofino Promontory, Ligurian Sea, Italy;44.2987;9.219;5;<1 km;13;;;
+116;0;1;Turbicellepora avicularis;51;Turbicellepora avicularis;111285;57;Punta del Faro, Portofino Promontory, Ligurian Sea, Italy;44.2987;9.219;5;<1 km;13;;;
+117;0;1;Nolella gigantea;52;Nolella gigantea;111633;57;Punta del Faro, Portofino Promontory, Ligurian Sea, Italy;44.2987;9.219;5;<1 km;13;;;
+118;0;1;Reteporella grimaldii;53;Sertella septentrionalis;183424;57;Punta del Faro, Portofino Promontory, Ligurian Sea, Italy;44.2987;9.219;5;<1 km;13;;;
+119;0;1;Schizomavella (Schizomavella) auriculata;54;Schizomavella auriculata;111091;57;Punta del Faro, Portofino Promontory, Ligurian Sea, Italy;44.2987;9.219;5;<1 km;13;;;
+120;0;1;Escharina vulgaris;55;Escharina vulgaris;111520;57;Punta del Faro, Portofino Promontory, Ligurian Sea, Italy;44.2987;9.219;5;<1 km;13;;;
+121;0;1;Aetea truncata;56;Aetea truncata;111067;57;Punta del Faro, Portofino Promontory, Ligurian Sea, Italy;44.2987;9.219;5;<1 km;13;;;
+122;0;1;Aetea sica;57;Aetea sica;111066;57;Punta del Faro, Portofino Promontory, Ligurian Sea, Italy;44.2987;9.219;5;<1 km;13;;;
+123;0;1;Pentapora sp.;13;Pentapora sp.;110827;57;Punta del Faro, Portofino Promontory, Ligurian Sea, Italy;44.2987;9.219;5;<1 km;13;;;
+124;0;1;Beania magellanica;58;Beania magellanica;111071;57;Punta del Faro, Portofino Promontory, Ligurian Sea, Italy;44.2987;9.219;5;<1 km;13;;;
+125;0;1;Plagioecia patina;59;Plagioecia patina;111719;57;Punta del Faro, Portofino Promontory, Ligurian Sea, Italy;44.2987;9.219;5;<1 km;13;;;
+126;0;1;Tubulipora liliacea;60;Tubulipora liliacea;111760;57;Punta del Faro, Portofino Promontory, Ligurian Sea, Italy;44.2987;9.219;5;<1 km;13;;;
+127;0;1;Pteria hirundo;61;Pteria hirundo;140891;57;Punta del Faro, Portofino Promontory, Ligurian Sea, Italy;44.2987;9.219;5;<1 km;13;;;
+128;0;1;Arca noae;62;Arca noae;138788;57;Punta del Faro, Portofino Promontory, Ligurian Sea, Italy;44.2987;9.219;5;<1 km;13;;;
+129;0;1;Lima lima;63;Lima lima;140233;57;Punta del Faro, Portofino Promontory, Ligurian Sea, Italy;44.2987;9.219;5;<1 km;13;;;
+130;0;1;Hiatella arctica;64;Hiatella arctica;140103;57;Punta del Faro, Portofino Promontory, Ligurian Sea, Italy;44.2987;9.219;5;<1 km;13;;;
+131;0;1;Chlamys sp.;65;Chlamys sp.;138315;57;Punta del Faro, Portofino Promontory, Ligurian Sea, Italy;44.2987;9.219;5;<1 km;13;;;
+132;0;1;Spondylus gaederopus;66;Spondylus gaederopus;141549;57;Punta del Faro, Portofino Promontory, Ligurian Sea, Italy;44.2987;9.219;5;<1 km;13;;;
+133;0;1;Serpula vermicularis;67;Serpula vermicularis;131051;57;Punta del Faro, Portofino Promontory, Ligurian Sea, Italy;44.2987;9.219;5;<1 km;13;;;
+134;0;1;Filograna sp.;68;Filograna sp.;129563;57;Punta del Faro, Portofino Promontory, Ligurian Sea, Italy;44.2987;9.219;5;<1 km;13;;;
+135;0;1;Protula sp.;69;Protula sp.;129575;57;Punta del Faro, Portofino Promontory, Ligurian Sea, Italy;44.2987;9.219;5;<1 km;13;;;
+136;0;1;Amphipholis squamata;70;Amphipholis squamata;125064;57;Punta del Faro, Portofino Promontory, Ligurian Sea, Italy;44.2987;9.219;5;<1 km;13;;;
+137;0;1;Ophiothrix fragilis;71;Ophiothrix fragilis;125131;57;Punta del Faro, Portofino Promontory, Ligurian Sea, Italy;44.2987;9.219;5;<1 km;13;;;
+194;0;1;Neogoniolithon hauckii;306;Neogoniolithon hauckii;1872880;59;Illa Grossa Bay, Columbretes Islands, Spain;39.8971;0.6869;6;Exact coordinates;14;;;
+196;0;1;Neogoniolithon hauckii;306;Neogoniolithon hauckii;1872880;59;Illa Grossa Bay, Columbretes Islands, Spain;39.8971;0.6869;6;Exact coordinates;14;;;
+197;0;1;Neogoniolithon hauckii;306;Neogoniolithon hauckii;1872880;59;Illa Grossa Bay, Columbretes Islands, Spain;39.8971;0.6869;6;Exact coordinates;14;;;
+198;0;1;Neogoniolithon hauckii;306;Neogoniolithon hauckii;1872880;59;Illa Grossa Bay, Columbretes Islands, Spain;39.8971;0.6869;6;Exact coordinates;14;;;
+199;0;1;Eunicella singularis;2;Eunicella stricta;367895;0;Global estimate;;;NA;;16;15;;
+200;0;1;Eunicella singularis;2;Eunicella singularis;125365;0;Global estimate;;;NA;;17;15;;
+202;0;1;Paramuricea clavata;1;Paramuricea clavata;125387;61;Cap Rédéris, Banyuls-sur-Mer, NW Med, France;42.465;3.1635;5;<1 km;17;;;
+203;0;1;Paramuricea clavata;1;Paramuricea clavata;125387;59;Cap Béar, Port Vendres, NW Med, France;42.5156;3.1428;5;<1 km;17;;;
+204;0;1;Eunicella singularis;2;Eunicella singularis;125365;60;île Grosse, Banyuls-sur-Mer, NW Med, France;42.482;3.137;5;<1 km;17;;;
+205;0;1;Eunicella singularis;2;Eunicella singularis;125365;60;île Grosse, Banyuls-sur-Mer, NW Med, France;42.482;3.137;5;<1 km;17;;;
+206;0;1;Eunicella singularis;2;Eunicella singularis;125365;59;Cap Béar, Port Vendres, NW Med, France;42.5156;3.1428;5;<1 km;17;;;
+207;0;1;Lophogorgia cf. ceratophyta;73;uncertain taxon_Lophogorgia ceratophyta;1564496;59;Cap Béar, Port Vendres, NW Med, France;42.5156;3.1428;5;<1 km;17;;;
+208;0;1;Lophogorgia cf. ceratophyta;73;uncertain taxon_Lophogorgia ceratophyta;1564496;62;Banyuls-sur-Mer, NW Med, France;42.4833;3.1346;5;<1 km;17;;;
+209;0;1;Eunicella singularis;2;Eunicella singularis;125365;62;Banyuls-sur-Mer, NW Med, France;42.4833;3.1346;3;5-10 km;17;;;
+210;0;1;Paramuricea clavata;1;Paramuricea clavata;125387;62;Banyuls-sur-Mer, NW Med, France;42.4833;3.1346;3;5-10 km;17;;;
+211;0;1;Eunicella singularis;2;Eunicella singularis;125365;62;Banyuls-sur-Mer, NW Med, France;42.4833;3.1346;3;5-10 km;17;;;
+212;0;1;Eunicella singularis;2;Eunicella singularis;125365;62;Banyuls-sur-Mer, NW Med, France;42.4833;3.1346;3;5-10 km;17;15;;
+213;0;1;Pentapora fascialis;12;Hippodiplosia fascialis;ND;0;Global estimate;;;NA;;17;;;
+214;0;1;Smittina cervicornis;74;Porella cervicornis;762172;0;Global estimate;;;NA;;17;;;
+215;0;1;Corallium rubrum;6;Corallium rubrum;125416;0;Global estimate;;;NA;;;15;;
+216;0;1;Eunicella singularis;2;Eunicella singularis;125365;58;Harbour of Port Vendres, Port Vendres, NW Med, France;42.5213;3.1146;5;<1 km;17;;;
+218;0;1;Corallium rubrum;6;Corallium rubrum;125416;63;Cap Couronne, Côte Bleue, NW Med, France;43.3249;5.0541;4;<5 km;18;;;
+219;0;1;Corallium rubrum;6;Corallium rubrum;125416;63;Cap Couronne, Côte Bleue, NW Med, France;43.3249;5.0541;4;<5 km;18;;;
+220;0;1;Corallium rubrum;6;Corallium rubrum;125416;64;Lavéra, Côte Bleue, NW Med, France;43.38;4.9877;4;<5 km;18;;;
+221;0;1;Corallium rubrum;6;Corallium rubrum;125416;64;Lavéra, Côte Bleue, NW Med, France;43.38;4.9877;4;<5 km;18;;;
+222;0;1;Dendrophyllia cornigera;75;Dendrophyllia cornigera;135185;65;Italy;;;1;> 50 km;19;;;
+223;0;1;Dendrophyllia cornigera;75;Dendrophyllia cornigera;135185;0;Global estimate;;;NA;;;19;;
+224;0;1;Plakinastrella copiosa;76;Plakinastrella copiosa;133934;0;Global estimate;;;NA;;20;;;
+225;0;1;Plakortis simplex;77;Plakortis simplex;133938;0;Global estimate;;;NA;;20;;;
+226;0;1;Samus anonymus;78;Samus anonymus;171271;0;Global estimate;;;NA;;20;;;
+227;0;1;Stelletta grubii;79;Stelletta grubii;133974;0;Global estimate;;;NA;;20;;;
+228;0;1;Stelletta lactea;80;Stelletta lactea;133977;0;Global estimate;;;NA;;20;;;
+229;0;1;Stelletta stellata;81;Stelletta stellata;133985;0;Global estimate;;;NA;;20;;;
+230;0;1;Jaspis incrustans;82;Jaspis incrustans;133999;0;Global estimate;;;NA;;20;;;
+231;0;1;Jaspis johnstonii;83;Jaspis johnstonii;134000;0;Global estimate;;;NA;;20;;;
+232;0;1;Penares euastrum;84;Penares euastrum;597207;0;Global estimate;;;NA;;20;;;
+233;0;1;Dercitus (Stoeba) plicatus;85;Dercitus (Stoeba) plicatus;555693;0;Global estimate;;;NA;;20;;;
+234;0;1;Clathria (Microciona);111;Clathria (Microciona);167605;0;Global estimate;;;NA;;20;;;
+235;0;1;Erylus discophorus;87;Erylus discophorus;134011;0;Global estimate;;;NA;;20;;;
+236;0;1;Geodia conchilega;88;Geodia conchilega;134024;0;Global estimate;;;NA;;20;;;
+237;0;1;Geodia cydonium;89;Geodia cydonium;134025;0;Global estimate;;;NA;;20;;;
+238;0;1;Pachastrella monilifera;90;Pachastrella monilifera;134078;0;Global estimate;;;NA;;20;;;
+239;0;1;Poecillastra compressa;91;Poecillastra compressa;134083;0;Global estimate;;;NA;;20;;;
+240;0;1;Triptolemma simplex;92;Triptolemma simplex;170324;0;Global estimate;;;NA;;20;;;
+241;0;1;Cliona burtoni;93;Cliona burtoni;134120;0;Global estimate;;;NA;;20;;;
+242;0;1;Cliona celata;94;Cliona celata;134121;0;Global estimate;;;NA;;20;;;
+243;0;1;Cliona janitrix;95;Cliona janitrix;134129;0;Global estimate;;;NA;;20;;;
+244;0;1;Cliona schmidtii;96;Cliona schmidtii;134139;0;Global estimate;;;NA;;20;;;
+255;0;1;Dotona pulchella mediterranea;98;Dotona pulchella mediterranea;170404;0;Global estimate;;;NA;;20;;;
+256;0;1;Spiroxya corallophila;99;Spiroxya corallophila;233958;0;Global estimate;;;NA;;20;;;
+257;0;1;Spiroxya heteroclita;100;Spiroxya heteroclita;134238;0;Global estimate;;;NA;;20;;;
+258;0;1;Spiroxya sarai;101;Spiroxya sarai;183650;0;Global estimate;;;NA;;20;;;
+259;0;1;Delectona ciconiae;102;Delectona ciconiae;134149;0;Global estimate;;;NA;;20;;;
+260;0;1;Paratimea oxeata;103;Paratimea oxeata;134170;0;Global estimate;;;NA;;20;;;
+261;0;1;Diplastrella bistellata;104;Diplastrella bistellata;134317;0;Global estimate;;;NA;;20;;;
+262;0;1;Aaptos aaptos;105;Aaptos aaptos;134241;0;Global estimate;;;NA;;20;;;
+263;0;1;Prosuberites longispinus;106;Prosuberites longispinus;134252;0;Global estimate;;;NA;;20;;;
+264;0;1;Timea stellata;107;Timea stellata;134330;0;Global estimate;;;NA;;20;;;
+265;0;1;Timea unistellata;108;Timea unistellata;134335;0;Global estimate;;;NA;;20;;;
+266;0;1;Acarnus souriei;109;Acarnus souriei;167351;0;Global estimate;;;NA;;20;;;
+267;0;1;Acarnus;110;Acarnus spp.;167337;0;Global estimate;;;NA;;20;;;
+270;0;1;Clathria (Microciona);111;Clathria (Microciona);167605;0;Global estimate;;;NA;;20;;;
+271;0;1;Lissodendoryx (Anomodoryx) cavernosa;112;Lissodendoryx (Anomodoryx) cavernosa;134438;0;Global estimate;;;NA;;20;;;
+272;0;1;Hymedesmia (Hymedesmia) baculifera;113;Hymedesmia (Hymedesmia) baculifera;133547;0;Global estimate;;;NA;;20;;;
+273;0;1;Hymedesmia (Hymedesmia) rissoi;114;Hymedesmia (Hymedesmia) rissoi;133639;0;Global estimate;;;NA;;20;;;
+274;0;1;Plocamionida ambigua;115;Plocamionida ambigua;133694;0;Global estimate;;;NA;;20;;;
+275;0;1;Mycale (Paresperella) serrulata;116;Mycale (Paresperella) serrulata;168690;0;Global estimate;;;NA;;20;;;
+276;0;1;Merlia normani;117;Merlia normani;168482;0;Global estimate;;;NA;;20;;;
+277;0;1;Bubaris carcisis;118;Bubaris carcisis;132517;0;Global estimate;;;NA;;20;;;
+278;0;1;Halichondria (Halichondria) contorta;119;Halichondria (Halichondria) contorta;165809;0;Global estimate;;;NA;;20;;;
+279;0;1;Halichondria (Halichondria) genitrix;120;Halichondria (Halichondria) genitrix;165823;0;Global estimate;;;NA;;20;;;
+280;0;1;Halichondria (Halichondria) panicea;121;Halichondria (Halichondria) panicea;165853;0;Global estimate;;;NA;;20;;;
+281;0;1;Dendroxea lenis;122;Dendroxea lenis;132768;0;Global estimate;;;NA;;20;;;
+282;0;1;Haliclona (Gellius) angulata;123;Haliclona (Gellius) angulata;132773;0;Global estimate;;;NA;;20;;;
+283;0;1;Haliclona (Gellius) marismedi;124;Haliclona (Gellius) marismedi;132820;0;Global estimate;;;NA;;20;;;
+284;0;1;Haliclona (Halichoclona) parietalis;125;Haliclona (Halichoclona) parietalis;132839;0;Global estimate;;;NA;;20;;;
+285;0;1;Haliclona (Haliclona);126;Haliclona (Haliclona);166575;0;Global estimate;;;NA;;20;;;
+286;0;1;Haliclona (Reniera) cinerea;127;Haliclona (Reniera) cinerea;166605;0;Global estimate;;;NA;;20;;;
+287;0;1;Haliclona (Reniera) citrina;128;Haliclona (Reniera) citrina;132787;0;Global estimate;;;NA;;20;;;
+288;0;1;Haliclona (Soestella) arenata;129;Haliclona (Soestella) arenata;166640;0;Global estimate;;;NA;;20;;;
+289;0;1;Haliclona;130;Haliclona sp.;131834;0;Global estimate;;;NA;;20;;;
+290;0;1;Siphonodictyon insidiosum;131;Siphonodictyon insidiosum;596685;0;Global estimate;;;NA;;20;;;
+291;0;1;Ircinia variabilis;132;Ircinia variabilis;132362;0;Global estimate;;;NA;;20;;;
+292;0;1;Sarcotragus spinosulus;133;Sarcotragus spinosulus;165086;0;Global estimate;;;NA;;20;;;
+293;0;1;Cacospongia mollior;134;Cacospongia mollior;132439;0;Global estimate;;;NA;;20;;;
+294;0;1;Spongia (Spongia) virgultosa;135;Spongia (Spongia) virgultosa;165250;0;Global estimate;;;NA;;20;;;
+296;0;1;Pleraplysilla spinifera;25;Pleraplysilla spinifera;132317;0;Global estimate;;;NA;;20;;;
+297;0;1;Caulerpa cylindracea;16;Caulerpa cylindracea;660621;65;Meloria Shoals, Area Marina Protetta Secche della Meloria, Livorno, Tuscany, Italy;43.5535;10.2481;4;<5 km;21;;;
+298;0;1;Womersleyella setacea;205;Womersleyella setacea;146371;65;Meloria Shoals, Area Marina Protetta Secche della Meloria, Livorno, Tuscany, Italy;43.5535;10.2481;4;<5 km;21;;;
+299;0;1;Acrothamnion preissii;206;Acrothamnion preissii;144488;65;Meloria Shoals, Area Marina Protetta Secche della Meloria, Livorno, Tuscany, Italy;43.5535;10.2481;4;<5 km;21;;;
+300;0;1;Caulerpa cylindracea;16;Caulerpa cylindracea;660621;66;Calafuria, Livorno, Tuscany, Italy;43.4774;10.3199;4;<5 km;21;;;
+301;0;1;Womersleyella setacea;205;Womersleyella setacea;146371;66;Calafuria, Livorno, Tuscany, Italy;43.4774;10.3199;4;<5 km;21;;;
+302;0;1;Acrothamnion preissii;206;Acrothamnion preissii;144488;66;Calafuria, Livorno, Tuscany, Italy;43.4774;10.3199;4;<5 km;21;;;
+304;0;1;Eunicella cavolini;4;Eunicella cavolini;125361;0;Global estimate;;;NA;;;22;;
+305;0;1;Paramuricea clavata;1;Paramuricea clavata;125387;0;Global estimate;;;NA;;;22;;
+306;0;1;Parazoanthus axinellae;207;Parazoanthus axinellae;101055;0;Global estimate;;;NA;;;22;;
+307;0;1;Myriapora truncata;11;Myriapora truncata;111435;0;Global estimate;;;NA;;23;;;
+308;0;1;Pentapora fascialis;12;Pentapora fascialis;111082;0;Global estimate;;;NA;;23;;;
+309;0;1;Schizoretepora serratimargo;312;Schizoretepora serratimargo;852833;0;Global estimate;;;NA;;23;;;
+310;0;1;Schizoporella mamillata;315;Schizoporella mamillata;1408048;0;Global estimate;;;NA;;23;;;
+311;0;1;Schizomavella;307;Schizomavella;110829;0;Global estimate;;;NA;;23;;;
+312;0;1;Caulerpa cylindracea;16;Caulerpa cylindracea;660621;69;Marine Natural Park of Cap Corse and Agriate (MNPCCA) ;42.8258;9.2972;2;> 10 km;24;;;
+313;0;1;Caulerpa cylindracea;16;Caulerpa cylindracea;660621;70;Scandola Nature Reserve (SNR);42.3549;8.5436;2;> 10 km;24;;;
+314;0;1;Caulerpa cylindracea;16;Caulerpa cylindracea;660621;71;Bonifacio Straits Nature Reserve (BNSR);41.3625;9.2326;2;> 10 km;24;;;
+315;0;1;Parazoanthus axinellae;207;Parazoanthus axinellae;101055;0;Global estimate;;;NA;;25;23;;
+316;0;1;Parazoanthus axinellae;207;Parazoanthus axinellae;101055;0;Global estimate;;;NA;;24;;;
+317;0;1;Parazoanthus brevitentacularis;208;Parazoanthus brevitentacularis;1798942;72;Punta de Cerro Gordo, Gualchos-Castell de Ferro;36.7022;-3.3949;5;<1 km;24;;;
+318;0;1;Parazoanthus brevitentacularis;208;Parazoanthus brevitentacularis;1798942;0;Global estimate;;;NA;;24;;;
+319;0;1;Parazoanthus brevitentacularis;208;Parazoanthus brevitentacularis;1798942;0;Global estimate;;;NA;;24;23;;
+320;0;1;Parazoanthus brevitentacularis;208;Parazoanthus brevitentacularis;1798942;0;Global estimate;;;NA;;25;23;;
+321;0;1;Parazoanthus brevitentacularis;208;Parazoanthus brevitentacularis;1798942;73;Benitez Beach, Ceuta, North Africa;35.8985;-5.3352;5;<1 km;25;23;;
+322;0;1;Parazoanthus brevitentacularis;208;Parazoanthus brevitentacularis;1798942;0;Global estimate;;;NA;;25;23;;
+323;0;1;Parazoanthus brevitentacularis;208;Parazoanthus brevitentacularis;1798942;0;Global estimate;;;NA;;24;;;
+324;0;2;Parazoanthus axinellae;207;Parazoanthus axinellae;101055;0;Global estimate;;;NA;;26;23;;
+326;0;1;Parazoanthus axinellae;207;Parazoanthus axinellae;101055;74;Illes Medes, Catalunya;42.0448;3.2249;5;<1 km;26;;;
+328;0;1;Alcyonium acaule;209;Alcyonium acaule;125331;0;Global estimate;;;NA;;;26;;
+361;0;4;Axinella polypoides;181;Axinella polypoides;132487;76;Tavolara-Punta Coda Cavallo;40.8932;9.7132;5;<1 km;28;;;
+362;0;4;Spongia (Spongia) lamella;216;Spongia lamella;556512;76;Tavolara-Punta Coda Cavallo;40.8932;9.7132;5;<1 km;28;;;
+363;0;4;Sarcotragus foetidus;217;Sarcotragus foetidus;132371;76;Tavolara-Punta Coda Cavallo;40.8932;9.7132;5;<1 km;28;;;
+364;0;4;Turbicellepora avicularis;51;Turbicellepora avicularis;111285;76;Tavolara-Punta Coda Cavallo;40.8932;9.7132;5;<1 km;28;;;
+365;0;4;Crella (Crella) elegans;167;Crella elegans;133464;76;Tavolara-Punta Coda Cavallo;40.8932;9.7132;5;<1 km;28;;;
+366;0;4;Astrospartus mediterraneus;215;Astrospartus mediterraneus;124963;76;Tavolara-Punta Coda Cavallo;40.8932;9.7132;5;<1 km;28;;;
+367;0;4;Alcyonium coralloides;41;Alcyonium coralloides;125332;76;Tavolara-Punta Coda Cavallo;40.8932;9.7132;5;<1 km;28;;;
+368;0;4;Simnia spelta;210;Simnia spelta;478341;76;Tavolara-Punta Coda Cavallo;40.8932;9.7132;5;<1 km;28;;;
+369;0;4;Adeonella calveti;50;Adeonella calveti;111055;76;Tavolara-Punta Coda Cavallo;40.8932;9.7132;5;<1 km;28;;;
+370;0;4;Pteria hirundo;61;Pteria hirundo;140891;76;Tavolara-Punta Coda Cavallo;40.8932;9.7132;5;<1 km;28;;;
+371;0;4;Salmacina sp.;211;Salmacina sp.;129578;76;Tavolara-Punta Coda Cavallo;40.8932;9.7132;5;<1 km;28;;;
+372;0;4;Filograna sp.;68;Filograna sp.;129563;76;Tavolara-Punta Coda Cavallo;40.8932;9.7132;5;<1 km;28;;;
+373;0;4;Candiella odhneri;212;Duvaucelia odhneri;748537;76;Tavolara-Punta Coda Cavallo;40.8932;9.7132;5;<1 km;28;;;
+374;0;4;Pentapora fascialis;12;Pentapora fascialis;111082;76;Tavolara-Punta Coda Cavallo;40.8932;9.7132;5;<1 km;28;;;
+376;0;4;Periclimenes scriptus;214;Periclimenes scriptus;107633;76;Tavolara-Punta Coda Cavallo;40.8932;9.7132;5;<1 km;28;;;
+377;0;4;Paramuricea clavata;1;Paramuricea clavata;125387;76;Tavolara-Punta Coda Cavallo;40.8932;9.7132;5;<1 km;;28;;
+378;0;4;Eunicella cavolini;4;Eunicella cavolini;125361;76;Tavolara-Punta Coda Cavallo;40.8932;9.7132;5;<1 km;;28;;
+379;0;4;Aplysina cavernicola;218;Aplysina cavernicola;133913;0;Global estimate;;;NA;;NS;31;;
+380;0;4;Aplysina cavernicola;218;Aplysina cavernicola;133913;79;Riou Archipelago, Marseille, France;43.1777;5.3972;6;Exact coordinates;31;;;
+381;0;4;Chondrosia reniformis;145;Chondrosia reniformis;134112;0;Global estimate;;;NA;;NS;31;;
+382;0;4;Chondrosia reniformis;145;Chondrosia reniformis;134112;80;Medes Islands Marine Protected Area (NW);42.05;3.2166;6;Exact coordinates;31;;;
+383;0;4;Haliclona (Halichoclona) fulva;197;Haliclona fulva;234279;0;Global estimate;;;NA;;NS;31;;
+384;0;4;Haliclona (Halichoclona) fulva;197;Haliclona fulva;234279;79;Riou Archipelago, Marseille, France;43.1777;5.3972;6;Exact coordinates;31;;;
+385;0;4;Petrosia (Petrosia) ficiformis;201;Petrosia ficiformis;132920;0;Global estimate;;;NA;;NS;31;;
+386;0;4;Petrosia (Petrosia) ficiformis;201;Petrosia ficiformis;132920;80;Medes Islands Marine Protected Area (NW);42.05;3.2166;6;Exact coordinates;31;;;
+387;0;4;Scalarispongia scalaris;219;Scalarispongia (Cacospongia) scalaris;ND;0;Global estimate;;;NA;;NS;31;;No record for said subgenus is found. Scalarispongia scalaris is the accepted name
+389;0;4;Spirastrella cunctatrix;220;Spirastrella cunctatrix;134235;0;Global estimate;;;NA;;NS;31;;
+390;0;4;Spirastrella cunctatrix;220;Spirastrella cunctatrix;134235;80;Medes Islands Marine Protected Area (NW);42.05;3.2166;6;Exact coordinates;31;;;
+391;0;4;Alcyonium acaule;209;Alcyonium acaule;125331;0;Global estimate;;;NA;;NS;31;;
+392;0;4;Alcyonium acaule;209;Alcyonium acaule;125331;80;Medes Islands Marine Protected Area (NW);42.05;3.2166;6;Exact coordinates;31;;;
+393;0;4;Caryophyllia (Caryophyllia) inornata;221;Caryophyllia inornata;1450184;79;Riou Archipelago, Marseille, France;43.1777;5.3972;6;Exact coordinates;31;;;
+394;0;4;Corallium rubrum;6;Corallium rubrum;125416;0;Global estimate;;;NA;;NS;31;;
+395;0;4;Corallium rubrum;6;Corallium rubrum;125416;79;Riou Archipelago, Marseille, France;43.1777;5.3972;6;Exact coordinates;31;;;
+396;0;12;Leptopsammia pruvoti;222;Leptopsammia pruvoti;135193;0;Global estimate;;;NA;;32;31;ns;
+397;0;4;Leptopsammia pruvoti;222;Leptopsammia pruvoti;135193;79;Riou Archipelago, Marseille, France;43.1777;5.3972;6;Exact coordinates;31;;;
+398;0;4;Gregariella semigranata;310;Gregariella semigranata;140453;0;Global estimate;;;NA;;33;;;
+399;0;4;Gregariella semigranata;310;Gregariella semigranata;140453;0;Global estimate;;;NA;;;33;;
+402;0;4;Axinella polypoides;181;Axinella polypoides;132487;82;Isuelina, Portofino  Marine Protected Area;44.3218;9.1462;5;<1 km;34;;;
+403;0;4;Axinella polypoides;181;Axinella polypoides;132487;82;Isuelina, Portofino  Marine Protected Area;44.3218;9.1462;5;<1 km;34;;;
+404;0;4;Plakina trilopha;224;Plakina trilopha;133933;83;Santo Stefano Shoal;43.8361;7.9293;5;<1 km;35;;;
+405;0;4;Plakinastrella copiosa;76;Plakinastrella copiosa;133934;83;Santo Stefano Shoal;43.8361;7.9293;5;<1 km;35;;;
+406;0;4;Plakortis simplex;77;Plakortis simplex;133938;83;Santo Stefano Shoal;43.8361;7.9293;5;<1 km;35;;;
+407;0;4;Samus anonymus;78;Samus anonymus;171271;83;Santo Stefano Shoal;43.8361;7.9293;5;<1 km;35;;;
+408;0;4;Stelletta grubii;79;Stelletta grubii;133974;83;Santo Stefano Shoal;43.8361;7.9293;5;<1 km;35;;;
+409;0;4;Jaspis johnstonii;83;Jaspis johnstonii;134000;83;Santo Stefano Shoal;43.8361;7.9293;5;<1 km;35;;;
+410;0;4;Calthropella (Calthropella) sp.;86;Calthropella (Calthropella) sp.;170042;83;Santo Stefano Shoal;43.8361;7.9293;5;<1 km;35;;;
+411;0;4;Penares euastrum;84;Penares euastrum;597207;83;Santo Stefano Shoal;43.8361;7.9293;5;<1 km;35;;;
+412;0;4;Erylus discophorus;87;Erylus discophorus;134011;83;Santo Stefano Shoal;43.8361;7.9293;5;<1 km;35;;;
+413;0;4;Geodia conchilega;88;Geodia conchilega;134024;83;Santo Stefano Shoal;43.8361;7.9293;5;<1 km;35;;;
+414;0;4;Geodia cydonium;89;Geodia cydonium;134025;83;Santo Stefano Shoal;43.8361;7.9293;5;<1 km;35;;;
+415;0;4;Poecillastra compressa;91;Pachastrella compressa;234412;83;Santo Stefano Shoal;43.8361;7.9293;5;<1 km;35;;;
+416;0;4;Dercitus (Stoeba) plicatus;85;Dercitus (Stoeba) plicatus;555693;83;Santo Stefano Shoal;43.8361;7.9293;5;<1 km;35;;;
+417;0;4;Triptolemma simplex;92;Triptolemma simplex;170324;83;Santo Stefano Shoal;43.8361;7.9293;5;<1 km;35;;;
+418;0;4;Cliona celata;94;Cliona celata;134121;83;Santo Stefano Shoal;43.8361;7.9293;5;<1 km;35;;;
+419;0;4;Cliona janitrix;95;Cliona janitrix;134129;83;Santo Stefano Shoal;43.8361;7.9293;5;<1 km;35;;;
+420;0;4;Cliona sp.;97;Cliona sp.;170319;83;Santo Stefano Shoal;43.8361;7.9293;5;<1 km;35;;;
+421;0;4;Diplastrella bistellata;104;Diplastrella bistellata;134317;83;Santo Stefano Shoal;43.8361;7.9293;5;<1 km;35;;;
+422;0;4;Aaptos aaptos;105;Aaptos aaptos;134241;83;Santo Stefano Shoal;43.8361;7.9293;5;<1 km;35;;;
+423;0;4;Pseudosuberites sulphureus;140;Pseudosuberites sulphureus;134260;83;Santo Stefano Shoal;43.8361;7.9293;5;<1 km;35;;;
+424;0;4;Suberites sp.;143;Suberites sp.;132072;83;Santo Stefano Shoal;43.8361;7.9293;5;<1 km;35;;;
+425;0;4;Timea unistellata;108;Timea unistellata;134335;83;Santo Stefano Shoal;43.8361;7.9293;5;<1 km;35;;;
+426;0;4;Dotona pulchella mediterranea;98;Dotona pulchella mediterranea;170404;83;Santo Stefano Shoal;43.8361;7.9293;5;<1 km;35;;;
+427;0;4;Spiroxya heteroclita;100;Spiroxya heteroclita;134238;83;Santo Stefano Shoal;43.8361;7.9293;5;<1 km;35;;;
+428;0;4;Chondrosia reniformis;145;Chondrosia reniformis;134112;83;Santo Stefano Shoal;43.8361;7.9293;5;<1 km;35;;;
+429;0;4;Clathria (Microciona) toxivaria;151;Clathria (Microciona) toxivaria;408856;83;Santo Stefano Shoal;43.8361;7.9293;5;<1 km;35;;;
+430;0;4;Clathria (Microciona) sp.;111;Clathria (Microciona) sp.;131868;83;Santo Stefano Shoal;43.8361;7.9293;5;<1 km;35;;;
+431;0;4;Eurypon major;158;Eurypon sp.;133115;83;Santo Stefano Shoal;43.8361;7.9293;5;<1 km;35;;;
+433;0;4;Eurypon sp.;161;Eurypon sp.;131882;83;Santo Stefano Shoal;43.8361;7.9293;5;<1 km;35;;;
+434;0;4;Crambe crambe;166;Crambe crambe;133445;83;Santo Stefano Shoal;43.8361;7.9293;5;<1 km;35;;;
+435;0;4;Crella (Grayella) pulvinar;169;Crella (Grayella) pulvinar;169061;83;Santo Stefano Shoal;43.8361;7.9293;5;<1 km;35;;;
+436;0;4;Hemimycale columella;170;Hemimycale columella;133543;83;Santo Stefano Shoal;43.8361;7.9293;5;<1 km;35;;;
+437;0;4;Hymedesmia (Hymedesmia) baculifera;113;Hymedesmia (Hymedesmia) baculifera;133547;83;Santo Stefano Shoal;43.8361;7.9293;5;<1 km;35;;;
+438;0;4;Hymedesmia (Hymedesmia) cf. gracilisigma;227;Hymedesmia (Hymedesmia) cf. gracilisigma;cf133576;83;Santo Stefano Shoal;43.8361;7.9293;5;<1 km;35;;;
+439;0;4;Hymedesmia sp.;171;Hymedesmia sp.;131950;83;Santo Stefano Shoal;43.8361;7.9293;5;<1 km;35;;;
+440;0;4;Phorbas fictitius;173;Phorbas fictitius;133679;83;Santo Stefano Shoal;43.8361;7.9293;5;<1 km;35;;;
+441;0;4;Axinella damicornis;180;Axinella damicornis;132472;83;Santo Stefano Shoal;43.8361;7.9293;5;<1 km;35;;;
+442;0;4;Bubaris carcisis;118;Bubaris carcisis;132517;83;Santo Stefano Shoal;43.8361;7.9293;5;<1 km;35;;;
+443;0;4;Acanthella acuta;189;Acanthella acuta;132455;83;Santo Stefano Shoal;43.8361;7.9293;5;<1 km;35;;;
+444;0;4;Dictyonella incisa;190;Dictyonella incisa;132550;83;Santo Stefano Shoal;43.8361;7.9293;5;<1 km;35;;;
+445;0;4;Agelas oroides;196;Agelas oroides;132454;83;Santo Stefano Shoal;43.8361;7.9293;5;<1 km;35;;;
+446;0;4;Dendroxea lenis;122;Dendroxea lenis;132768;83;Santo Stefano Shoal;43.8361;7.9293;5;<1 km;35;;;
+447;0;4;Haliclona (Haliclona) sp.;126;Haliclona (Haliclona) sp.;166575;83;Santo Stefano Shoal;43.8361;7.9293;5;<1 km;35;;;
+448;0;4;Siphonodictyon insidiosum;131;Aka insidiosa;166915;83;Santo Stefano Shoal;43.8361;7.9293;5;<1 km;35;;;
+449;0;4;Petrosia (Petrosia) ficiformis;201;Petrosia (Petrosia) ficiformis;166837;83;Santo Stefano Shoal;43.8361;7.9293;5;<1 km;35;;;
+450;0;4;Spongia (Spongia) virgultosa;135;Spongia (Spongia) virgultosa;165250;83;Santo Stefano Shoal;43.8361;7.9293;5;<1 km;35;;;
+451;0;4;Dysidea sp.;136;Dysidea sp.;131745;83;Santo Stefano Shoal;43.8361;7.9293;5;<1 km;35;;;
+452;0;4;Pleraplysilla spinifera;25;Pleraplysilla spinifera;132317;83;Santo Stefano Shoal;43.8361;7.9293;5;<1 km;35;;;
+453;0;4;Stelletta lactea;80;Stelletta lactea;133977;84;Bogliasco, Ligurian Sea, Italy;44.3759;9.0661;5;<1 km;35;;;
+454;0;4;Jaspis incrustans;82;Jaspis incrustans;133999;84;Bogliasco, Ligurian Sea, Italy;44.3759;9.0661;5;<1 km;35;;;
+455;0;4;Jaspis johnstonii;83;Jaspis johnstonii;134000;84;Bogliasco, Ligurian Sea, Italy;44.3759;9.0661;5;<1 km;35;;;
+456;0;4;Dercitus (Stoeba) plicatus;85;Dercitus (Stoeba) plicatus;555693;84;Bogliasco, Ligurian Sea, Italy;44.3759;9.0661;5;<1 km;35;;;
+457;0;4;Cliona viridis;9;Cliona viridis;134146;84;Bogliasco, Ligurian Sea, Italy;44.3759;9.0661;5;<1 km;35;;;
+458;0;4;Spirastrella cunctatrix;220;Spirastrella cunctatrix;134235;84;Bogliasco, Ligurian Sea, Italy;44.3759;9.0661;5;<1 km;35;;;
+459;0;4;Terpios gelatinosus;144;Terpios gelatinosa;170892;84;Bogliasco, Ligurian Sea, Italy;44.3759;9.0661;5;<1 km;35;;;
+460;0;4;Chondrosia reniformis;145;Chondrosia reniformis;134112;84;Bogliasco, Ligurian Sea, Italy;44.3759;9.0661;5;<1 km;35;;;
+461;0;4;Eurypon clavatum;154;Eurypon clavatum;133107;84;Bogliasco, Ligurian Sea, Italy;44.3759;9.0661;5;<1 km;35;;;
+462;0;4;Eurypon sp.;161;Eurypon sp.;131882;84;Bogliasco, Ligurian Sea, Italy;44.3759;9.0661;5;<1 km;35;;;
+463;0;4;Crambe crambe;166;Crambe crambe;133445;84;Bogliasco, Ligurian Sea, Italy;44.3759;9.0661;5;<1 km;35;;;
+464;0;4;Hymedesmia (Hymedesmia) cf. gracilisigma;227;Hymedesmia (Hymedesmia) cf. gracilisigma;133576;84;Bogliasco, Ligurian Sea, Italy;44.3759;9.0661;5;<1 km;35;;;
+465;0;4;Phorbas tenacior;176;Phorbas tenacior;133693;84;Bogliasco, Ligurian Sea, Italy;44.3759;9.0661;5;<1 km;35;;;
+466;0;4;Acanthella acuta;189;Acanthella acuta;132455;84;Bogliasco, Ligurian Sea, Italy;44.3759;9.0661;5;<1 km;35;;;
+467;0;4;Dictyonella incisa;190;Dictyonella incisa;132550;84;Bogliasco, Ligurian Sea, Italy;44.3759;9.0661;5;<1 km;35;;;
+468;0;4;Halichondria (Halichondria) genitrix;120;Halichondria (Halichondria) genitrix;165823;84;Bogliasco, Ligurian Sea, Italy;44.3759;9.0661;5;<1 km;35;;;
+469;0;4;Halichondria sp.;195;Halichondria sp.;131807;84;Bogliasco, Ligurian Sea, Italy;44.3759;9.0661;5;<1 km;35;;;
+470;0;4;Agelas oroides;196;Agelas oroides;132454;84;Bogliasco, Ligurian Sea, Italy;44.3759;9.0661;5;<1 km;35;;;
+471;0;4;Haliclona (Gellius) lacazei;228;Haliclona (Gellius) lacazei;180826;84;Bogliasco, Ligurian Sea, Italy;44.3759;9.0661;5;<1 km;35;;;
+472;0;4;Haliclona (Halichoclona) fulva;197;Haliclona (Halichoclona) fulva;132802;84;Bogliasco, Ligurian Sea, Italy;44.3759;9.0661;5;<1 km;35;;;
+473;0;4;Haliclona (Soestella) valliculata;229;Haliclona (Soestella) valliculata;166651;84;Bogliasco, Ligurian Sea, Italy;44.3759;9.0661;5;<1 km;35;;;
+474;0;4;Oceanapia sp.;230;Oceanapia sp.;131852;84;Bogliasco, Ligurian Sea, Italy;44.3759;9.0661;5;<1 km;35;;;
+475;0;4;Ircinia variabilis;132;Ircinia variabilis;132362;84;Bogliasco, Ligurian Sea, Italy;44.3759;9.0661;5;<1 km;35;;;
+476;0;4;Spongia (Spongia) virgultosa;135;Spongia (Spongia) virgultosa;165250;84;Bogliasco, Ligurian Sea, Italy;44.3759;9.0661;5;<1 km;35;;;
+477;0;4;Plakortis simplex;77;Plakortis simplex;133938;57;Punta del Faro, Portofino Promontory, Ligurian Sea, Italy;44.2987;9.219;5;<1 km;35;;;
+478;0;4;Jaspis johnstonii;83;Jaspis johnstonii;134000;57;Punta del Faro, Portofino Promontory, Ligurian Sea, Italy;44.2987;9.219;5;<1 km;35;;;
+479;0;4;Pachastrella monilifera;90;Pachastrella monilifera;134078;57;Punta del Faro, Portofino Promontory, Ligurian Sea, Italy;44.2987;9.219;5;<1 km;35;;;
+480;0;4;Poecillastra compressa;91;Poecillastra compressa;134083;57;Punta del Faro, Portofino Promontory, Ligurian Sea, Italy;44.2987;9.219;5;<1 km;35;;;
+481;0;4;Dercitus (Stoeba) plicatus;85;Dercitus (Stoeba) plicatus;555693;57;Punta del Faro, Portofino Promontory, Ligurian Sea, Italy;44.2987;9.219;5;<1 km;35;;;
+482;0;4;Triptolemma simplex;92;Triptolemma simplex;170324;57;Punta del Faro, Portofino Promontory, Ligurian Sea, Italy;44.2987;9.219;5;<1 km;35;;;
+483;0;4;Delectona ciconiae;102;Delectona ciconiae;134149;57;Punta del Faro, Portofino Promontory, Ligurian Sea, Italy;44.2987;9.219;5;<1 km;35;;;
+484;0;4;Cliona sp.;97;Cliona sp.;170319;57;Punta del Faro, Portofino Promontory, Ligurian Sea, Italy;44.2987;9.219;5;<1 km;35;;;
+485;0;4;Timea stellata;107;Timea stellata;134330;57;Punta del Faro, Portofino Promontory, Ligurian Sea, Italy;44.2987;9.219;5;<1 km;35;;;
+486;0;4;Chondrosia reniformis;145;Chondrosia reniformis;134112;57;Punta del Faro, Portofino Promontory, Ligurian Sea, Italy;44.2987;9.219;5;<1 km;35;;;
+487;0;4;Acarnus souriei;109;Acarnus souriei;167351;57;Punta del Faro, Portofino Promontory, Ligurian Sea, Italy;44.2987;9.219;5;<1 km;35;;;
+488;0;4;Clathria (Microciona) sp.;232;Clathria (Microciona) sp.;131868;57;Punta del Faro, Portofino Promontory, Ligurian Sea, Italy;44.2987;9.219;5;<1 km;35;;;
+489;0;4;Eurypon major;158;Eurypon major;133115;57;Punta del Faro, Portofino Promontory, Ligurian Sea, Italy;44.2987;9.219;5;<1 km;35;;;
+491;0;4;Crambe crambe;166;Crambe crambe;133445;57;Punta del Faro, Portofino Promontory, Ligurian Sea, Italy;44.2987;9.219;5;<1 km;35;;;
+492;0;4;Crella (Grayella) pulvinar;169;Crella (Grayella) pulvinar;169061;57;Punta del Faro, Portofino Promontory, Ligurian Sea, Italy;44.2987;9.219;5;<1 km;35;;;
+493;0;4;Hymedesmia sp.;171;Hymedesmia sp.;131950;57;Punta del Faro, Portofino Promontory, Ligurian Sea, Italy;44.2987;9.219;5;<1 km;35;;;
+495;0;4;Merlia normani;117;Merlia normani;168482;57;Punta del Faro, Portofino Promontory, Ligurian Sea, Italy;44.2987;9.219;5;<1 km;35;;;
+496;0;4;Axinella damicornis;180;Axinella damicornis;132472;57;Punta del Faro, Portofino Promontory, Ligurian Sea, Italy;44.2987;9.219;5;<1 km;35;;;
+497;0;4;Halichondria sp.;195;Halichondria sp.;131807;57;Punta del Faro, Portofino Promontory, Ligurian Sea, Italy;44.2987;9.219;5;<1 km;35;;;
+498;0;4;Haliclona (Halichoclona) fulva;197;Haliclona (Halichoclona) fulva;132802;57;Punta del Faro, Portofino Promontory, Ligurian Sea, Italy;44.2987;9.219;5;<1 km;35;;;
+499;0;4;Haliclona (Reniera) sp.;198;Haliclona (Reniera) sp.;131834;57;Punta del Faro, Portofino Promontory, Ligurian Sea, Italy;44.2987;9.219;5;<1 km;35;;;
+500;0;4;Haliclona (Soestella) mucosa;199;Haliclona (Soestella) mucosa;166647;57;Punta del Faro, Portofino Promontory, Ligurian Sea, Italy;44.2987;9.219;5;<1 km;35;;;
+501;0;4;Siphonodictyon insidiosum;131;Aka insidiosa;166915;57;Punta del Faro, Portofino Promontory, Ligurian Sea, Italy;44.2987;9.219;5;<1 km;35;;;
+502;0;4;Petrosia (Petrosia) ficiformis;201;Petrosia (Petrosia) ficiformis;166837;57;Punta del Faro, Portofino Promontory, Ligurian Sea, Italy;44.2987;9.219;5;<1 km;35;;;
+503;0;4;Spongia (Spongia) virgultosa;135;Spongia (Spongia) virgultosa;165250;57;Punta del Faro, Portofino Promontory, Ligurian Sea, Italy;44.2987;9.219;5;<1 km;35;;;
+504;0;4;Oscarella sp.;223;Oscarella sp.;131979;85;Punta Manara;44.2474;9.4052;5;<1 km;35;;;
+505;0;4;Erylus discophorus;87;Erylus discophorus;134011;85;Punta Manara;44.2474;9.4052;5;<1 km;35;;;
+506;0;4;Dercitus (Stoeba) plicatus;85;Dercitus (Stoeba) plicatus;555693;85;Punta Manara;44.2474;9.4052;5;<1 km;35;;;
+507;0;4;Cliona celata;94;Cliona celata;134121;85;Punta Manara;44.2474;9.4052;5;<1 km;35;;;
+508;0;4;Cliona janitrix;95;Cliona janitrix;134129;85;Punta Manara;44.2474;9.4052;5;<1 km;35;;;
+510;0;4;Terpios gelatinosus;144;Terpios gelatinosa;170892;85;Punta Manara;44.2474;9.4052;5;<1 km;35;;;
+511;0;4;Chondrosia reniformis;145;Chondrosia reniformis;134112;85;Punta Manara;44.2474;9.4052;5;<1 km;35;;;
+512;0;4;Eurypon clavatum;154;Eurypon clavatum;133107;85;Punta Manara;44.2474;9.4052;5;<1 km;35;;;
+513;0;4;Eurypon major;158;Eurypon major;133115;85;Punta Manara;44.2474;9.4052;5;<1 km;35;;;
+515;0;4;Eurypon sp.;161;Eurypon sp.;131882;85;Punta Manara;44.2474;9.4052;5;<1 km;35;;;
+516;0;4;Raspaciona aculeata;162;Raspaciona aculeata;133139;85;Punta Manara;44.2474;9.4052;5;<1 km;35;;;
+517;0;4;Crella (Grayella) pulvinar;169;Crella (Grayella) pulvinar;169061;85;Punta Manara;44.2474;9.4052;5;<1 km;35;;;
+518;0;4;Phorbas fictitius;173;Phorbas fictitius;133679;85;Punta Manara;44.2474;9.4052;5;<1 km;35;;;
+519;0;4;Phorbas sp.;177;Phorbas sp.;131953;85;Punta Manara;44.2474;9.4052;5;<1 km;35;;;
+520;0;4;Plocamionida ambigua;115;Plocamionida ambigua;133694;85;Punta Manara;44.2474;9.4052;5;<1 km;35;;;
+521;0;4;Axinella polypoides;181;Axinella polypoides;132487;85;Punta Manara;44.2474;9.4052;5;<1 km;35;;;
+522;0;4;Phakellia sp.;183;Phakellia sp.;131779;85;Punta Manara;44.2474;9.4052;5;<1 km;35;;;
+523;0;4;Acanthella acuta;189;Acanthella acuta;132455;85;Punta Manara;44.2474;9.4052;5;<1 km;35;;;
+524;0;4;Dictyonella incisa;190;Dictyonella incisa;132550;85;Punta Manara;44.2474;9.4052;5;<1 km;35;;;
+525;0;4;Haliclona (Halichoclona) fulva;197;Haliclona (Halichoclona) fulva;132802;85;Punta Manara;44.2474;9.4052;5;<1 km;35;;;
+526;0;4;Haliclona (Halichoclona) parietalis;125;Haliclona (Halichoclona) parietalis;132839;85;Punta Manara;44.2474;9.4052;5;<1 km;35;;;
+527;0;4;Haliclona (Reniera) griessingeri;243;Haliclona (Reniera) griessingeri;166611;85;Punta Manara;44.2474;9.4052;5;<1 km;35;;;
+528;0;4;Haliclona sp.;130;Haliclona sp.;131834;85;Punta Manara;44.2474;9.4052;5;<1 km;35;;;
+529;0;4;Petrosia (Petrosia) clavata;200;Petrosia (Petrosia) clavata;166827;85;Punta Manara;44.2474;9.4052;5;<1 km;35;;;
+530;0;4;Sycon cf. humboldti;244;Sycon cf. humboldti;cf132254;86;Porto Cesareo MPA, Ionian Sea;40.2132;17.8689;5;<1 km;36;;;
+531;0;4;Eurypon gracile;157;Eurypon gracilis;1548891;86;Porto Cesareo MPA, Ionian Sea;40.2132;17.8689;5;<1 km;36;;;
+532;0;4;Eurypon major;158;Eurypon major;133115;86;Porto Cesareo MPA, Ionian Sea;40.2132;17.8689;5;<1 km;36;;;
+533;0;4;Eurypon viride;225;Eurypon viride;168071;86;Porto Cesareo MPA, Ionian Sea;40.2132;17.8689;5;<1 km;36;;;
+534;0;4;Eurypon sp.;161;Eurypon sp.;131882;86;Porto Cesareo MPA, Ionian Sea;40.2132;17.8689;5;<1 km;36;;;
+535;0;4;Axinella damicornis;180;Axinella damicornis;132472;86;Porto Cesareo MPA, Ionian Sea;40.2132;17.8689;5;<1 km;36;;;
+536;0;4;Axinella verrucosa;182;Axinella verrucosa;132499;86;Porto Cesareo MPA, Ionian Sea;40.2132;17.8689;5;<1 km;36;;;
+537;0;4;Acanthella acuta;189;Acanthella acuta;132455;86;Porto Cesareo MPA, Ionian Sea;40.2132;17.8689;5;<1 km;36;;;
+538;0;4;Dictyonella marsillii;191;Dictyonella marsilii;mispelled;86;Porto Cesareo MPA, Ionian Sea;40.2132;17.8689;5;<1 km;36;;;
+539;0;4;Bubaris carcisis;118;Bubaris carcisis;132517;86;Porto Cesareo MPA, Ionian Sea;40.2132;17.8689;5;<1 km;36;;;
+540;0;4;Cliona celata;94;Cliona celata;134121;86;Porto Cesareo MPA, Ionian Sea;40.2132;17.8689;5;<1 km;36;;;
+541;0;4;Cliona cf. celata;239;Cliona cf. celata;cf134121;86;Porto Cesareo MPA, Ionian Sea;40.2132;17.8689;5;<1 km;36;;;
+542;0;4;Cliona janitrix;95;Cliona janitrix;134129;86;Porto Cesareo MPA, Ionian Sea;40.2132;17.8689;5;<1 km;36;;;
+544;0;4;Cliona viridis;9;Cliona viridis;134146;86;Porto Cesareo MPA, Ionian Sea;40.2132;17.8689;5;<1 km;36;;;
+545;0;4;Cliona sp.;97;Cliona sp.;170319;86;Porto Cesareo MPA, Ionian Sea;40.2132;17.8689;5;<1 km;36;;;
+546;0;4;Pione vastifica;226;Pione vastifica;157411;86;Porto Cesareo MPA, Ionian Sea;40.2132;17.8689;5;<1 km;36;;;
+547;0;4;Diplastrella bistellata;104;Diplastrella bistellata;134317;86;Porto Cesareo MPA, Ionian Sea;40.2132;17.8689;5;<1 km;36;;;
+548;0;4;Diplastrella ornata;231;Diplastrella ornata;134318;86;Porto Cesareo MPA, Ionian Sea;40.2132;17.8689;5;<1 km;36;;;
+549;0;4;Spirastrella cunctatrix;220;Spirastrella cunctatrix;134235;86;Porto Cesareo MPA, Ionian Sea;40.2132;17.8689;5;<1 km;36;;;
+550;0;4;Haliclona sp.;130;Haliclona sp.;131834;86;Porto Cesareo MPA, Ionian Sea;40.2132;17.8689;5;<1 km;36;;;
+551;0;4;Petrosia (Petrosia) ficiformis;201;Petrosia (Petrosia) ficiformis;166837;86;Porto Cesareo MPA, Ionian Sea;40.2132;17.8689;5;<1 km;36;;;
+552;0;4;Siphonodictyon infestum;242;Siphonodictyon infestum;596684;86;Porto Cesareo MPA, Ionian Sea;40.2132;17.8689;5;<1 km;36;;;
+553;0;4;Lissodendoryx (Anomodoryx) cavernosa;112;Lissodendoryx (Anomodoryx) cavernosa;134438;86;Porto Cesareo MPA, Ionian Sea;40.2132;17.8689;5;<1 km;36;;;
+554;0;4;Crambe crambe;166;Crambe crambe;133445;86;Porto Cesareo MPA, Ionian Sea;40.2132;17.8689;5;<1 km;36;;;
+555;0;4;Phorbas dives;233;Phorbas dives;133676;86;Porto Cesareo MPA, Ionian Sea;40.2132;17.8689;5;<1 km;36;;;
+556;0;4;Phorbas tenacior;176;Phorbas tenacior;133693;86;Porto Cesareo MPA, Ionian Sea;40.2132;17.8689;5;<1 km;36;;;
+557;0;4;Mycale (Aegogropila) tunicata;234;Mycale (Aegogropila) tunicata;168550;86;Porto Cesareo MPA, Ionian Sea;40.2132;17.8689;5;<1 km;36;;;
+558;0;4;Mycale (Mycale) lingua;235;Mycale (Mycale) lingua;168640;86;Porto Cesareo MPA, Ionian Sea;40.2132;17.8689;5;<1 km;36;;;
+559;0;4;Myxilla (Myxilla) rosacea;236;Myxilla (Myxilla) rosacea;169488;86;Porto Cesareo MPA, Ionian Sea;40.2132;17.8689;5;<1 km;36;;;
+560;0;4;Polymastia sp.;139;Polymastia sp.;132046;86;Porto Cesareo MPA, Ionian Sea;40.2132;17.8689;5;<1 km;36;;;
+561;0;4;Halichondria (Halichondria) cf. bowerbanki;237;Halichondria (Halichondria) cf. bowerbanki;cf165801;86;Porto Cesareo MPA, Ionian Sea;40.2132;17.8689;5;<1 km;36;;;
+562;0;4;Halichondria (Halichondria) genitrix;120;Halichondria (Halichondria) genitrix;165823;86;Porto Cesareo MPA, Ionian Sea;40.2132;17.8689;5;<1 km;36;;;
+563;0;4;Aaptos aaptos;105;Aaptos aaptos;134241;86;Porto Cesareo MPA, Ionian Sea;40.2132;17.8689;5;<1 km;36;;;
+564;0;4;Suberites sp.;143;Suberites sp.;132072;86;Porto Cesareo MPA, Ionian Sea;40.2132;17.8689;5;<1 km;36;;;
+565;0;4;Tethya aurantium;238;Tethya aurantium;134311;86;Porto Cesareo MPA, Ionian Sea;40.2132;17.8689;5;<1 km;36;;;
+566;0;4;Timea stellata;107;Timea stellata;134330;86;Porto Cesareo MPA, Ionian Sea;40.2132;17.8689;5;<1 km;36;;;
+567;0;4;Dercitus (Stoeba) plicatus;85;Dercitus (Stoeba) plicatus;555693;86;Porto Cesareo MPA, Ionian Sea;40.2132;17.8689;5;<1 km;36;;;
+568;0;4;Jaspis incrustans;82;Jaspis incrustans;133999;86;Porto Cesareo MPA, Ionian Sea;40.2132;17.8689;5;<1 km;36;;;
+569;0;4;Jaspis johnstonii;83;Jaspis johnstonii;134000;86;Porto Cesareo MPA, Ionian Sea;40.2132;17.8689;5;<1 km;36;;;
+570;0;4;Stelletta stellata;81;Stelletta stellata;133985;86;Porto Cesareo MPA, Ionian Sea;40.2132;17.8689;5;<1 km;36;;;
+571;0;4;Stelletta grubii;79;Stelletta grubii;133974;86;Porto Cesareo MPA, Ionian Sea;40.2132;17.8689;5;<1 km;36;;;
+572;0;4;Calthropella (Corticellopsis) recondita;240;Calthropella (Corticellopsis) recondita;555834;86;Porto Cesareo MPA, Ionian Sea;40.2132;17.8689;5;<1 km;36;;;
+573;0;4;Geodia conchilega;88;Geodia conchilega;134024;86;Porto Cesareo MPA, Ionian Sea;40.2132;17.8689;5;<1 km;36;;;
+574;0;4;Geodia cydonium;89;Geodia cydonium;134025;86;Porto Cesareo MPA, Ionian Sea;40.2132;17.8689;5;<1 km;36;;;
+575;0;4;Penares helleri;241;Penares helleri;133961;86;Porto Cesareo MPA, Ionian Sea;40.2132;17.8689;5;<1 km;36;;;
+576;0;4;Spongia (Spongia) officinalis;202;Spongia (Spongia) officinalis;165220;86;Porto Cesareo MPA, Ionian Sea;40.2132;17.8689;5;<1 km;36;;;
+577;0;4;Spongia (Spongia) virgultosa;135;Spongia (Spongia) virgultosa;165250;86;Porto Cesareo MPA, Ionian Sea;40.2132;17.8689;5;<1 km;36;;;
+578;0;4;Oscarella sp.;223;Oscarella sp.;131979;86;Porto Cesareo MPA, Ionian Sea;40.2132;17.8689;5;<1 km;36;;;
+579;0;4;Corallium rubrum;6;Corallium rubrum;125416;87;Calafuria, Ligurian Sea;43.4664;10.3216;5;<1 km;37;;;
+580;0;4;Corallium rubrum;6;Corallium rubrum;125416;87;Calafuria, Ligurian Sea;43.4664;10.3216;5;<1 km;37;;;
+581;0;4;Corallium rubrum;6;Corallium rubrum;125416;87;Calafuria, Ligurian Sea;43.4664;10.3216;5;<1 km;37;;;
+582;0;4;Corallium rubrum;6;Corallium rubrum;125416;87;Calafuria, Ligurian Sea;43.4664;10.3216;5;<1 km;37;;;
+583;0;4;Corallium rubrum;6;Corallium rubrum;125416;87;Calafuria, Ligurian Sea;43.4664;10.3216;5;<1 km;37;;;
+584;0;4;Corallium rubrum;6;Corallium rubrum;125416;87;Calafuria, Ligurian Sea;43.4664;10.3216;5;<1 km;37;;;
+585;0;12;Corallium rubrum;6;Corallium rubrum;125416;87;Calafuria, Ligurian Sea;43.4664;10.3216;5;<1 km;37;;;
+586;0;4;Corallium rubrum;6;Corallium rubrum;125416;87;Calafuria, Ligurian Sea;43.4664;10.3216;5;<1 km;37;;;
+587;0;4;Corallium rubrum;6;Corallium rubrum;125416;87;Calafuria, Ligurian Sea;43.4664;10.3216;5;<1 km;37;;;
+588;0;4;Corallium rubrum;6;Corallium rubrum;125416;87;Calafuria, Ligurian Sea;43.4664;10.3216;5;<1 km;37;;;
+589;0;4;Corallium rubrum;6;Corallium rubrum;125416;87;Calafuria, Ligurian Sea;43.4664;10.3216;5;<1 km;37;;;
+590;0;4;Corallium rubrum;6;Corallium rubrum;125416;87;Calafuria, Ligurian Sea;43.4664;10.3216;5;<1 km;37;;;
+591;0;4;Corallium rubrum;6;Corallium rubrum;125416;87;Calafuria, Ligurian Sea;43.4664;10.3216;5;<1 km;37;;;
+592;0;4;Corallium rubrum;6;Corallium rubrum;125416;87;Calafuria, Ligurian Sea;43.4664;10.3216;5;<1 km;37;;;
+593;0;4;Corallium rubrum;6;Corallium rubrum;125416;87;Calafuria, Ligurian Sea;43.4664;10.3216;5;<1 km;37;;;
+594;0;4;Corallium rubrum;6;Corallium rubrum;125416;87;Calafuria, Ligurian Sea;43.4664;10.3216;5;<1 km;37;;;
+595;0;4;Corallium rubrum;6;Corallium rubrum;125416;87;Calafuria, Ligurian Sea;43.4664;10.3216;5;<1 km;37;;;
+596;0;4;Corallium rubrum;6;Corallium rubrum;125416;87;Calafuria, Ligurian Sea;43.4664;10.3216;5;<1 km;37;;;
+597;0;4;Corallium rubrum;6;Corallium rubrum;125416;87;Calafuria, Ligurian Sea;43.4664;10.3216;5;<1 km;37;;;
+598;0;4;Corallium rubrum;6;Corallium rubrum;125416;87;Calafuria, Ligurian Sea;43.4664;10.3216;5;<1 km;37;;;
+599;0;4;Corallium rubrum;6;Corallium rubrum;125416;87;Calafuria, Ligurian Sea;43.4664;10.3216;5;<1 km;37;;;
+600;0;4;Corallium rubrum;6;Corallium rubrum;125416;87;Calafuria, Ligurian Sea;43.4664;10.3216;5;<1 km;37;;;
+601;0;4;Corallium rubrum;6;Corallium rubrum;125416;87;Calafuria, Ligurian Sea;43.4664;10.3216;5;<1 km;37;;;
+602;0;4;Corallium rubrum;6;Corallium rubrum;125416;87;Calafuria, Ligurian Sea;43.4664;10.3216;5;<1 km;37;;;
+603;0;4;Corallium rubrum;6;Corallium rubrum;125416;87;Calafuria, Ligurian Sea;43.4664;10.3216;5;<1 km;37;;;
+604;0;4;Corallium rubrum;6;Corallium rubrum;125416;87;Calafuria, Ligurian Sea;43.4664;10.3216;5;<1 km;37;;;
+605;0;4;Corallium rubrum;6;Corallium rubrum;125416;87;Calafuria, Ligurian Sea;43.4664;10.3216;5;<1 km;37;;;
+606;0;4;Corallium rubrum;6;Corallium rubrum;125416;87;Calafuria, Ligurian Sea;43.4664;10.3216;5;<1 km;37;;;
+607;0;4;Corallium rubrum;6;Corallium rubrum;125416;87;Calafuria, Ligurian Sea;43.4664;10.3216;5;<1 km;37;;;
+608;0;4;Corallium rubrum;6;Corallium rubrum;125416;87;Calafuria, Ligurian Sea;43.4664;10.3216;5;<1 km;37;;;
+609;0;4;Corallium rubrum;6;Corallium rubrum;125416;87;Calafuria, Ligurian Sea;43.4664;10.3216;5;<1 km;37;;;
+610;0;4;Corallium rubrum;6;Corallium rubrum;125416;87;Calafuria, Ligurian Sea;43.4664;10.3216;5;<1 km;37;;;
+611;0;4;Corallium rubrum;6;Corallium rubrum;125416;87;Calafuria, Ligurian Sea;43.4664;10.3216;5;<1 km;37;;;
+612;0;4;Corallium rubrum;6;Corallium rubrum;125416;87;Calafuria, Ligurian Sea;43.4664;10.3216;5;<1 km;37;;;
+613;0;4;Corallium rubrum;6;Corallium rubrum;125416;87;Calafuria, Ligurian Sea;43.4664;10.3216;5;<1 km;37;;;
+614;0;4;Corallium rubrum;6;Corallium rubrum;125416;87;Calafuria, Ligurian Sea;43.4664;10.3216;5;<1 km;37;;;
+615;0;4;Corallium rubrum;6;Corallium rubrum;125416;87;Calafuria, Ligurian Sea;43.4664;10.3216;5;<1 km;37;;;
+616;0;4;Corallium rubrum;6;Corallium rubrum;125416;88;Palazzu, Scandola MPA, Corsica;42.3805;8.5527;5;<1 km;38;;;
+617;0;4;Corallium rubrum;6;Corallium rubrum;125416;88;Palazzu, Scandola MPA, Corsica;42.3805;8.5527;5;<1 km;38;;;
+618;0;4;Corallium rubrum;6;Corallium rubrum;125416;88;Palazzu, Scandola MPA, Corsica;42.3805;8.5527;5;<1 km;38;;;
+619;0;4;Corallium rubrum;6;Corallium rubrum;125416;88;Palazzu, Scandola MPA, Corsica;42.3805;8.5527;5;<1 km;38;;;
+620;0;4;Corallium rubrum;6;Corallium rubrum;125416;88;Palazzu, Scandola MPA, Corsica;42.3805;8.5527;5;<1 km;38;;;
+621;0;4;Corallium rubrum;6;Corallium rubrum;125416;88;Palazzu, Scandola MPA, Corsica;42.3805;8.5527;5;<1 km;38;;;
+622;0;4;Corallium rubrum;6;Corallium rubrum;125416;88;Palazzu, Scandola MPA, Corsica;42.3805;8.5527;5;<1 km;38;;;
+623;0;4;Corallium rubrum;6;Corallium rubrum;125416;88;Palazzu, Scandola MPA, Corsica;42.3805;8.5527;5;<1 km;38;;;
+624;0;4;Corallium rubrum;6;Corallium rubrum;125416;88;Palazzu, Scandola MPA, Corsica;42.3805;8.5527;5;<1 km;38;;;
+625;0;4;Corallium rubrum;6;Corallium rubrum;125416;88;Palazzu, Scandola MPA, Corsica;42.3805;8.5527;5;<1 km;38;;;
+626;0;4;Corallium rubrum;6;Corallium rubrum;125416;88;Palazzu, Scandola MPA, Corsica;42.3805;8.5527;5;<1 km;38;;;
+627;0;4;Corallium rubrum;6;Corallium rubrum;125416;88;Palazzu, Scandola MPA, Corsica;42.3805;8.5527;5;<1 km;38;;;
+628;0;4;Corallium rubrum;6;Corallium rubrum;125416;88;Palazzu, Scandola MPA, Corsica;42.3805;8.5527;5;<1 km;38;;;
+629;0;4;Corallium rubrum;6;Corallium rubrum;125416;88;Palazzu, Scandola MPA, Corsica;42.3805;8.5527;5;<1 km;38;;;
+630;0;4;Corallium rubrum;6;Corallium rubrum;125416;88;Palazzu, Scandola MPA, Corsica;42.3805;8.5527;5;<1 km;38;;;
+631;0;4;Corallium rubrum;6;Corallium rubrum;125416;88;Palazzu, Scandola MPA, Corsica;42.3805;8.5527;5;<1 km;38;;;
+632;0;4;Corallium rubrum;6;Corallium rubrum;125416;88;Palazzu, Scandola MPA, Corsica;42.3805;8.5527;5;<1 km;38;;;
+633;0;4;Corallium rubrum;6;Corallium rubrum;125416;88;Palazzu, Scandola MPA, Corsica;42.3805;8.5527;5;<1 km;38;;;
+634;0;4;Corallium rubrum;6;Corallium rubrum;125416;88;Palazzu, Scandola MPA, Corsica;42.3805;8.5527;5;<1 km;38;;;
+635;0;4;Corallium rubrum;6;Corallium rubrum;125416;88;Palazzu, Scandola MPA, Corsica;42.3805;8.5527;5;<1 km;38;;;
+636;0;4;Corallium rubrum;6;Corallium rubrum;125416;88;Palazzu, Scandola MPA, Corsica;42.3805;8.5527;5;<1 km;38;;;
+637;0;4;Corallium rubrum;6;Corallium rubrum;125416;88;Palazzu, Scandola MPA, Corsica;42.3805;8.5527;5;<1 km;38;;;
+638;0;4;Corallium rubrum;6;Corallium rubrum;125416;88;Palazzu, Scandola MPA, Corsica;42.3805;8.5527;5;<1 km;38;;;
+639;0;4;Corallium rubrum;6;Corallium rubrum;125416;88;Palazzu, Scandola MPA, Corsica;42.3805;8.5527;5;<1 km;38;;;
+640;0;4;Corallium rubrum;6;Corallium rubrum;125416;88;Palazzu, Scandola MPA, Corsica;42.3805;8.5527;5;<1 km;38;;;
+641;0;4;Corallium rubrum;6;Corallium rubrum;125416;88;Palazzu, Scandola MPA, Corsica;42.3805;8.5527;5;<1 km;38;;;
+642;0;4;Corallium rubrum;6;Corallium rubrum;125416;88;Palazzu, Scandola MPA, Corsica;42.3805;8.5527;5;<1 km;38;;;
+643;0;4;Corallium rubrum;6;Corallium rubrum;125416;88;Palazzu, Scandola MPA, Corsica;42.3805;8.5527;5;<1 km;38;;;
+644;0;4;Corallium rubrum;6;Corallium rubrum;125416;88;Palazzu, Scandola MPA, Corsica;42.3805;8.5527;5;<1 km;38;;;
+645;0;4;Corallium rubrum;6;Corallium rubrum;125416;88;Palazzu, Scandola MPA, Corsica;42.3805;8.5527;5;<1 km;38;;;
+646;0;4;Paramuricea clavata;1;Paramuricea clavata;125387;88;Palazzu, Scandola MPA, Corsica;42.3805;8.5527;5;<1 km;38;;;
+647;0;4;Paramuricea clavata;1;Paramuricea clavata;125387;88;Palazzu, Scandola MPA, Corsica;42.3805;8.5527;5;<1 km;38;;;
+648;0;4;Paramuricea clavata;1;Paramuricea clavata;125387;88;Palazzu, Scandola MPA, Corsica;42.3805;8.5527;5;<1 km;38;;;
+649;0;4;Paramuricea clavata;1;Paramuricea clavata;125387;88;Palazzu, Scandola MPA, Corsica;42.3805;8.5527;5;<1 km;38;;;
+650;0;4;Paramuricea clavata;1;Paramuricea clavata;125387;88;Palazzu, Scandola MPA, Corsica;42.3805;8.5527;5;<1 km;38;;;
+651;0;4;Paramuricea clavata;1;Paramuricea clavata;125387;88;Palazzu, Scandola MPA, Corsica;42.3805;8.5527;5;<1 km;38;;;
+652;0;4;Paramuricea clavata;1;Paramuricea clavata;125387;88;Palazzu, Scandola MPA, Corsica;42.3805;8.5527;5;<1 km;38;;;
+653;0;4;Paramuricea clavata;1;Paramuricea clavata;125387;88;Palazzu, Scandola MPA, Corsica;42.3805;8.5527;5;<1 km;38;;;
+654;0;4;Paramuricea clavata;1;Paramuricea clavata;125387;88;Palazzu, Scandola MPA, Corsica;42.3805;8.5527;5;<1 km;38;;;
+655;0;4;Paramuricea clavata;1;Paramuricea clavata;125387;88;Palazzu, Scandola MPA, Corsica;42.3805;8.5527;5;<1 km;38;;;
+656;0;4;Paramuricea clavata;1;Paramuricea clavata;125387;88;Palazzu, Scandola MPA, Corsica;42.3805;8.5527;5;<1 km;38;;;
+657;0;4;Paramuricea clavata;1;Paramuricea clavata;125387;88;Palazzu, Scandola MPA, Corsica;42.3805;8.5527;5;<1 km;38;;;
+658;0;4;Paramuricea clavata;1;Paramuricea clavata;125387;88;Palazzu, Scandola MPA, Corsica;42.3805;8.5527;5;<1 km;38;;;
+659;0;4;Paramuricea clavata;1;Paramuricea clavata;125387;88;Palazzu, Scandola MPA, Corsica;42.3805;8.5527;5;<1 km;38;;;
+660;0;4;Paramuricea clavata;1;Paramuricea clavata;125387;88;Palazzu, Scandola MPA, Corsica;42.3805;8.5527;5;<1 km;38;;;
+661;0;4;Paramuricea clavata;1;Paramuricea clavata;125387;88;Palazzu, Scandola MPA, Corsica;42.3805;8.5527;5;<1 km;38;;;
+662;0;4;Paramuricea clavata;1;Paramuricea clavata;125387;88;Palazzu, Scandola MPA, Corsica;42.3805;8.5527;5;<1 km;38;;;
+663;0;4;Paramuricea clavata;1;Paramuricea clavata;125387;88;Palazzu, Scandola MPA, Corsica;42.3805;8.5527;5;<1 km;38;;;
+664;0;4;Paramuricea clavata;1;Paramuricea clavata;125387;88;Palazzu, Scandola MPA, Corsica;42.3805;8.5527;5;<1 km;38;;;
+665;0;4;Paramuricea clavata;1;Paramuricea clavata;125387;88;Palazzu, Scandola MPA, Corsica;42.3805;8.5527;5;<1 km;38;;;
+666;0;4;Paramuricea clavata;1;Paramuricea clavata;125387;88;Palazzu, Scandola MPA, Corsica;42.3805;8.5527;5;<1 km;38;;;
+667;0;4;Paramuricea clavata;1;Paramuricea clavata;125387;88;Palazzu, Scandola MPA, Corsica;42.3805;8.5527;5;<1 km;38;;;
+668;0;4;Paramuricea clavata;1;Paramuricea clavata;125387;88;Palazzu, Scandola MPA, Corsica;42.3805;8.5527;5;<1 km;38;;;
+669;0;4;Paramuricea clavata;1;Paramuricea clavata;125387;88;Palazzu, Scandola MPA, Corsica;42.3805;8.5527;5;<1 km;38;;;
+670;0;4;Paramuricea clavata;1;Paramuricea clavata;125387;88;Palazzu, Scandola MPA, Corsica;42.3805;8.5527;5;<1 km;38;;;
+671;0;4;Paramuricea clavata;1;Paramuricea clavata;125387;88;Palazzu, Scandola MPA, Corsica;42.3805;8.5527;5;<1 km;38;;;
+672;0;4;Paramuricea clavata;1;Paramuricea clavata;125387;88;Palazzu, Scandola MPA, Corsica;42.3805;8.5527;5;<1 km;38;;;
+673;0;4;Paramuricea clavata;1;Paramuricea clavata;125387;88;Palazzu, Scandola MPA, Corsica;42.3805;8.5527;5;<1 km;38;;;
+674;0;4;Paramuricea clavata;1;Paramuricea clavata;125387;91;Palazzinu, Scandola MPA, Corsica;42.3794;8.5533;5;<1 km;38;;;
+675;0;4;Paramuricea clavata;1;Paramuricea clavata;125387;91;Palazzinu, Scandola MPA, Corsica;42.3794;8.5533;5;<1 km;38;;;
+676;0;4;Paramuricea clavata;1;Paramuricea clavata;125387;91;Palazzinu, Scandola MPA, Corsica;42.3794;8.5533;5;<1 km;38;;;
+677;0;4;Paramuricea clavata;1;Paramuricea clavata;125387;91;Palazzinu, Scandola MPA, Corsica;42.3794;8.5533;5;<1 km;38;;;
+678;0;4;Paramuricea clavata;1;Paramuricea clavata;125387;91;Palazzinu, Scandola MPA, Corsica;42.3794;8.5533;5;<1 km;38;;;
+679;0;4;Paramuricea clavata;1;Paramuricea clavata;125387;91;Palazzinu, Scandola MPA, Corsica;42.3794;8.5533;5;<1 km;38;;;
+680;0;4;Paramuricea clavata;1;Paramuricea clavata;125387;91;Palazzinu, Scandola MPA, Corsica;42.3794;8.5533;5;<1 km;38;;;
+681;0;4;Paramuricea clavata;1;Paramuricea clavata;125387;91;Palazzinu, Scandola MPA, Corsica;42.3794;8.5533;5;<1 km;38;;;
+682;0;4;Paramuricea clavata;1;Paramuricea clavata;125387;91;Palazzinu, Scandola MPA, Corsica;42.3794;8.5533;5;<1 km;38;;;
+684;0;4;Paramuricea clavata;1;Paramuricea clavata;125387;91;Palazzinu, Scandola MPA, Corsica;42.3794;8.5533;5;<1 km;38;;;
+685;0;4;Paramuricea clavata;1;Paramuricea clavata;125387;91;Palazzinu, Scandola MPA, Corsica;42.3794;8.5533;5;<1 km;38;;;
+686;0;4;Paramuricea clavata;1;Paramuricea clavata;125387;91;Palazzinu, Scandola MPA, Corsica;42.3794;8.5533;5;<1 km;38;;;
+687;0;4;Paramuricea clavata;1;Paramuricea clavata;125387;91;Palazzinu, Scandola MPA, Corsica;42.3794;8.5533;5;<1 km;38;;;
+689;0;4;Paramuricea clavata;1;Paramuricea clavata;125387;91;Palazzinu, Scandola MPA, Corsica;42.3794;8.5533;5;<1 km;38;;;
+690;0;4;Paramuricea clavata;1;Paramuricea clavata;125387;91;Palazzinu, Scandola MPA, Corsica;42.3794;8.5533;5;<1 km;38;;;
+691;0;4;Paramuricea clavata;1;Paramuricea clavata;125387;91;Palazzinu, Scandola MPA, Corsica;42.3794;8.5533;5;<1 km;38;;;
+692;0;4;Paramuricea clavata;1;Paramuricea clavata;125387;91;Palazzinu, Scandola MPA, Corsica;42.3794;8.5533;5;<1 km;38;;;
+693;0;4;Paramuricea clavata;1;Paramuricea clavata;125387;91;Palazzinu, Scandola MPA, Corsica;42.3794;8.5533;5;<1 km;38;;;
+694;0;4;Paramuricea clavata;1;Paramuricea clavata;125387;91;Palazzinu, Scandola MPA, Corsica;42.3794;8.5533;5;<1 km;38;;;
+695;0;4;Paramuricea clavata;1;Paramuricea clavata;125387;91;Palazzinu, Scandola MPA, Corsica;42.3794;8.5533;5;<1 km;38;;;
+696;0;4;Paramuricea clavata;1;Paramuricea clavata;125387;91;Palazzinu, Scandola MPA, Corsica;42.3794;8.5533;5;<1 km;38;;;
+697;0;4;Paramuricea clavata;1;Paramuricea clavata;125387;91;Palazzinu, Scandola MPA, Corsica;42.3794;8.5533;5;<1 km;38;;;
+698;0;4;Paramuricea clavata;1;Paramuricea clavata;125387;91;Palazzinu, Scandola MPA, Corsica;42.3794;8.5533;5;<1 km;38;;;
+699;0;4;Paramuricea clavata;1;Paramuricea clavata;125387;91;Palazzinu, Scandola MPA, Corsica;42.3794;8.5533;5;<1 km;38;;;
+700;0;4;Paramuricea clavata;1;Paramuricea clavata;125387;91;Palazzinu, Scandola MPA, Corsica;42.3794;8.5533;5;<1 km;38;;;
+701;0;4;Paramuricea clavata;1;Paramuricea clavata;125387;91;Palazzinu, Scandola MPA, Corsica;42.3794;8.5533;5;<1 km;38;;;
+702;0;4;Paramuricea clavata;1;Paramuricea clavata;125387;91;Palazzinu, Scandola MPA, Corsica;42.3794;8.5533;5;<1 km;38;;;
+703;0;4;Paramuricea clavata;1;Paramuricea clavata;125387;91;Palazzinu, Scandola MPA, Corsica;42.3794;8.5533;5;<1 km;38;;;
+704;0;4;Paramuricea clavata;1;Paramuricea clavata;125387;89;Baja Casju, Scandola MPA, Corsica;42.3443;8.5513;5;<1 km;38;;;
+705;0;4;Paramuricea clavata;1;Paramuricea clavata;125387;89;Baja Casju, Scandola MPA, Corsica;42.3443;8.5513;5;<1 km;38;;;
+706;0;4;Paramuricea clavata;1;Paramuricea clavata;125387;89;Baja Casju, Scandola MPA, Corsica;42.3443;8.5513;5;<1 km;38;;;
+707;0;4;Paramuricea clavata;1;Paramuricea clavata;125387;89;Baja Casju, Scandola MPA, Corsica;42.3443;8.5513;5;<1 km;38;;;
+708;0;4;Paramuricea clavata;1;Paramuricea clavata;125387;89;Baja Casju, Scandola MPA, Corsica;42.3443;8.5513;5;<1 km;38;;;
+709;0;4;Paramuricea clavata;1;Paramuricea clavata;125387;89;Baja Casju, Scandola MPA, Corsica;42.3443;8.5513;5;<1 km;38;;;
+710;0;4;Paramuricea clavata;1;Paramuricea clavata;125387;89;Baja Casju, Scandola MPA, Corsica;42.3443;8.5513;5;<1 km;38;;;
+711;0;4;Paramuricea clavata;1;Paramuricea clavata;125387;89;Baja Casju, Scandola MPA, Corsica;42.3443;8.5513;5;<1 km;38;;;
+712;0;4;Paramuricea clavata;1;Paramuricea clavata;125387;89;Baja Casju, Scandola MPA, Corsica;42.3443;8.5513;5;<1 km;38;;;
+713;0;4;Paramuricea clavata;1;Paramuricea clavata;125387;89;Baja Casju, Scandola MPA, Corsica;42.3443;8.5513;5;<1 km;38;;;
+714;0;4;Paramuricea clavata;1;Paramuricea clavata;125387;89;Baja Casju, Scandola MPA, Corsica;42.3443;8.5513;5;<1 km;38;;;
+715;0;4;Paramuricea clavata;1;Paramuricea clavata;125387;89;Baja Casju, Scandola MPA, Corsica;42.3443;8.5513;5;<1 km;38;;;
+716;0;4;Paramuricea clavata;1;Paramuricea clavata;125387;89;Baja Casju, Scandola MPA, Corsica;42.3443;8.5513;5;<1 km;38;;;
+717;0;4;Paramuricea clavata;1;Paramuricea clavata;125387;89;Baja Casju, Scandola MPA, Corsica;42.3443;8.5513;5;<1 km;38;;;
+718;0;4;Paramuricea clavata;1;Paramuricea clavata;125387;89;Baja Casju, Scandola MPA, Corsica;42.3443;8.5513;5;<1 km;38;;;
+719;0;4;Paramuricea clavata;1;Paramuricea clavata;125387;89;Baja Casju, Scandola MPA, Corsica;42.3443;8.5513;5;<1 km;38;;;
+720;0;4;Paramuricea clavata;1;Paramuricea clavata;125387;89;Baja Casju, Scandola MPA, Corsica;42.3443;8.5513;5;<1 km;38;;;
+721;0;4;Paramuricea clavata;1;Paramuricea clavata;125387;89;Baja Casju, Scandola MPA, Corsica;42.3443;8.5513;5;<1 km;38;;;
+722;0;4;Paramuricea clavata;1;Paramuricea clavata;125387;89;Baja Casju, Scandola MPA, Corsica;42.3443;8.5513;5;<1 km;38;;;
+723;0;4;Paramuricea clavata;1;Paramuricea clavata;125387;89;Baja Casju, Scandola MPA, Corsica;42.3443;8.5513;5;<1 km;38;;;
+724;0;4;Paramuricea clavata;1;Paramuricea clavata;125387;89;Baja Casju, Scandola MPA, Corsica;42.3443;8.5513;5;<1 km;38;;;
+725;0;4;Paramuricea clavata;1;Paramuricea clavata;125387;89;Baja Casju, Scandola MPA, Corsica;42.3443;8.5513;5;<1 km;38;;;
+726;0;4;Paramuricea clavata;1;Paramuricea clavata;125387;89;Baja Casju, Scandola MPA, Corsica;42.3443;8.5513;5;<1 km;38;;;
+727;0;4;Paramuricea clavata;1;Paramuricea clavata;125387;89;Baja Casju, Scandola MPA, Corsica;42.3443;8.5513;5;<1 km;38;;;
+728;0;4;Paramuricea clavata;1;Paramuricea clavata;125387;90;Punta Muchillina, Scandola MPA, Corsica;42.3356;8.5515;5;<1 km;38;;;
+729;0;4;Paramuricea clavata;1;Paramuricea clavata;125387;90;Punta Muchillina, Scandola MPA, Corsica;42.3356;8.5515;5;<1 km;38;;;
+730;0;4;Paramuricea clavata;1;Paramuricea clavata;125387;90;Punta Muchillina, Scandola MPA, Corsica;42.3356;8.5515;5;<1 km;38;;;
+731;0;4;Paramuricea clavata;1;Paramuricea clavata;125387;90;Punta Muchillina, Scandola MPA, Corsica;42.3356;8.5515;5;<1 km;38;;;
+732;0;4;Paramuricea clavata;1;Paramuricea clavata;125387;90;Punta Muchillina, Scandola MPA, Corsica;42.3356;8.5515;5;<1 km;38;;;
+733;0;4;Paramuricea clavata;1;Paramuricea clavata;125387;90;Punta Muchillina, Scandola MPA, Corsica;42.3356;8.5515;5;<1 km;38;;;
+734;0;4;Paramuricea clavata;1;Paramuricea clavata;125387;90;Punta Muchillina, Scandola MPA, Corsica;42.3356;8.5515;5;<1 km;38;;;
+735;0;4;Paramuricea clavata;1;Paramuricea clavata;125387;90;Punta Muchillina, Scandola MPA, Corsica;42.3356;8.5515;5;<1 km;38;;;
+736;0;4;Paramuricea clavata;1;Paramuricea clavata;125387;90;Punta Muchillina, Scandola MPA, Corsica;42.3356;8.5515;5;<1 km;38;;;
+737;0;4;Paramuricea clavata;1;Paramuricea clavata;125387;90;Punta Muchillina, Scandola MPA, Corsica;42.3356;8.5515;5;<1 km;38;;;
+738;0;4;Paramuricea clavata;1;Paramuricea clavata;125387;90;Punta Muchillina, Scandola MPA, Corsica;42.3356;8.5515;5;<1 km;38;;;
+739;0;4;Paramuricea clavata;1;Paramuricea clavata;125387;90;Punta Muchillina, Scandola MPA, Corsica;42.3356;8.5515;5;<1 km;38;;;
+740;0;4;Paramuricea clavata;1;Paramuricea clavata;125387;90;Punta Muchillina, Scandola MPA, Corsica;42.3356;8.5515;5;<1 km;38;;;
+741;0;4;Paramuricea clavata;1;Paramuricea clavata;125387;90;Punta Muchillina, Scandola MPA, Corsica;42.3356;8.5515;5;<1 km;38;;;
+742;0;4;Paramuricea clavata;1;Paramuricea clavata;125387;90;Punta Muchillina, Scandola MPA, Corsica;42.3356;8.5515;5;<1 km;38;;;
+743;0;4;Paramuricea clavata;1;Paramuricea clavata;125387;90;Punta Muchillina, Scandola MPA, Corsica;42.3356;8.5515;5;<1 km;38;;;
+744;0;4;Paramuricea clavata;1;Paramuricea clavata;125387;90;Punta Muchillina, Scandola MPA, Corsica;42.3356;8.5515;5;<1 km;38;;;
+745;0;4;Paramuricea clavata;1;Paramuricea clavata;125387;90;Punta Muchillina, Scandola MPA, Corsica;42.3356;8.5515;5;<1 km;38;;;
+746;0;4;Paramuricea clavata;1;Paramuricea clavata;125387;90;Punta Muchillina, Scandola MPA, Corsica;42.3356;8.5515;5;<1 km;38;;;
+747;0;4;Paramuricea clavata;1;Paramuricea clavata;125387;90;Punta Muchillina, Scandola MPA, Corsica;42.3356;8.5515;5;<1 km;38;;;
+748;0;4;Paramuricea clavata;1;Paramuricea clavata;125387;90;Punta Muchillina, Scandola MPA, Corsica;42.3356;8.5515;5;<1 km;38;;;
+749;0;4;Paramuricea clavata;1;Paramuricea clavata;125387;90;Punta Muchillina, Scandola MPA, Corsica;42.3356;8.5515;5;<1 km;38;;;
+750;0;4;Paramuricea clavata;1;Paramuricea clavata;125387;90;Punta Muchillina, Scandola MPA, Corsica;42.3356;8.5515;5;<1 km;38;;;
+751;0;4;Paramuricea clavata;1;Paramuricea clavata;125387;90;Punta Muchillina, Scandola MPA, Corsica;42.3356;8.5515;5;<1 km;38;;;
+752;0;4;Paramuricea clavata;1;Paramuricea clavata;125387;90;Punta Muchillina, Scandola MPA, Corsica;42.3356;8.5515;5;<1 km;38;;;
+753;0;4;Paramuricea clavata;1;Paramuricea clavata;125387;90;Punta Muchillina, Scandola MPA, Corsica;42.3356;8.5515;5;<1 km;38;;;
+754;0;4;Paramuricea clavata;1;Paramuricea clavata;125387;90;Punta Muchillina, Scandola MPA, Corsica;42.3356;8.5515;5;<1 km;38;;;
+755;0;4;Paramuricea clavata;1;Paramuricea clavata;125387;90;Punta Muchillina, Scandola MPA, Corsica;42.3356;8.5515;5;<1 km;38;;;
+756;0;4;Paramuricea clavata;1;Paramuricea clavata;125387;90;Punta Muchillina, Scandola MPA, Corsica;42.3356;8.5515;5;<1 km;38;;;
+757;0;4;Paramuricea clavata;1;Paramuricea clavata;125387;90;Punta Muchillina, Scandola MPA, Corsica;42.3356;8.5515;5;<1 km;38;;;
+758;0;4;Leptopsammia pruvoti;222;Leptopsammia pruvoti;135193;0;Global estimate;;;NA;;;39;;
+777;0;4;Janua heterostropha;256;Janua heterostropha;884193;92;Aegadian Archipelago, NW of Levanzo;38.016;12.2403;5;<1 km;NS;40;wreck;
+779;0;4;Josephella marenzelleri;257;Josephella marenzelleri;131018;92;Aegadian Archipelago, NW of Levanzo;38.016;12.2403;5;<1 km;NS;40;wreck;
+787;0;4;Semivermilia agglutinata;264;Semivermilia agglutinata;131042;92;Aegadian Archipelago, NW of Levanzo;38.016;12.2403;5;<1 km;NS;40;wreck;
+793;0;4;Serpula lobiancoi;269;Serpula lobiancoi;131050;92;Aegadian Archipelago, NW of Levanzo;38.016;12.2403;5;<1 km;NS;40;wreck;
+795;0;4;Serpula vermicularis;67;Serpula vermicularis;131051;92;Aegadian Archipelago, NW of Levanzo;38.016;12.2403;5;<1 km;NS;40;wreck;
+797;0;4;Spiraserpula massiliensis;270;Spiraserpula massiliensis;131052;92;Aegadian Archipelago, NW of Levanzo;38.016;12.2403;5;<1 km;NS;40;wreck;
+806;0;4;Spiochaetopterus typicus;279;Spiochaetopterus typicus;129924;92;Aegadian Archipelago, NW of Levanzo;38.016;12.2403;5;<1 km;40;;wreck;
+807;0;4;Spiochaetopterus solitarius;280;Spiochaetopterus solitarius;129923;92;Aegadian Archipelago, NW of Levanzo;38.016;12.2403;5;<1 km;40;;wreck;
+809;0;4;Adeonella pallasii;281;Adeonella pallasii;221499;92;Aegadian Archipelago, NW of Levanzo;38.016;12.2403;5;<1 km;NS;40;wreck;
+810;0;4;Adeonella pallasii;281;Adeonella pallasii;221499;92;Aegadian Archipelago, NW of Levanzo;38.016;12.2403;5;<1 km;NS;40;wreck;
+812;0;4;Aplousina filum;282;Aplousina filum;111192;92;Aegadian Archipelago, NW of Levanzo;38.016;12.2403;5;<1 km;NS;40;wreck;
+813;0;4;Aplousina filum;282;Aplousina filum;111192;92;Aegadian Archipelago, NW of Levanzo;38.016;12.2403;5;<1 km;NS;40;wreck;
+815;0;4;Cellaria fistulosa;49;Cellaria fistulosa;111257;92;Aegadian Archipelago, NW of Levanzo;38.016;12.2403;5;<1 km;NS;40;wreck;
+816;0;4;Cellaria fistulosa;49;Cellaria fistulosa;111257;92;Aegadian Archipelago, NW of Levanzo;38.016;12.2403;5;<1 km;NS;40;wreck;
+818;0;4;Celleporina caliciformis;283;Celleporina caliciformis;221538;92;Aegadian Archipelago, NW of Levanzo;38.016;12.2403;5;<1 km;NS;40;wreck;
+819;0;4;Celleporina caliciformis;283;Celleporina caliciformis;221538;92;Aegadian Archipelago, NW of Levanzo;38.016;12.2403;5;<1 km;NS;40;wreck;
+821;0;4;Celleporina caminata;284;Celleporina caminata;111271;92;Aegadian Archipelago, NW of Levanzo;38.016;12.2403;5;<1 km;NS;40;wreck;
+822;0;4;Celleporina caminata;284;Celleporina caminata;111271;92;Aegadian Archipelago, NW of Levanzo;38.016;12.2403;5;<1 km;NS;40;wreck;
+824;0;4;Celleporina lucida;285;Celleporina lucida;111275;92;Aegadian Archipelago, NW of Levanzo;38.016;12.2403;5;<1 km;NS;40;wreck;
+825;0;4;Celleporina lucida;285;Celleporina lucida;111275;92;Aegadian Archipelago, NW of Levanzo;38.016;12.2403;5;<1 km;NS;40;wreck;
+833;0;4;Cribrilaria setiformis;288;Cribrilaria setiformis;471850;92;Aegadian Archipelago, NW of Levanzo;38.016;12.2403;5;<1 km;NS;40;wreck;
+834;0;4;Cribrilaria setiformis;288;Cribrilaria setiformis;471850;92;Aegadian Archipelago, NW of Levanzo;38.016;12.2403;5;<1 km;NS;40;wreck;
+836;0;4;Microporella verrucosa;289;Diporula verrucosa;111414;92;Aegadian Archipelago, NW of Levanzo;38.016;12.2403;5;<1 km;NS;40;wreck;
+837;0;4;Microporella verrucosa;289;Diporula verrucosa;111414;92;Aegadian Archipelago, NW of Levanzo;38.016;12.2403;5;<1 km;NS;40;wreck;
+839;0;4;Escharella variolosa;290;Escharella variolosa;111495;92;Aegadian Archipelago, NW of Levanzo;38.016;12.2403;5;<1 km;NS;40;wreck;
+840;0;4;Escharella variolosa;290;Escharella variolosa;111495;92;Aegadian Archipelago, NW of Levanzo;38.016;12.2403;5;<1 km;NS;40;wreck;
+842;0;4;Escharina vulgaris;55;Escharina vulgaris;111520;92;Aegadian Archipelago, NW of Levanzo;38.016;12.2403;5;<1 km;NS;40;wreck;
+843;0;4;Escharina vulgaris;55;Escharina vulgaris;111520;92;Aegadian Archipelago, NW of Levanzo;38.016;12.2403;5;<1 km;NS;40;wreck;
+845;0;4;Escharoides mamillata;291;Escharoides mamillata;111500;92;Aegadian Archipelago, NW of Levanzo;38.016;12.2403;5;<1 km;NS;40;wreck;
+846;0;4;Escharoides mamillata;291;Escharoides mamillata;111500;92;Aegadian Archipelago, NW of Levanzo;38.016;12.2403;5;<1 km;NS;40;wreck;
+847;0;4;Frondipora verrucosa;44;Frondipora verrucosa;221575;92;Aegadian Archipelago, NW of Levanzo;38.016;12.2403;5;<1 km;40;;wreck;
+848;0;4;Frondipora verrucosa;44;Frondipora verrucosa;221575;92;Aegadian Archipelago, NW of Levanzo;38.016;12.2403;5;<1 km;NS;40;wreck;
+849;0;4;Frondipora verrucosa;44;Frondipora verrucosa;221575;92;Aegadian Archipelago, NW of Levanzo;38.016;12.2403;5;<1 km;NS;40;wreck;
+851;0;4;Hippellozoon mediterraneum;292;Hippellozoon mediterraneum;111441;92;Aegadian Archipelago, NW of Levanzo;38.016;12.2403;5;<1 km;NS;40;wreck;
+852;0;4;Hippellozoon mediterraneum;292;Hippellozoon mediterraneum;111441;92;Aegadian Archipelago, NW of Levanzo;38.016;12.2403;5;<1 km;NS;40;wreck;
+854;0;4;Hornera frondiculata;293;Hornera frondiculata;111722;92;Aegadian Archipelago, NW of Levanzo;38.016;12.2403;5;<1 km;NS;40;wreck;
+855;0;4;Hornera frondiculata;293;Hornera frondiculata;111722;92;Aegadian Archipelago, NW of Levanzo;38.016;12.2403;5;<1 km;NS;40;wreck;
+860;0;4;Myriapora truncata;11;Myriapora truncata;111435;92;Aegadian Archipelago, NW of Levanzo;38.016;12.2403;5;<1 km;NS;40;wreck;
+861;0;4;Myriapora truncata;11;Myriapora truncata;111435;92;Aegadian Archipelago, NW of Levanzo;38.016;12.2403;5;<1 km;NS;40;wreck;
+863;0;4;Onychocella marioni;295;Onychocella marioni;111437;92;Aegadian Archipelago, NW of Levanzo;38.016;12.2403;5;<1 km;NS;40;wreck;
+864;0;4;Onychocella marioni;295;Onychocella marioni;111437;92;Aegadian Archipelago, NW of Levanzo;38.016;12.2403;5;<1 km;NS;40;wreck;
+866;0;4;Palmiskenea skenei;296;Palmiskenea skenei;111120;92;Aegadian Archipelago, NW of Levanzo;38.016;12.2403;5;<1 km;NS;40;wreck;
+867;0;4;Palmiskenea skenei;296;Palmiskenea skenei;111120;92;Aegadian Archipelago, NW of Levanzo;38.016;12.2403;5;<1 km;NS;40;wreck;
+869;0;4;Pentapora fascialis;12;Pentapora fascialis;111082;92;Aegadian Archipelago, NW of Levanzo;38.016;12.2403;5;<1 km;NS;40;wreck;
+870;0;4;Pentapora fascialis;12;Pentapora fascialis;111082;92;Aegadian Archipelago, NW of Levanzo;38.016;12.2403;5;<1 km;NS;40;wreck;
+872;0;4;Schizoretepora imperati;297;Schizoretepora imperati;111469;92;Aegadian Archipelago, NW of Levanzo;38.016;12.2403;5;<1 km;NS;40;wreck;
+873;0;4;Schizoretepora imperati;297;Schizoretepora imperati;111469;92;Aegadian Archipelago, NW of Levanzo;38.016;12.2403;5;<1 km;NS;40;wreck;
+875;0;4;Smittina cervicornis;74;Smittina cervicornis;111551;92;Aegadian Archipelago, NW of Levanzo;38.016;12.2403;5;<1 km;NS;40;wreck;
+876;0;4;Smittina cervicornis;74;Smittina cervicornis;111551;92;Aegadian Archipelago, NW of Levanzo;38.016;12.2403;5;<1 km;NS;40;wreck;
+890;0;4;Papillicardium papillosum;309;Papillicardium papillosum;181349;92;Aegadian Archipelago, NW of Levanzo;38.016;12.2403;5;<1 km;NS;40;wreck;
+929;0;4;Turritella turbona;345;Turritella turbona;141874;92;Aegadian Archipelago, NW of Levanzo;38.016;12.2403;5;<1 km;NS;40;wreck;
+964;0;5;Reteporella spp.;14;Reteporella spp.;110956;44;Punta Gabbianara, Giglio Island, Tuscan Archipelago, Italy;42.367;10.93;5;<1 km;46;;;
+965;0;5;Alcyonium acaule;209;Alcyonium acaule;125331;94;Cap de Creus;42.32;3.326;6;Exact coordinates;47;;;
+966;0;5;Alcyonium acaule;209;Alcyonium acaule;125331;0;Global estimate;;;NA;;;47;;
+967;0;5;Alcyonium acaule;209;Alcyonium acaule;125331;0;Global estimate;;;NA;;;47;;
+932;0;5;Eunicella cavolini;4;Eunicella cavolini;125361;95;Jarre, Marseille, France;43.196389;5.3625;6;Exact coordinates;48;;;
+933;0;5;Eunicella cavolini;4;Eunicella cavolini;125361;96;Castelvieille, Marseille, France;43.200278;5.494167;6;Exact coordinates;48;;;
+934;0;5;Eunicella cavolini;4;Eunicella cavolini;125361;97;Pharillons, Marseille, France;43.2075;5.338333;6;Exact coordinates;48;;;
+935;0;5;Eunicella cavolini;4;Eunicella cavolini;125361;98;Imbuttu, Scandola, France;42.378056;8.551389;6;Exact coordinates;48;;;
+936;0;5;Eunicella cavolini;4;Eunicella cavolini;125361;99;Palazzinu, Scandola, France;42.38;8.55;6;Exact coordinates;48;;;
+937;0;5;Eunicella cavolini;4;Eunicella cavolini;125361;100;Gargallu, Scandola, France;42.3725;8.534722;6;Exact coordinates;48;;;
+938;0;5;Eunicella cavolini;4;Eunicella cavolini;125361;101;Mana, Kornati, Croatia;43.800278;15.266389;6;Exact coordinates;48;;;
+939;0;5;Eunicella cavolini;4;Eunicella cavolini;125361;102;Balun, Kornati, Croatia;43.803889;15.255;6;Exact coordinates;48;;;
+940;0;5;Eunicella cavolini;4;Eunicella cavolini;125361;103;Obrucan, Kornati, Croatia;43.836389;15.22;6;Exact coordinates;48;;;
+941;0;5;Eunicella cavolini;4;Eunicella cavolini;125361;104;Paski most, Pag, Croatia;44.318611;15.260556;6;Exact coordinates;48;;;
+942;0;5;Eunicella cavolini;4;Eunicella cavolini;125361;105;Smokvica, Rogoznica, Croatia;43.510556;15.942222;6;Exact coordinates;48;;;
+943;0;5;Eunicella cavolini;4;Eunicella cavolini;125361;106;Planka, Rogoznica, Croatia;43.493333;15.969167;6;Exact coordinates;48;;;
+944;0;5;Eunicella cavolini;4;Eunicella cavolini;125361;107;Lefteris, Pelio, Greece;39.141944;23.344167;6;Exact coordinates;48;;;
+945;0;5;Eunicella cavolini;4;Eunicella cavolini;125361;108;Ag.Vasso, Pelio, Greece;39.085556;23.13;6;Exact coordinates;48;;;
+946;0;5;Eunicella cavolini;4;Eunicella cavolini;125361;109;Ambelos, Chalkidiki, Greece;39.959167;23.991389;6;Exact coordinates;48;;;
+947;0;5;Eunicella cavolini;4;Eunicella cavolini;125361;110;Nemessis, Chalkidiki, Greece;39.946111;23.986111;6;Exact coordinates;48;;;
+948;0;5;Eunicella cavolini;4;Eunicella cavolini;125361;111;Spilia, Chalkidiki, Greece;39.943889;23.958611;6;Exact coordinates;48;;;
+949;0;5;Eunicella cavolini;4;Eunicella cavolini;125361;112;Kalloni, Lesvos, Greece;39.079444;26.090278;6;Exact coordinates;48;;;
+950;0;5;Eunicella cavolini;4;Eunicella cavolini;125361;113;Palios, Lesvos, Greece;39.328333;26.436111;6;Exact coordinates;48;;;
+951;0;5;Paramuricea clavata;1;Paramuricea clavata;125387;114;Prvic, Croatia;44.886667;14.836944;6;Exact coordinates;49;;;
+952;0;5;Paramuricea clavata;1;Paramuricea clavata;125387;115;Cutin Mali, Croatia;44.724722;14.493333;6;Exact coordinates;49;;;
+953;0;5;Paramuricea clavata;1;Paramuricea clavata;125387;116;Lun, Croatia;44.704167;14.733889;6;Exact coordinates;49;;;
+954;0;5;Paramuricea clavata;1;Paramuricea clavata;125387;103;Obrucan, Kornati, Croatia;43.836389;15.22;6;Exact coordinates;49;;;
+955;0;5;Paramuricea clavata;1;Paramuricea clavata;125387;102;Balun, Kornati, Croatia;43.803889;15.255;6;Exact coordinates;49;;;
+956;0;5;Paramuricea clavata;1;Paramuricea clavata;125387;101;Mana, Kornati, Croatia;43.800278;15.266389;6;Exact coordinates;49;;;
+957;0;5;Paramuricea clavata;1;Paramuricea clavata;125387;117;Mulo, Croatia;43.513333;15.918611;6;Exact coordinates;49;;;
+958;0;5;Paramuricea clavata;1;Paramuricea clavata;125387;105;Smokvica, Rogoznica, Croatia;43.510556;15.942222;6;Exact coordinates;49;;;
+959;0;5;Paramuricea clavata;1;Paramuricea clavata;125387;106;Planka, Rogoznica, Croatia;43.493333;15.969167;6;Exact coordinates;49;;;
+968;0;5;Corallium rubrum;6;Corallium rubrum;125416;8;Medallot, Medes islands;42.0517;3.2219;5;<1 km;50;;;
+969;0;5;Corallium rubrum;6;Corallium rubrum;125416;8;Medallot, Medes islands;42.0517;3.2219;5;<1 km;50;;;
+970;0;5;Corallium rubrum;6;Corallium rubrum;125416;8;Medallot, Medes islands;42.0517;3.2219;5;<1 km;50;;;
+971;0;5;Corallium rubrum;6;Corallium rubrum;125416;8;Medallot, Medes islands;42.0517;3.2219;5;<1 km;50;;;
+972;0;5;Corallium rubrum;6;Corallium rubrum;125416;8;Medallot, Medes islands;42.0517;3.2219;5;<1 km;50;;;
+973;0;5;Corallium rubrum;6;Corallium rubrum;125416;8;Medallot, Medes islands;42.0517;3.2219;5;<1 km;50;;;
+974;0;5;Corallium rubrum;6;Corallium rubrum;125416;8;Medallot, Medes islands;42.0517;3.2219;5;<1 km;50;;;
+1007;0;5;Corallium rubrum;6;Corallium rubrum;125416;120;Maire island, Marseille, France;43.2104;5.3412;5;<1 km;52;;;
+1008;0;5;Corallium rubrum;6;Corallium rubrum;125416;121;Ile Plane, Marseille, France;43.1878;5.3825;5;<1 km;52;;cave;
+1009;0;5;Corallium rubrum;6;Corallium rubrum;125416;121;Ile Plane, Marseille, France;43.1878;5.3825;5;<1 km;52;;;
+1010;0;5;Corallium rubrum;6;Corallium rubrum;125416;122;Ile Moyade, Marseille, France;43.1766;5.37118;5;<1 km;52;;cave;
+1011;0;5;Corallium rubrum;6;Corallium rubrum;125416;122;Ile Moyade, Marseille, France;43.1766;5.37118;5;<1 km;52;;;
+1012;0;5;Corallium rubrum;6;Corallium rubrum;125416;123;Ile Riou, Grotte Sud, Marseille, France;43.1778;5.3972;6;Exact coordinates;52;;cave;
+1013;0;5;Corallium rubrum;6;Corallium rubrum;125416;124;Imperial du Milieu, Marseille, France;43.1713;5.3937;5;<1 km;52;;;
+1014;0;5;Corallium rubrum;6;Corallium rubrum;125416;125;Pointe Caramasaigne, Marseille, France;43.1735;5.3986;5;<1 km;52;;;
+1015;0;5;Corallium rubrum;6;Corallium rubrum;125416;126;Grand Conglue, Marseille, France;43.176;5.3999;5;<1 km;52;;;
+1016;0;5;Corallium rubrum;6;Corallium rubrum;125416;127;Petit Conglue, Marseille, France;43.1789;5.3967;5;<1 km;52;;;
+1017;0;5;Corallium rubrum;6;Corallium rubrum;125416;128;Marine Reserve Carry-le-Rouet, France;43.3266;5.161;5;<1 km;52;;;
+1018;0;5;Corallium rubrum;6;Corallium rubrum;125416;129;Cap de Creus, Spain;42.3179;3.3219;4;<5 km;52;;;
+1019;0;5;Corallium rubrum;6;Corallium rubrum;125416;123;Ile Riou, Grotte Sud, Marseille, France;43.1778;5.3972;6;Exact coordinates;52;;;
+1020;0;5;Corallium rubrum;6;Corallium rubrum;125416;123;Ile Riou, Grotte Sud, Marseille, France;43.1778;5.3972;6;Exact coordinates;52;;;
+1021;0;5;Corallium rubrum;6;Corallium rubrum;125416;123;Ile Riou, Grotte Sud, Marseille, France;43.1778;5.3972;6;Exact coordinates;52;;;
+1022;0;5;Corallium rubrum;6;Corallium rubrum;125416;123;Ile Riou, Grotte Sud, Marseille, France;43.1778;5.3972;6;Exact coordinates;52;;;
+1023;0;5;Scalarispongia scalaris;219;Cacospongia scalaris;132442;123;Ile Riou, Grotte Sud, Marseille, France;43.1778;5.3972;6;Exact coordinates;52;;cave;
+1024;0;5;Pleraplysilla spinifera;25;Pleraplysilla spinifera;132317;123;Ile Riou, Grotte Sud, Marseille, France;43.1778;5.3972;6;Exact coordinates;52;;cave;
+1025;0;5;Crella (Crella) mollior;168;Crella mollior;133477;123;Ile Riou, Grotte Sud, Marseille, France;43.1778;5.3972;6;Exact coordinates;52;;cave;
+1026;0;5;Aplidium fuscum;259;Aplidium fuscum;1502183;123;Ile Riou, Grotte Sud, Marseille, France;43.1778;5.3972;6;Exact coordinates;52;;cave;
+245;0;10;Gammaropsis dentata;294;Gammaropsis dentata;102360;0;Global estimate;;;NA;;55;;NS;
+246;0;10;Gammaropsis dentata;294;Gammaropsis dentata;102360;0;Global estimate;;;NA;;57;;NS;
+247;0;10;Gammaropsis dentata;294;Gammaropsis dentata;102360;0;Global estimate;;;NA;;54;;Posidonia oceanica meadow;
+248;0;10;Gammaropsis dentata;294;Gammaropsis dentata;102360;0;Global estimate;;;NA;;53;;NS;
+249;0;10;Gammaropsis dentata;294;Gammaropsis dentata;102360;0;Global estimate;;;NA;;56;;Posidonia oceanica meadow;
+254;0;12;Corallium rubrum;6;Corallium rubrum;125416;0;Global estimate;;;NA;;63;;;
+329;0;12;Corallium rubrum;6;Corallium rubrum;125416;0;Global estimate;;;NA;;64;;;
+771;0;12;Corallium rubrum;6;Corallium rubrum;125416;0;Global estimate;;;NA;;66;;;
+802;0;12;Corallium rubrum;6;Corallium rubrum;125416;0;Global estimate;;;NA;;67;;;
+826;0;12;Corallium rubrum;6;Corallium rubrum;125416;0;Global estimate;;;NA;;68;;;
+827;0;12;Corallium rubrum;6;Corallium rubrum;125416;0;Global estimate;;;NA;;69;;;
+828;0;12;Corallium rubrum;6;Corallium rubrum;125416;0;Global estimate;;;NA;;70;;;
+829;0;12;Corallium rubrum;6;Corallium rubrum;125416;0;Global estimate;;;NA;;71;;;
+830;0;12;Corallium rubrum;6;Corallium rubrum;125416;0;Global estimate;;;NA;;73;;;
+856;0;12;Leptopsammia pruvoti;222;Leptopsammia pruvoti;135193;0;Global estimate;;;NA;;74;;;
+857;0;12;Leptopsammia pruvoti;222;Leptopsammia pruvoti;135193;0;Global estimate;;;NA;;68;;;
+858;0;12;Leptopsammia pruvoti;222;Leptopsammia pruvoti;135193;0;Global estimate;;;NA;;76;;;
+877;0;12;Leptopsammia pruvoti;222;Leptopsammia pruvoti;135193;0;Global estimate;;;NA;;77;;;
+878;0;12;Leptopsammia pruvoti;222;Leptopsammia pruvoti;135193;0;Global estimate;;;NA;;78;;;
+1034;0;1;Leptopsammia pruvoti;222;Leptopsammia pruvoti;135193;66;Calafuria, Livorno, Tuscany, Italy;43.4774;10.3199;4;<5 km;75;;;
+1035;0;1;Leptopsammia pruvoti;222;Leptopsammia pruvoti;135193;130;Elba Island, Tuscany, Tyrrhenian Sea;42.75;10.4;2;> 10 km;75;;;
+1036;0;1;Leptopsammia pruvoti;222;Leptopsammia pruvoti;135193;131;Palinuro, Tyrrhenian Sea, Italy;40.033333;15.266667;4;<5 km;75;;;
+1037;0;1;Leptopsammia pruvoti;222;Leptopsammia pruvoti;135193;132;Scilla, Calabria, Tyrrhenian Sea, Italy;36.75;11.95;NA;;75;;;
+1038;0;1;Leptopsammia pruvoti;222;Leptopsammia pruvoti;135193;133;Genova, Liguria, Ligurian Sea, Italy;;;NA;;75;;;
+1039;0;1;Leptopsammia pruvoti;222;Leptopsammia pruvoti;135193;134;Pantelleria Island, Sicily, Italy;;;NA;;75;;;
+217;0;13;Dysidea avara;203;Dysidea avara;132321;0;Global estimate;;;NA;;79;;Rocky substrate;
+303;0;13;Dysidea avara;203;Dysidea avara;132321;0;Global estimate;;;NA;;80;;Rocky substrate;
+831;0;13;Dysidea avara;203;Dysidea avara;132321;135;Kassandra, Chalkidiki Peninsula, Greece;39.9801;23.6776;6;Exact coordinates;81;;Rocky sublittoral zone;
+879;0;13;Dysidea avara;203;Dysidea avara;132321;0;Global estimate;;;NA;;82;;;
+880;0;13;Dysidea avara;203;Dysidea avara;132321;0;Global estimate;;;NA;;83;;;
+882;0;13;Dysidea avara;203;Dysidea avara;132321;136;Praia a Mare, Mar Grande of Taranto;40.432222;17.238611;NA;;84;;Rocky substrate;Stable isotope analyses were conducted on organisms and soft sediments collected in the IMTA plant and in the control site (Figure 1). A total of 16 species (three replicates for each species) belonging to Porifera, Annelida Polychaeta, Mollusca, Bryozoa, and Tunicata were collected on the same day in July 2022. Specimens at the IMTA site were collected randomly on vertical collectors, such as coconut ropes 10 m long, placed for the REMEDIA Life project in the IMTA rearing system, while those in the control site were collected on artificial substrates (vertical metal poles 10 m long), located ~600 m from the IMTA site and partially sheltered by an artificial barrier.
+885;0;13;Dysidea avara;203;Dysidea avara;132321;0;Global estimate;;;NA;;85;;;
+886;0;13;Dysidea avara;203;Dysidea avara;132321;0;Global estimate;;;NA;;86;;;
+887;0;13;Dysidea avara;203;Dysidea avara;132321;0;Global estimate;;;NA;;87;;;
+891;0;13;Dysidea avara;203;Dysidea avara;132321;0;Global estimate;;;NA;;;;;
+893;0;13;Phorbas tenacior;176;Phorbas tenacior;133693;0;Global estimate;;;NA;;87;;;
+894;0;13;Phorbas tenacior;176;Phorbas tenacior;133693;0;Global estimate;;;NA;;88;;;
+897;0;13;Phorbas tenacior;176;Phorbas tenacior;133693;0;Global estimate;;;NA;;89;;;
+900;0;13;Phorbas tenacior;176;Phorbas tenacior;133693;0;Global estimate;;;NA;;90;;;
+901;0;13;Phorbas tenacior;176;Phorbas tenacior;133693;0;Global estimate;;;NA;;91;;;
+902;0;13;Phorbas tenacior;176;Phorbas tenacior;133693;0;Global estimate;;;NA;;;;;
+906;0;2;Parazoanthus axinellae;207;Cnidaria;1267;0;Global estimate;;;NA;;92;;;inherited from Cnidaria
+909;0;2;Parazoanthus axinellae;207;Parazoanthus axinellae;101055;0;Global estimate;;;NA;;93;;Rocky substrate;About half of our “slender” P. axinellae samples were collected from the rocky substrate as well and the remaining samples were found in epibiosis on the sponge Cymbaxinella damicornis.
+914;0;2;Parazoanthus axinellae;207;Parazoanthus axinellae;101055;0;Global estimate;;;NA;;94;;;
+922;0;2;Parazoanthus axinellae;207;Parazoanthus axinellae;101055;0;Global estimate;;;NA;;27;;Rocky substrate;
+923;0;2;Parazoanthus axinellae;207;Parazoanthus axinellae;101055;0;Global estimate;;;NA;;95;;Rocky substrate;
+924;0;2;Parazoanthus axinellae;207;Parazoanthus axinellae;101055;0;Global estimate;;;NA;;26;;;
+927;0;14;Axinella cannabina;299;Axinellidae;131629;0;Global estimate;;;NA;;;96;NS;Inherited from Axinellidae 
+931;0;14;Axinella cannabina;299;Axinella cannabina;132470;0;Global estimate;;;NA;;0;;;
+1040;0;14;Axinella cannabina;299;Axinella cannabina;132470;0;Global estimate;;;NA;;97;;;
+1041;0;14;Axinella cannabina;299;Axinella cannabina;132470;0;Global estimate;;;NA;;98;;;
+1042;0;14;Axinella cannabina;299;Axinella cannabina;132470;0;Global estimate;;;NA;;99;;;
+1043;0;14;Axinella cannabina;299;Axinellidae;131629;0;Global estimate;;;NA;;100;;NS;
+1044;0;15;Simnia spelta;210;Neosimnia spelta;140664;0;Global estimate;;;NA;;101;;;
+1045;0;15;Simnia spelta;210;Simnia spelta;478341;0;Global estimate;;;NA;;102;;;
+1046;0;15;Simnia spelta;210;Gastropoda;101;0;Global estimate;;;NA;;103;;;
+1047;0;10;Savalia savaglia;300;Savalia savaglia;383014;0;Global estimate;;;NA;;104;;;
+1048;0;10;Savalia savaglia;300;Savalia savaglia;383014;0;Global estimate;;;NA;;27;;;
+1049;0;10;Savalia savaglia;300;Savalia savaglia;383014;0;Global estimate;;;NA;;105;;;
+1050;0;10;Savalia savaglia;300;Savalia savaglia;383014;0;Global estimate;;;NA;;106;;;
+1051;0;1;Savalia savaglia;300;Savalia savaglia;383014;132;Scilla, Calabria, Tyrrhenian Sea, Italy;38.257;15.7187;3;5-10 km;106;;NS;Scilla (Messina Strait) at a depth of 40 m
+1052;0;1;Savalia savaglia;300;Savalia savaglia;383014;137;Portofino Promontory, Ligurian Sea, Italy;44.309353;9.176017;3;5-10 km;106;;NS;Another example comes from a colony photographed along the Portofino Promontory (Ligurian Sea) at a depth of 45 m in 2016 and again in 2022
+1053;0;1;Savalia savaglia;300;Savalia savaglia;383014;138;Costacuti Shoal, Latium, Tyrrhenian Sea, Italy;41.365144;12.627812;4;< 5km;106;;NS;
+1054;0;1;Savalia savaglia;300;Savalia savaglia;383014;75;Tavolara, Punta Coda Cavallo Marine Protected Area (NE Sardinia, Italy);40.5256;9.4217;3;5-10 km;106;;NS;
+1055;0;1;Savalia savaglia;300;Savalia savaglia;383014;139;Mortoriotto site, Portorotondo, Sardinia, Italy;41.08714368;9.623073925;5;< 1 km;106;;NS;
+1056;0;1;Savalia savaglia;300;Savalia savaglia;383014;140;Ustica Island, Sicily, Italy;38.69512947;13.18126605;4;< 5km;106;;NS;
+1057;0;1;Savalia savaglia;300;Savalia savaglia;383014;75;Tavolara, Punta Coda Cavallo Marine Protected Area (NE Sardinia, Italy);40.5256;9.4217;3;5-10 km;106;;NS;
+1058;0;1;Savalia savaglia;300;Savalia savaglia;383014;75;Tavolara, Punta Coda Cavallo Marine Protected Area (NE Sardinia, Italy);40.5256;9.4217;3;5-10 km;106;;NS;
+1059;0;10;Savalia savaglia;300;Savalia savaglia;383014;0;Global estimate;;;NA;;107;;NS;
+1060;0;10;Savalia savaglia;300;Gerardia savaglia;101045;0;Global estimate;;;NA;;108;;NS;
+1061;0;1;Savalia savaglia;300;Savalia savaglia;383014;0;Global estimate;;;NA;;;;;
+1062;0;10;Savalia savaglia;300;Gerardia savaglia;101045;0;Global estimate;;;NA;;109;;;
+1063;0;3;Myriapora truncata;11;Myriapora truncata;111435;0;Global estimate;;;NA;;110;;Sciaphilous infralittoral hard substrate;
+1064;0;3;Myriapora truncata;11;Myriapora truncata;111435;0;Global estimate;;;NA;;43;;;
+1065;0;1;Myriapora truncata;11;Myriapora truncata;111435;93;SE coast of Spain;38.50400924;-0.166471589;1;> 50 km;43;;;Protected localities were chosen in the MPAs of Tabarca Island and Natural Park of Sierra Helada. - Measurements are reported as pooled per factor protected vs unprotected so the coordinates corresponds to a point between the 2 MPAs.
+1066;0;3;Myriapora truncata;11;Myriapora truncata;111435;0;Global estimate;;;NA;;111;;Sampled from sciaphilous rocky bottoms, experiment in aquaria;
+1067;0;3;Myriapora truncata;11;Myriapora truncata;111435;0;Global estimate;;;NA;;112;;;Recent shallow subtidal sites, a Sub-Recent 100 m assemblage, and late Miocene–Early Pliocene shallow-shelf deposits
+1068;0;3;Myriapora truncata;11;Myriapora truncata;111435;0;Global estimate;;;NA;;113;;;
+1069;0;3;Myriapora truncata;11;Myriapora truncata;111435;0;Global estimate;;;NA;;114;;;
+1070;0;3;Myriapora truncata;11;Bryozoa;146142;0;Global estimate;;;NA;;115;;;inherited from Bryozoa
+1071;0;3;Margaretta cereoides;301;Margaretta cereoides;111409;0;Global estimate;;;NA;;116;;;Coralligenous build-ups
+1072;0;3;Margaretta cereoides;301;Margaretta cereoides;111409;0;Global estimate;;;NA;;114;;Posidonia stems and dead-leaf fibres, gravel, precoralligenous concretions, cave entrances and algae;
+1073;0;3;Margaretta cereoides;301;Margaretta cereoides;111409;0;Global estimate;;;NA;;115;;NS;inherited from Bryozoa
+1074;0;3;Pentapora fascialis;12;Pentapora fascialis;111082;0;Global estimate;;;NA;;117;;Rocky substrate;Subtidal rocky hard substrate at 11 and 22 m
+1075;0;3;Pentapora fascialis;12;Pentapora fascialis;111082;0;Global estimate;;;NA;;118;;Subtidal rocky reef;
+1076;0;1;Pentapora fascialis;12;Pentapora fascialis;111082;141;NW cliff of Tino Island, Liguria, Italy;44.028941;9.84732;5;< 1 km;118;;Subtidal rocky reef;Northwestern cliff of Tino Island (44°01?N, 9°50?E)
+1077;0;3;Pentapora fascialis;12;Pentapora fascialis;111082;0;Global estimate;;;NA;;119;;Rocky cliffs around karstic submarine freshwater springs ;Rocky cliffs around karstic submarine freshwater springs 
+1078;0;3;Pentapora fascialis;12;Pentapora fascialis;111082;0;Global estimate;;;NA;;120;;NS;
+1079;0;3;Pentapora fascialis;12;Pentapora fascialis;111082;0;Global estimate;;;NA;;115;;;inherited from Bryozoa
+1080;0;3;Pentapora fascialis;12;Pentapora fascialis;111082;0;Global estimate;;;NA;;121;;Subtidal hard, artificial and biogenic substrates ;
+1081;0;3;Pentapora fascialis;12;Bryozoa;146142;0;Global estimate;;;NA;;114;;;
+1082;0;3;Pentapora fascialis;12;Pentapora fascialis;111082;0;Global estimate;;;NA;;122;;Steep rocky cliff near submarine freshwater spring outflow;
+1083;0;1;Pentapora fascialis;12;Pentapora fascialis;111082;142;Grmac, Velebit Channel, Croatia;44.87930045;14.89250576;6;Exact coordinates;122;;Subtidal rocky reef;"Pentapora fascialis colonies were surveyed in the field by SCUBA diving at the locality
+of Grmac (44°52’41’’N, 14°53’33’’E), 5 km south of Sv. Juraj town (Fig. 1). At Grmac
+the coast is rocky and steep, and the cliff comprises a more or less vertical wall from
+25 m below sea level to 20 m above."
+1084;0;1;Lithophyllum stictiforme;287;Lithophyllum frondosum;145149;0;Global estimate;;;NA;;123;;Rocky substrate;
+1085;0;16;Lithophyllum stictiforme;287;Lithophyllum stictiforme;374209;0;Global estimate;;;NA;;124;;Rocky substrate;
+1086;0;16;Lithophyllum stictiforme;287;Lithophyllum stictiforme;374209;0;Global estimate;;;NA;;;125;NS;
+1087;0;16;Lithophyllum stictiforme;287;Lithophyllum;144016;0;Global estimate;;;NA;;126;;;
+1088;0;16;Lithophyllum stictiforme;287;Lithophyllum stictiforme;374209;0;Global estimate;;;NA;;127;;;
+1089;0;16;Lithophyllum stictiforme;287;Lithophyllum stictiforme;374209;0;Global estimate;;;NA;;127;;;
+1090;0;16;Lithophyllum stictiforme;287;Lithophyllum stictiforme;374209;0;Global estimate;;;NA;;127;;;
+1091;0;16;Lithophyllum stictiforme;287;Lithophyllum stictiforme;374209;0;Global estimate;;;NA;;127;;;
+1092;0;16;Lithophyllum stictiforme;287;Lithophyllum stictiforme;374209;0;Global estimate;;;NA;;127;;;
+1093;0;16;Lithophyllum stictiforme;287;Lithophyllum stictiforme;374209;0;Global estimate;;;NA;;127;;;
+1094;0;16;Lithophyllum stictiforme;287;Lithophyllum stictiforme;374209;0;Global estimate;;;NA;;127;;;
+1095;0;16;Lithophyllum stictiforme;287;Lithophyllum stictiforme;374209;0;Global estimate;;;NA;;127;;;
+1096;0;16;Lithophyllum stictiforme;287;Lithophyllum stictiforme;374209;0;Global estimate;;;NA;;127;;;
+1097;0;16;Lithophyllum stictiforme;287;Lithophyllum stictiforme;374209;0;Global estimate;;;NA;;127;;;
+1098;0;16;Lithophyllum stictiforme;287;Lithophyllum stictiforme;374209;0;Global estimate;;;NA;;127;;;
+1099;0;16;Lithophyllum stictiforme;287;Lithophyllum stictiforme;374209;0;Global estimate;;;NA;;127;;;
+1100;0;16;Lithophyllum stictiforme;287;Lithophyllum stictiforme;374209;0;Global estimate;;;NA;;127;;;
+1101;0;16;Lithophyllum stictiforme;287;Lithophyllum stictiforme;374209;0;Global estimate;;;NA;;127;;;
+1102;0;16;Lithophyllum stictiforme;287;Lithophyllum stictiforme;374209;0;Global estimate;;;NA;;127;;;
+1103;0;16;Lithophyllum stictiforme;287;Lithophyllum stictiforme;374209;0;Global estimate;;;NA;;128;;;
+1104;0;16;Lithophyllum stictiforme;287;Rhodophyta;852;0;Global estimate;;;NA;;127;;;
+1105;0;16;Mesophyllum alternans;303;Mesophyllum philippii ;499610;0;Global estimate;;;NA;;129;;NS;
+1106;0;16;Mesophyllum alternans;303;Mesophyllum;144020;0;Global estimate;;;NA;;126;;;
+1107;0;16;Mesophyllum alternans;303;Mesophyllum alternans;145183;0;Global estimate;;;NA;;127;;;
+1108;0;16;Mesophyllum alternans;303;Mesophyllum alternans;145183;0;Global estimate;;;NA;;127;;;
+1109;0;16;Mesophyllum alternans;303;Mesophyllum alternans;145183;0;Global estimate;;;NA;;127;;;
+1110;0;16;Mesophyllum alternans;303;Mesophyllum alternans;145183;0;Global estimate;;;NA;;127;;;
+1111;0;16;Mesophyllum alternans;303;Mesophyllum alternans;145183;0;Global estimate;;;NA;;127;;;
+1112;0;16;Mesophyllum alternans;303;Mesophyllum alternans;145183;0;Global estimate;;;NA;;127;;;
+1113;0;16;Mesophyllum alternans;303;Mesophyllum alternans;145183;0;Global estimate;;;NA;;127;;;
+1114;0;16;Mesophyllum alternans;303;Mesophyllum alternans;145183;0;Global estimate;;;NA;;127;;;
+1115;0;16;Mesophyllum alternans;303;Mesophyllum alternans;145183;0;Global estimate;;;NA;;;;;
+325;0;1;Topsentia vaceleti;348;Topsentia vaceleti;605315;54;SW Fourni Island, Greece;37.3055;26.2433;NA;;44;;;"collected from 70m depth, on a coralligenous bed of the Aegean Sea by trawl
+(sponge fishing gear “gagava”)"
+1129;0;1;Corallium rubrum;6;Corallium rubrum;125416;68;Riou Archipelago, Marseille, France;43.177778;5.397222;4;< 5km;65;;;
+1130;0;1;Corallium rubrum;6;Corallium rubrum;125416;67;Tiboulen du Frioul, Frioul Archipelago, Marseille, France;43.27901403;5.286491089;4;< 5km;65;;;Tiboulen du Frioul, an islet in the Frioul archipelago (43°16?6?N, 5°17?3?E).
+1027;0;5;Paramuricea clavata;1;Paramuricea clavata;125387;10;Carall Bernat, Medes islands;42.042;3.2306;5;<1 km;45;;;
+1028;0;5;Paramuricea clavata;1;Paramuricea clavata;125387;10;Carall Bernat, Medes islands;42.042;3.2306;5;<1 km;45;;;
+185;0;1;Eunicella singularis;2;Eunicella singularis;125365;0;Global estimate;;;NA;;42;;;
