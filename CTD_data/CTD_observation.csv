@@ -1,4 +1,4 @@
-observationID;access;contributorID;scientificName;taxonID;originalTaxonNameInResource;originalAphiaID;location_id;location;latitude;longitude;location_conf_type_id;location_confidence;resourceID;secondaryResourceID;habitat;observationNotes
+observationID;access;contributorID;scientificName;taxonID;originalTaxonNameInResource;originalAphiaID;locationID;location;latitude;longitude;location_conf_type_id;location_confidence;resourceID;secondaryResourceID;habitat;observationNotes
 51;0;1;Paramuricea clavata;1;Paramuricea clavata;125387;32;Maledetti shoal R2, Ligurian Sea, Italy ;44.2275;8.4436;5;<1 km;3;;;
 52;0;1;Paramuricea clavata;1;Paramuricea clavata;125387;33;Maledetti shoal R3, Ligurian Sea, Italy ;44.228;8.4458;5;<1 km;3;;;
 53;0;1;Paramuricea clavata;1;Paramuricea clavata;125387;34;Maledetti shoal R4, Ligurian Sea, Italy ;44.2232;8.4356;5;<1 km;3;;;
