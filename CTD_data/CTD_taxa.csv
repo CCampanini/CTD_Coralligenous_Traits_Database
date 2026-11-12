@@ -1,81 +1,81 @@
-taxonID;phylum;class;family;scientificName;"	identificationQualifier	";scientificNameID;genusID;ctd;bio ;cor-like assemblages
-1;Cnidaria;Octocorallia ;Acanthogorgidae;Paramuricea clavata;;125387;125311;TRUE;FALSE;FALSE
-2;Cnidaria;Octocorallia ;Eunicellidae;Eunicella singularis;;125365;125301;TRUE;FALSE;FALSE
-3;Cnidaria;Octocorallia ;Gorgoniidae;Leptogorgia sarmentosa;;125369;125302;TRUE;FALSE;FALSE
-4;Cnidaria;Octocorallia ;Eunicellidae;Eunicella cavolini;;125361;125301;TRUE;FALSE;FALSE
-5;Cnidaria;Octocorallia ;Eunicellidae;Eunicella verrucosa;;125366;125301;TRUE;FALSE;FALSE
-6;Cnidaria;Octocorallia ;Coralliidae;Corallium rubrum;;125416;125325;TRUE;FALSE;FALSE
-7;Ochrophyta ;Phaeophyceae ;Laminariaceae ;Laminaria rodriguezii;;145729;144199;TRUE;FALSE;FALSE
-8;Bryozoa;Gymnolaemata ;Phidoloporidae;Reteporella elegans;;111451;110956;TRUE;FALSE;FALSE
+taxonID;phylum;class;family;scientificName;identificationQualifier;scientificNameID;genusID;ctd;bio ;cor-like assemblages
+1;Cnidaria;Octocorallia;Acanthogorgidae;Paramuricea clavata;;125387;125311;TRUE;FALSE;FALSE
+2;Cnidaria;Octocorallia;Eunicellidae;Eunicella singularis;;125365;125301;TRUE;FALSE;FALSE
+3;Cnidaria;Octocorallia;Gorgoniidae;Leptogorgia sarmentosa;;125369;125302;TRUE;FALSE;FALSE
+4;Cnidaria;Octocorallia;Eunicellidae;Eunicella cavolini;;125361;125301;TRUE;FALSE;FALSE
+5;Cnidaria;Octocorallia;Eunicellidae;Eunicella verrucosa;;125366;125301;TRUE;FALSE;FALSE
+6;Cnidaria;Octocorallia;Coralliidae;Corallium rubrum;;125416;125325;TRUE;FALSE;FALSE
+7;Ochrophyta;Phaeophyceae;Laminariaceae;Laminaria rodriguezii;;145729;144199;TRUE;FALSE;FALSE
+8;Bryozoa;Gymnolaemata;Phidoloporidae;Reteporella elegans;;111451;110956;TRUE;FALSE;FALSE
 9;Porifera;Demospongiae;Clionaidae;Cliona viridis;;134146;132026;TRUE;FALSE;FALSE
-10;Bryozoa;Gymnolaemata ;Adeonidae;Adeonella;spp.;-;110815;TRUE;FALSE;FALSE
-11;Bryozoa;Gymnolaemata ;Myriaporidae;Myriapora truncata;;111435;110949;TRUE;FALSE;FALSE
-12;Bryozoa;Gymnolaemata ;Bitectiporidae;Pentapora fascialis;;111082;110827;TRUE;FALSE;FALSE
-13;Bryozoa;Gymnolaemata ;Bitectiporidae;Pentapora;sp.;-;110827;TRUE;FALSE;FALSE
-14;Bryozoa;Gymnolaemata ;Phidoloporidae;Reteporella;spp.;-;110956;TRUE;FALSE;FALSE
-15;Annelida;Polychaeta;Nereididae ;Neanthes rubicunda;;334107;129378;TRUE;FALSE;FALSE
-16;Chlorophyta;Ulvophyceae ;Caulerpaceae ;Caulerpa cylindracea;;660621;143816;TRUE;FALSE;FALSE
-17;Rhodophyta;Florideophyceae;Ceramiaceae ;Antithamnion amphigeneum;;494896;143827;TRUE;FALSE;FALSE
-18;Rhodophyta;Florideophyceae;Bonnemaisoniaceae ;Asparagopsis armata;;144438;143809;TRUE;FALSE;FALSE
-19;Rhodophyta;Florideophyceae;Bonnemaisoniaceae ;Bonnemaisonia hamifera;;144442;143810;TRUE;FALSE;FALSE
-20;Rhodophyta;Florideophyceae;Rhodomelaceae ;Lophocladia trichoclados;;144836;143916;TRUE;FALSE;FALSE
-21;Mollusca;Gastropoda;Tritoniidae ;Marionia blainvillea;;141730;138579;TRUE;FALSE;FALSE
-22;Rhodophyta;Florideophyceae;Peyssonneliaceae ;Peyssonnelia squamaria;;145288;144051;TRUE;FALSE;FALSE
-23;Ochrophyta ;Phaeophyceae ;Dictyotaceae ;Dictyota dichotoma;;145367;144086;TRUE;FALSE;FALSE
-24;Ochrophyta ;Phaeophyceae ;Stypocaulaceae ;Halopteris filicina;;145906;145906;TRUE;FALSE;FALSE
-25;Porifera;Demospongiae;Dysideidae ;Pleraplysilla spinifera;;132317;131743;TRUE;FALSE;FALSE
-26;Porifera;Demospongiae;Dysideidae ;Dysidea;sp.;-;131745;TRUE;FALSE;FALSE
-27;Foraminifera;Globothalamea ;Globigerinidae ;Globigerina;sp.;-;112197;TRUE;FALSE;FALSE
-28;Cnidaria;Hydrozoa;Campanulariidae ;Campanularia hincksi;;117364;117029;TRUE;FALSE;FALSE
+10;Bryozoa;Gymnolaemata;Adeonidae;Adeonella;spp.;-;110815;TRUE;FALSE;FALSE
+11;Bryozoa;Gymnolaemata;Myriaporidae;Myriapora truncata;;111435;110949;TRUE;FALSE;FALSE
+12;Bryozoa;Gymnolaemata;Bitectiporidae;Pentapora fascialis;;111082;110827;TRUE;FALSE;FALSE
+13;Bryozoa;Gymnolaemata;Bitectiporidae;Pentapora;sp.;-;110827;TRUE;FALSE;FALSE
+14;Bryozoa;Gymnolaemata;Phidoloporidae;Reteporella;spp.;-;110956;TRUE;FALSE;FALSE
+15;Annelida;Polychaeta;Nereididae;Neanthes rubicunda;;334107;129378;TRUE;FALSE;FALSE
+16;Chlorophyta;Ulvophyceae;Caulerpaceae;Caulerpa cylindracea;;660621;143816;TRUE;FALSE;FALSE
+17;Rhodophyta;Florideophyceae;Ceramiaceae;Antithamnion amphigeneum;;494896;143827;TRUE;FALSE;FALSE
+18;Rhodophyta;Florideophyceae;Bonnemaisoniaceae;Asparagopsis armata;;144438;143809;TRUE;FALSE;FALSE
+19;Rhodophyta;Florideophyceae;Bonnemaisoniaceae;Bonnemaisonia hamifera;;144442;143810;TRUE;FALSE;FALSE
+20;Rhodophyta;Florideophyceae;Rhodomelaceae;Lophocladia trichoclados;;144836;143916;TRUE;FALSE;FALSE
+21;Mollusca;Gastropoda;Tritoniidae;Marionia blainvillea;;141730;138579;TRUE;FALSE;FALSE
+22;Rhodophyta;Florideophyceae;Peyssonneliaceae;Peyssonnelia squamaria;;145288;144051;TRUE;FALSE;FALSE
+23;Ochrophyta;Phaeophyceae;Dictyotaceae;Dictyota dichotoma;;145367;144086;TRUE;FALSE;FALSE
+24;Ochrophyta;Phaeophyceae;Stypocaulaceae;Halopteris filicina;;145906;145906;TRUE;FALSE;FALSE
+25;Porifera;Demospongiae;Dysideidae;Pleraplysilla spinifera;;132317;131743;TRUE;FALSE;FALSE
+26;Porifera;Demospongiae;Dysideidae;Dysidea;sp.;-;131745;TRUE;FALSE;FALSE
+27;Foraminifera;Globothalamea;Globigerinidae;Globigerina;sp.;-;112197;TRUE;FALSE;FALSE
+28;Cnidaria;Hydrozoa;Campanulariidae;Campanularia hincksi;;117364;117029;TRUE;FALSE;FALSE
 29;Cnidaria;Hydrozoa;Eudendriidae;Eudendrium glomeratum;;117548;117093;TRUE;FALSE;FALSE
 30;Cnidaria;Hydrozoa;Eudendriidae;Eudendrium capillare;;117544;117093;TRUE;FALSE;FALSE
 31;Cnidaria;Hydrozoa;Eudendriidae;Eudendrium armatum;;117542;117093;TRUE;FALSE;FALSE
 32;Cnidaria;Hydrozoa;Eudendriidae;Eudendrium ramosum;;117555;117093;TRUE;FALSE;FALSE
-33;Cnidaria;Hydrozoa;Campanulariidae ;Obelia bidentata;;117385;117034;TRUE;FALSE;FALSE
-34;Cnidaria;Hydrozoa;Campanulariidae ;Obelia dichotoma;;117386;117034;TRUE;FALSE;FALSE
-35;Cnidaria;Hydrozoa;Bougainvilliidae ;Garveia grisea;;117341;117018;TRUE;FALSE;FALSE
-36;Cnidaria;Hydrozoa;Haleciidae ;Halecium tenellum;;117606;117103;TRUE;FALSE;FALSE
-37;Cnidaria;Hydrozoa;Haleciidae ;Halecium mediterraneum;;117594;117103;TRUE;FALSE;FALSE
+33;Cnidaria;Hydrozoa;Campanulariidae;Obelia bidentata;;117385;117034;TRUE;FALSE;FALSE
+34;Cnidaria;Hydrozoa;Campanulariidae;Obelia dichotoma;;117386;117034;TRUE;FALSE;FALSE
+35;Cnidaria;Hydrozoa;Bougainvilliidae;Garveia grisea;;117341;117018;TRUE;FALSE;FALSE
+36;Cnidaria;Hydrozoa;Haleciidae;Halecium tenellum;;117606;117103;TRUE;FALSE;FALSE
+37;Cnidaria;Hydrozoa;Haleciidae;Halecium mediterraneum;;117594;117103;TRUE;FALSE;FALSE
 38;Cnidaria;Hydrozoa;Lafoeidae;Filellum serpens;;117690;117133;TRUE;FALSE;FALSE
 39;Cnidaria;Hydrozoa;Bougainvilliidae;Bimeria vestita;;117320;117014;TRUE;FALSE;FALSE
-40;Cnidaria;Hydrozoa;Bougainvilliidae ;Bougainvillia muscus;;117328;117015;TRUE;FALSE;FALSE
+40;Cnidaria;Hydrozoa;Bougainvilliidae;Bougainvillia muscus;;117328;117015;TRUE;FALSE;FALSE
 41;Cnidaria;Anthozoa;Alcyoniidae;Alcyonium coralloides;;125332;125284;TRUE;FALSE;FALSE
 42;Entoprocta;-;Pedicellinidae;Pedicellina cernua;;111806;111796;TRUE;FALSE;FALSE
-43;Bryozoa;Gymnolaemata ;Celleporidae ;Cellepora pumicosa;;111268;110873;TRUE;FALSE;FALSE
-44;Bryozoa;Stenolaemata;Frondiporidae ;Frondipora verrucosa;;221575;221574;TRUE;FALSE;FALSE
-45;Bryozoa;Gymnolaemata ;Candidae ;Cradoscrupocellaria reptans;;738997;738968;TRUE;FALSE;FALSE
-46;Bryozoa;Gymnolaemata ;Candidae ;Scrupocellaria scruposa;;111250;110866;TRUE;FALSE;FALSE
-47;Bryozoa;Gymnolaemata ;Bugulidae ;Bugulina fulva;;834010;574248;TRUE;FALSE;FALSE
-48;Bryozoa;Gymnolaemata ;Cellariidae ;Cellaria salicornioides;;111259;110869;TRUE;FALSE;FALSE
-49;Bryozoa;Gymnolaemata ;Cellariidae ;Cellaria fistulosa;;111257;110869;TRUE;FALSE;FALSE
-50;Bryozoa;Gymnolaemata ;Adeonidae;Adeonella calveti;;111055;110815;TRUE;FALSE;FALSE
-51;Bryozoa;Gymnolaemata ;Celleporidae;Turbicellepora avicularis;;111285;110880;TRUE;FALSE;FALSE
-52;Bryozoa;Gymnolaemata ;Nolellidae ;Nolella gigantea;;111633;111011;TRUE;FALSE;FALSE
-53;Bryozoa;Gymnolaemata ;Phidoloporidae;Reteporella grimaldii;;111453;110956;TRUE;FALSE;FALSE
-54;Bryozoa;Gymnolaemata ;Bitectiporidae ;Schizomavella (Schizomavella) auriculata;;862786;110829;TRUE;FALSE;FALSE
-55;Bryozoa;Gymnolaemata ;Escharinidae;Escharina vulgaris;;111520;111520;TRUE;FALSE;FALSE
-56;Bryozoa;Gymnolaemata ;Aeteidae;Aetea truncata;;111067;110819;TRUE;FALSE;FALSE
-57;Bryozoa;Gymnolaemata ;Aeteidae;Aetea sica;;111066;110819;TRUE;FALSE;FALSE
-58;Bryozoa;Gymnolaemata ;Beaniidae ;Beania magellanica;;111071;110822;TRUE;FALSE;FALSE
+43;Bryozoa;Gymnolaemata;Celleporidae;Cellepora pumicosa;;111268;110873;TRUE;FALSE;FALSE
+44;Bryozoa;Stenolaemata;Frondiporidae;Frondipora verrucosa;;221575;221574;TRUE;FALSE;FALSE
+45;Bryozoa;Gymnolaemata;Candidae;Cradoscrupocellaria reptans;;738997;738968;TRUE;FALSE;FALSE
+46;Bryozoa;Gymnolaemata;Candidae;Scrupocellaria scruposa;;111250;110866;TRUE;FALSE;FALSE
+47;Bryozoa;Gymnolaemata;Bugulidae;Bugulina fulva;;834010;574248;TRUE;FALSE;FALSE
+48;Bryozoa;Gymnolaemata;Cellariidae;Cellaria salicornioides;;111259;110869;TRUE;FALSE;FALSE
+49;Bryozoa;Gymnolaemata;Cellariidae;Cellaria fistulosa;;111257;110869;TRUE;FALSE;FALSE
+50;Bryozoa;Gymnolaemata;Adeonidae;Adeonella calveti;;111055;110815;TRUE;FALSE;FALSE
+51;Bryozoa;Gymnolaemata;Celleporidae;Turbicellepora avicularis;;111285;110880;TRUE;FALSE;FALSE
+52;Bryozoa;Gymnolaemata;Nolellidae;Nolella gigantea;;111633;111011;TRUE;FALSE;FALSE
+53;Bryozoa;Gymnolaemata;Phidoloporidae;Reteporella grimaldii;;111453;110956;TRUE;FALSE;FALSE
+54;Bryozoa;Gymnolaemata;Bitectiporidae;Schizomavella (Schizomavella) auriculata;;862786;110829;TRUE;FALSE;FALSE
+55;Bryozoa;Gymnolaemata;Escharinidae;Escharina vulgaris;;111520;111520;TRUE;FALSE;FALSE
+56;Bryozoa;Gymnolaemata;Aeteidae;Aetea truncata;;111067;110819;TRUE;FALSE;FALSE
+57;Bryozoa;Gymnolaemata;Aeteidae;Aetea sica;;111066;110819;TRUE;FALSE;FALSE
+58;Bryozoa;Gymnolaemata;Beaniidae;Beania magellanica;;111071;110822;TRUE;FALSE;FALSE
 59;Bryozoa;Stenolaemata;Plagioeciidae;Plagioecia patina;;111719;111040;TRUE;FALSE;FALSE
-60;Bryozoa;Stenolaemata;Tubuliporidae ;Tubulipora liliacea;;111760;111054;TRUE;FALSE;FALSE
-61;Mollusca;Bivalvia;Pteriidae ;Pteria hirundo;;140891;138397;TRUE;FALSE;FALSE
-62;Mollusca;Bivalvia;Arcidae ;Arca noae;;138788;137670;TRUE;FALSE;FALSE
-63;Mollusca;Bivalvia;Limidae ;Lima lima;;140233;138125;TRUE;FALSE;FALSE
+60;Bryozoa;Stenolaemata;Tubuliporidae;Tubulipora liliacea;;111760;111054;TRUE;FALSE;FALSE
+61;Mollusca;Bivalvia;Pteriidae;Pteria hirundo;;140891;138397;TRUE;FALSE;FALSE
+62;Mollusca;Bivalvia;Arcidae;Arca noae;;138788;137670;TRUE;FALSE;FALSE
+63;Mollusca;Bivalvia;Limidae;Lima lima;;140233;138125;TRUE;FALSE;FALSE
 64;Mollusca;Bivalvia;Hiatellidae;Hiatella arctica;;140103;138068;TRUE;FALSE;FALSE
-65;Mollusca;Bivalvia;Pectinidae ;Chlamys;sp.;-;138315;TRUE;FALSE;FALSE
+65;Mollusca;Bivalvia;Pectinidae;Chlamys;sp.;-;138315;TRUE;FALSE;FALSE
 66;Mollusca;Bivalvia;Spondylidae;Spondylus gaederopus;;141549;138518;TRUE;FALSE;FALSE
 67;Annelida;Polychaeta;Serpulidae;Serpula vermicularis;;131051;129580;TRUE;FALSE;FALSE
 68;Annelida;Polychaeta;Serpulidae;Filograna;sp.;-;129563;TRUE;FALSE;FALSE
 69;Annelida;Polychaeta;Serpulidae;Protula;sp.;-;129575;TRUE;FALSE;FALSE
-70;Echinodermata;Ophiuroidea;Amphiuridae ;Amphipholis squamata;;125064;123612;TRUE;FALSE;FALSE
+70;Echinodermata;Ophiuroidea;Amphiuridae;Amphipholis squamata;;125064;123612;TRUE;FALSE;FALSE
 71;Echinodermata;Ophiuroidea;Ophiotrichidae;Ophiothrix fragilis;;125131;123626;TRUE;FALSE;FALSE
 72;Rhodophyta;Florideophyceae;Lithophyllaceae;Lithophyllum;sp.;-;144016;TRUE;FALSE;FALSE
-73;Cnidaria;Octocorallia ;Gorgoniidae;Lophogorgia ceratophyta;cf. ;cf1564496;177820;TRUE;FALSE;FALSE
-74;Bryozoa;Gymnolaemata ;Smittinidae ;Smittina cervicornis;;111551;110979;TRUE;FALSE;FALSE
-75;Cnidaria;Hexacorallia;Dendrophylliidae ;Dendrophyllia cornigera;;135185;135110;TRUE;FALSE;FALSE
-76;Porifera;Homoscleromorpha;Plakinidae ;Plakinastrella copiosa;;133934;131982;TRUE;FALSE;FALSE
-77;Porifera;Homoscleromorpha;Plakinidae ;Plakortis simplex;;133938;131983;TRUE;FALSE;FALSE
+73;Cnidaria;Octocorallia;Gorgoniidae;Lophogorgia ceratophyta;cf.;cf1564496;177820;TRUE;FALSE;FALSE
+74;Bryozoa;Gymnolaemata;Smittinidae;Smittina cervicornis;;111551;110979;TRUE;FALSE;FALSE
+75;Cnidaria;Hexacorallia;Dendrophylliidae;Dendrophyllia cornigera;;135185;135110;TRUE;FALSE;FALSE
+76;Porifera;Homoscleromorpha;Plakinidae;Plakinastrella copiosa;;133934;131982;TRUE;FALSE;FALSE
+77;Porifera;Homoscleromorpha;Plakinidae;Plakortis simplex;;133938;131983;TRUE;FALSE;FALSE
 78;Porifera;Demospongiae;Samidae;Samus anonymus;;171271;132094;TRUE;FALSE;FALSE
 79;Porifera;Demospongiae;Ancorinidae;Stelletta grubii;;133974;131994;TRUE;FALSE;FALSE
 80;Porifera;Demospongiae;Ancorinidae;Stelletta lactea;;133977;131994;TRUE;FALSE;FALSE
@@ -102,24 +102,24 @@ taxonID;phylum;class;family;scientificName;"	identificationQualifier	";scientifi
 101;Porifera;Demospongiae;Clionaidae;Spiroxya sarai;;183650;132061;TRUE;FALSE;FALSE
 102;Porifera;Demospongiae;Thoosidae;Delectona ciconiae;;134149;132028;TRUE;FALSE;FALSE
 103;Porifera;Demospongiae;Stelligeridae;Paratimea oxeata;;134170;132036;TRUE;FALSE;FALSE
-104;Porifera;Demospongiae;Spirastrellidae ;Diplastrella bistellata;;134317;132078;TRUE;FALSE;FALSE
+104;Porifera;Demospongiae;Spirastrellidae;Diplastrella bistellata;;134317;132078;TRUE;FALSE;FALSE
 105;Porifera;Demospongiae;Suberitidae;Aaptos aaptos;;134241;132064;TRUE;FALSE;FALSE
-106;Porifera;Demospongiae;Hymerhabdiidae ;Prosuberites longispinus;;134252;132068;TRUE;FALSE;FALSE
+106;Porifera;Demospongiae;Hymerhabdiidae;Prosuberites longispinus;;134252;132068;TRUE;FALSE;FALSE
 107;Porifera;Demospongiae;Timeidae;Timea stellata;;134330;132079;TRUE;FALSE;FALSE
 108;Porifera;Demospongiae;Timeidae;Timea unistellata;;134335;132079;TRUE;FALSE;FALSE
 109;Porifera;Demospongiae;Acarnidae;Acarnus souriei;;167351;167337;TRUE;FALSE;FALSE
 110;Porifera;Demospongiae;Acarnidae;Acarnus;sp.;167337;167337;TRUE;FALSE;FALSE
 111;Porifera;Demospongiae;Microcionidae;Clathria (Microciona);sp.;167605;131868;TRUE;FALSE;FALSE
-112;Porifera;Demospongiae;Coelosphaeridae ;Lissodendoryx (Anomodoryx) cavernosa;;134438;131950;TRUE;FALSE;FALSE
-113;Porifera;Demospongiae;Hymedesmiidae ;Hymedesmia (Hymedesmia) baculifera;;133547;131950;TRUE;FALSE;FALSE
-114;Porifera;Demospongiae;Hymedesmiidae ;Hymedesmia (Hymedesmia) rissoi;;133639;169134;TRUE;FALSE;FALSE
-115;Porifera;Demospongiae;Hymedesmiidae ;Plocamionida ambigua;;133694;131954;TRUE;FALSE;FALSE
-116;Porifera;Demospongiae;Mycalidae ;Mycale (Paresperella) serrulata;;168690;132138;TRUE;FALSE;FALSE
+112;Porifera;Demospongiae;Coelosphaeridae;Lissodendoryx (Anomodoryx) cavernosa;;134438;131950;TRUE;FALSE;FALSE
+113;Porifera;Demospongiae;Hymedesmiidae;Hymedesmia (Hymedesmia) baculifera;;133547;131950;TRUE;FALSE;FALSE
+114;Porifera;Demospongiae;Hymedesmiidae;Hymedesmia (Hymedesmia) rissoi;;133639;169134;TRUE;FALSE;FALSE
+115;Porifera;Demospongiae;Hymedesmiidae;Plocamionida ambigua;;133694;131954;TRUE;FALSE;FALSE
+116;Porifera;Demospongiae;Mycalidae;Mycale (Paresperella) serrulata;;168690;132138;TRUE;FALSE;FALSE
 117;Porifera;Demospongiae;Merliidae;Merlia normani;;168482;168479;TRUE;FALSE;FALSE
-118;Porifera;Demospongiae;Bubaridae ;Bubaris carcisis;;132517;131783;TRUE;FALSE;FALSE
-119;Porifera;Demospongiae;Halichondriidae ;Halichondria (Halichondria) contorta;;165809;131807;TRUE;FALSE;FALSE
-120;Porifera;Demospongiae;Halichondriidae ;Halichondria (Halichondria) genitrix;;165823;131807;TRUE;FALSE;FALSE
-121;Porifera;Demospongiae;Halichondriidae ;Halichondria (Halichondria) panicea;;165853;131807;TRUE;FALSE;FALSE
+118;Porifera;Demospongiae;Bubaridae;Bubaris carcisis;;132517;131783;TRUE;FALSE;FALSE
+119;Porifera;Demospongiae;Halichondriidae;Halichondria (Halichondria) contorta;;165809;131807;TRUE;FALSE;FALSE
+120;Porifera;Demospongiae;Halichondriidae;Halichondria (Halichondria) genitrix;;165823;131807;TRUE;FALSE;FALSE
+121;Porifera;Demospongiae;Halichondriidae;Halichondria (Halichondria) panicea;;165853;131807;TRUE;FALSE;FALSE
 122;Porifera;Demospongiae;Chalinidae;Dendroxea lenis;;132768;131833;TRUE;FALSE;FALSE
 123;Porifera;Demospongiae;Chalinidae;Haliclona (Gellius) angulata;;132773;131834;TRUE;FALSE;FALSE
 124;Porifera;Demospongiae;Chalinidae;Haliclona (Gellius) marismedi;;132820;131834;TRUE;FALSE;FALSE
@@ -138,70 +138,70 @@ taxonID;phylum;class;family;scientificName;"	identificationQualifier	";scientifi
 137;Porifera;Demospongiae;Oscarellidae;Oscarella lobularis;;133928;131979;TRUE;FALSE;FALSE
 138;Porifera;Demospongiae;Thoosidae;Delectona;sp.;-;134149;TRUE;FALSE;FALSE
 139;Porifera;Demospongiae;Polymastiidae;Polymastia;sp.;-;132046;TRUE;FALSE;FALSE
-140;Porifera;Demospongiae;Suberitidae ;Pseudosuberites sulphureus;;134260;132069;TRUE;FALSE;FALSE
-141;Porifera;Demospongiae;Suberitidae ;Suberites carnosus;;134275;132072;TRUE;FALSE;FALSE
-142;Porifera;Demospongiae;Suberitidae ;Suberites domuncula;;134282;132072;TRUE;FALSE;FALSE
-143;Porifera;Demospongiae;Suberitidae ;Suberites;sp.;-;132072;TRUE;FALSE;FALSE
-144;Porifera;Demospongiae;Suberitidae ;Terpios gelatinosus;;1041930;132073;TRUE;FALSE;FALSE
-145;Porifera;Demospongiae;Chondrosiidae ;Chondrosia reniformis;;134112;132022;TRUE;FALSE;FALSE
-146;Porifera;Demospongiae;Chondrosiidae ;Clathria (Microciona) armata;;167614;132022;TRUE;FALSE;FALSE
-147;Porifera;Demospongiae;Chondrosiidae ;Clathria (Microciona) atrasanguinea;;167617;132022;TRUE;FALSE;FALSE
-148;Porifera;Demospongiae;Chondrosiidae ;Clathria (Microciona) gradalis;;167642;132022;TRUE;FALSE;FALSE
-149;Porifera;Demospongiae;Chondrosiidae ;Clathria (Microciona) haplotoxa;;167646;132022;TRUE;FALSE;FALSE
-151;Porifera;Demospongiae;Chondrosiidae ;Clathria (Microciona) toxivaria;;408856;132022;TRUE;FALSE;FALSE
+140;Porifera;Demospongiae;Suberitidae;Pseudosuberites sulphureus;;134260;132069;TRUE;FALSE;FALSE
+141;Porifera;Demospongiae;Suberitidae;Suberites carnosus;;134275;132072;TRUE;FALSE;FALSE
+142;Porifera;Demospongiae;Suberitidae;Suberites domuncula;;134282;132072;TRUE;FALSE;FALSE
+143;Porifera;Demospongiae;Suberitidae;Suberites;sp.;-;132072;TRUE;FALSE;FALSE
+144;Porifera;Demospongiae;Suberitidae;Terpios gelatinosus;;1041930;132073;TRUE;FALSE;FALSE
+145;Porifera;Demospongiae;Chondrosiidae;Chondrosia reniformis;;134112;132022;TRUE;FALSE;FALSE
+146;Porifera;Demospongiae;Chondrosiidae;Clathria (Microciona) armata;;167614;132022;TRUE;FALSE;FALSE
+147;Porifera;Demospongiae;Chondrosiidae;Clathria (Microciona) atrasanguinea;;167617;132022;TRUE;FALSE;FALSE
+148;Porifera;Demospongiae;Chondrosiidae;Clathria (Microciona) gradalis;;167642;132022;TRUE;FALSE;FALSE
+149;Porifera;Demospongiae;Chondrosiidae;Clathria (Microciona) haplotoxa;;167646;132022;TRUE;FALSE;FALSE
+151;Porifera;Demospongiae;Chondrosiidae;Clathria (Microciona) toxivaria;;408856;132022;TRUE;FALSE;FALSE
 152;Porifera;Demospongiae;Microcionidae;Antho (Antho) involvens;;167886;131865;TRUE;FALSE;FALSE
-154;Porifera;Demospongiae;Raspailiidae ;Eurypon clavatum;;133107;131882;TRUE;FALSE;FALSE
-155;Porifera;Demospongiae;Raspailiidae ;Eurypon coronula;;133108;131882;TRUE;FALSE;FALSE
-156;Porifera;Demospongiae;Raspailiidae ;Eurypon denisae;;133109;131882;TRUE;FALSE;FALSE
-157;Porifera;Demospongiae;Raspailiidae ;Eurypon gracile;;742013;131882;TRUE;FALSE;FALSE
-158;Porifera;Demospongiae;Raspailiidae ;Eurypon major;;133115;131882;TRUE;FALSE;FALSE
-159;Porifera;Demospongiae;Raspailiidae ;Eurypon topsenti;;133124;131882;TRUE;FALSE;FALSE
-160;Porifera;Demospongiae;Raspailiidae ;Eurypon vescicularis;;133125;131882;TRUE;FALSE;FALSE
-161;Porifera;Demospongiae;Raspailiidae ;Eurypon;sp.;-;131882;TRUE;FALSE;FALSE
-162;Porifera;Demospongiae;Raspailiidae ;Raspaciona aculeata;;133139;131887;TRUE;FALSE;FALSE
-163;Porifera;Demospongiae;Raspailiidae ;Raspaciona;sp.;-;131887;TRUE;FALSE;FALSE
+154;Porifera;Demospongiae;Raspailiidae;Eurypon clavatum;;133107;131882;TRUE;FALSE;FALSE
+155;Porifera;Demospongiae;Raspailiidae;Eurypon coronula;;133108;131882;TRUE;FALSE;FALSE
+156;Porifera;Demospongiae;Raspailiidae;Eurypon denisae;;133109;131882;TRUE;FALSE;FALSE
+157;Porifera;Demospongiae;Raspailiidae;Eurypon gracile;;742013;131882;TRUE;FALSE;FALSE
+158;Porifera;Demospongiae;Raspailiidae;Eurypon major;;133115;131882;TRUE;FALSE;FALSE
+159;Porifera;Demospongiae;Raspailiidae;Eurypon topsenti;;133124;131882;TRUE;FALSE;FALSE
+160;Porifera;Demospongiae;Raspailiidae;Eurypon vescicularis;;133125;131882;TRUE;FALSE;FALSE
+161;Porifera;Demospongiae;Raspailiidae;Eurypon;sp.;-;131882;TRUE;FALSE;FALSE
+162;Porifera;Demospongiae;Raspailiidae;Raspaciona aculeata;;133139;131887;TRUE;FALSE;FALSE
+163;Porifera;Demospongiae;Raspailiidae;Raspaciona;sp.;-;131887;TRUE;FALSE;FALSE
 164;Porifera;Demospongiae;Coelosphaeridae;Forcepia (Leptolabis) brunnea;;238706;131921;TRUE;FALSE;FALSE
 165;Porifera;Demospongiae;Coelosphaeridae;Lissodendoryx (Lissodendoryx) isodictyalis;;168968;131930;TRUE;FALSE;FALSE
 166;Porifera;Demospongiae;Crambeidae;Crambe crambe;;133445;131931;TRUE;FALSE;FALSE
-167;Porifera;Demospongiae;Crellidae ;Crella (Crella) elegans;;169049;131936;TRUE;FALSE;FALSE
-168;Porifera;Demospongiae;Crellidae ;Crella (Crella) mollior;;246129;131936;TRUE;FALSE;FALSE
-169;Porifera;Demospongiae;Crellidae ;Crella (Grayella) pulvinar;;169061;131936;TRUE;FALSE;FALSE
+167;Porifera;Demospongiae;Crellidae;Crella (Crella) elegans;;169049;131936;TRUE;FALSE;FALSE
+168;Porifera;Demospongiae;Crellidae;Crella (Crella) mollior;;246129;131936;TRUE;FALSE;FALSE
+169;Porifera;Demospongiae;Crellidae;Crella (Grayella) pulvinar;;169061;131936;TRUE;FALSE;FALSE
 170;Porifera;Demospongiae;Hymedesmiidae;Hemimycale columella;;133543;131948;TRUE;FALSE;FALSE
 171;Porifera;Demospongiae;Hymedesmiidae;Hymedesmia;sp.;-;131950;TRUE;FALSE;FALSE
 172;Porifera;Demospongiae;Hymedesmiidae;Hymedesmia (Stylopus) coriacea;;133560;131950;TRUE;FALSE;FALSE
 173;Porifera;Demospongiae;Hymedesmiidae;Phorbas fictitius;;133679;131953;TRUE;FALSE;FALSE
 176;Porifera;Demospongiae;Hymedesmiidae;Phorbas tenacior;;133693;131953;TRUE;FALSE;FALSE
 177;Porifera;Demospongiae;Hymedesmiidae;Phorbas;sp.;-;131953;TRUE;FALSE;FALSE
-178;Porifera;Demospongiae;Tedaniidae ;Tedania (Tedania) anhelans;;169546;131974;TRUE;FALSE;FALSE
+178;Porifera;Demospongiae;Tedaniidae;Tedania (Tedania) anhelans;;169546;131974;TRUE;FALSE;FALSE
 180;Porifera;Demospongiae;Axinellidae;Axinella damicornis;;132472;131774;TRUE;FALSE;FALSE
 181;Porifera;Demospongiae;Axinellidae;Axinella polypoides;;132487;131774;TRUE;FALSE;FALSE
 182;Porifera;Demospongiae;Axinellidae;Axinella verrucosa;;132499;131774;TRUE;FALSE;FALSE
-183;Porifera;Demospongiae;Bubaridae ;Phakellia;sp.;-;131779;TRUE;FALSE;FALSE
-184;Porifera;Demospongiae;Bubaridae ;Bubaris vermiculata;;132521;131783;TRUE;FALSE;FALSE
-185;Porifera;Demospongiae;Hymerhabdiidae ;Hymerhabdia oxytrunca;;132525;131785;TRUE;FALSE;FALSE
-186;Porifera;Demospongiae;Hymerhabdiidae ;Hymerhabdia typica;;132527;131785;TRUE;FALSE;FALSE
+183;Porifera;Demospongiae;Bubaridae;Phakellia;sp.;-;131779;TRUE;FALSE;FALSE
+184;Porifera;Demospongiae;Bubaridae;Bubaris vermiculata;;132521;131783;TRUE;FALSE;FALSE
+185;Porifera;Demospongiae;Hymerhabdiidae;Hymerhabdia oxytrunca;;132525;131785;TRUE;FALSE;FALSE
+186;Porifera;Demospongiae;Hymerhabdiidae;Hymerhabdia typica;;132527;131785;TRUE;FALSE;FALSE
 187;Porifera;Demospongiae;Stelligeridae;Halicnemia geniculata;;132536;131790;TRUE;FALSE;FALSE
 188;Porifera;Demospongiae;Stelligeridae;Halicnemia patera;;132539;131790;TRUE;FALSE;FALSE
-189;Porifera;Demospongiae;Dictyonellidae ;Acanthella acuta;;132455;165648;TRUE;FALSE;FALSE
-190;Porifera;Demospongiae;Dictyonellidae ;Dictyonella incisa;;132550;131796;TRUE;FALSE;FALSE
-191;Porifera;Demospongiae;Dictyonellidae ;Dictyonella marsillii;;132552;131796;TRUE;FALSE;FALSE
-192;Porifera;Demospongiae;Dictyonellidae ;Dictyonella pelligera;;132554;131796;TRUE;FALSE;FALSE
-193;Porifera;Demospongiae;Dictyonellidae ;Dictyonella;sp.;-;131796;TRUE;FALSE;FALSE
-194;Porifera;Demospongiae;Dictyonellidae ;Halichondria (Halichondria) convolvens;cf. ;cf165810;131807;TRUE;FALSE;FALSE
-195;Porifera;Demospongiae;Dictyonellidae ;Halichondria;sp.;-;131807;TRUE;FALSE;FALSE
+189;Porifera;Demospongiae;Dictyonellidae;Acanthella acuta;;132455;165648;TRUE;FALSE;FALSE
+190;Porifera;Demospongiae;Dictyonellidae;Dictyonella incisa;;132550;131796;TRUE;FALSE;FALSE
+191;Porifera;Demospongiae;Dictyonellidae;Dictyonella marsillii;;132552;131796;TRUE;FALSE;FALSE
+192;Porifera;Demospongiae;Dictyonellidae;Dictyonella pelligera;;132554;131796;TRUE;FALSE;FALSE
+193;Porifera;Demospongiae;Dictyonellidae;Dictyonella;sp.;-;131796;TRUE;FALSE;FALSE
+194;Porifera;Demospongiae;Dictyonellidae;Halichondria (Halichondria) convolvens;cf.;cf165810;131807;TRUE;FALSE;FALSE
+195;Porifera;Demospongiae;Dictyonellidae;Halichondria;sp.;-;131807;TRUE;FALSE;FALSE
 196;Porifera;Demospongiae;Agelasidae;Agelas oroides;;132454;131771;TRUE;FALSE;FALSE
 197;Porifera;Demospongiae;Chalinidae;Haliclona (Halichoclona) fulva;;132802;131834;TRUE;FALSE;FALSE
 198;Porifera;Demospongiae;Chalinidae;Haliclona (Reniera);sp.;-;131834;TRUE;FALSE;FALSE
 199;Porifera;Demospongiae;Chalinidae;Haliclona (Soestella) mucosa;;166647;131834;TRUE;FALSE;FALSE
 200;Porifera;Demospongiae;Petrosiidae;Petrosia (Petrosia) clavata;;166827;131847;TRUE;FALSE;FALSE
 201;Porifera;Demospongiae;Petrosiidae;Petrosia (Petrosia) ficiformis;;166837;131847;TRUE;FALSE;FALSE
-202;Porifera;Demospongiae;Spongiidae ;Spongia (Spongia) officinalis;;165220;131759;TRUE;FALSE;FALSE
+202;Porifera;Demospongiae;Spongiidae;Spongia (Spongia) officinalis;;165220;131759;TRUE;FALSE;FALSE
 203;Porifera;Demospongiae;Dysideidae;Dysidea avara;;132321;131745;TRUE;FALSE;FALSE
 205;Rhodophyta;Florideophyceae;Rhodomelaceae;Womersleyella setacea;;146371;146370;TRUE;FALSE;FALSE
-206;Rhodophyta;Florideophyceae;Ceramiaceae ;Acrothamnion preissii;;144488;143824;TRUE;FALSE;FALSE
-207;Cnidaria;Hexacorallia;Parazoanthidae ;Parazoanthus axinellae;;101055;100793;TRUE;FALSE;FALSE
-208;Cnidaria;Hexacorallia;Parazoanthidae ;Parazoanthus brevitentacularis;;1798942;100793;TRUE;FALSE;FALSE
-209;Cnidaria;Octocorallia;Alcyoniidae ;Alcyonium acaule;;125331;125284;TRUE;TRUE;FALSE
+206;Rhodophyta;Florideophyceae;Ceramiaceae;Acrothamnion preissii;;144488;143824;TRUE;FALSE;FALSE
+207;Cnidaria;Hexacorallia;Parazoanthidae;Parazoanthus axinellae;;101055;100793;TRUE;FALSE;FALSE
+208;Cnidaria;Hexacorallia;Parazoanthidae;Parazoanthus brevitentacularis;;1798942;100793;TRUE;FALSE;FALSE
+209;Cnidaria;Octocorallia;Alcyoniidae;Alcyonium acaule;;125331;125284;TRUE;TRUE;FALSE
 210;Mollusca;Gastropoda;Ovulidae;Simnia spelta;;478341;138307;TRUE;FALSE;FALSE
 211;Annelida;Polychaeta;Serpulidae;Salmacina;sp.;-;129578;FALSE;FALSE;FALSE
 212;Annelida;Polychaeta;Tritoniidae;Candiella odhneri;;1669253;536854;FALSE;FALSE;FALSE
@@ -212,35 +212,35 @@ taxonID;phylum;class;family;scientificName;"	identificationQualifier	";scientifi
 217;Porifera;Demospongiae;Irciniidae;Sarcotragus foetidus;;132371;131753;FALSE;FALSE;FALSE
 218;Porifera;Demospongiae;Aplysinidae;Aplysina cavernicola;;133913;131975;FALSE;FALSE;FALSE
 219;Porifera;Demospongiae;Thorectidae;Scalarispongia scalaris;;165376;165370;FALSE;FALSE;FALSE
-220;Porifera;Demospongiae;Spirastrellidae ;Spirastrella cunctatrix;;134235;132060;FALSE;FALSE;FALSE
+220;Porifera;Demospongiae;Spirastrellidae;Spirastrella cunctatrix;;134235;132060;FALSE;FALSE;FALSE
 221;Cnidaria;Hexacorallia;Caryophyllidae;Caryophyllia (Caryophyllia) inornata;;135141;135085;FALSE;FALSE;FALSE
-222;Cnidaria;Hexacorallia;Dendrophylliidae ;Leptopsammia pruvoti;;135193;135113;FALSE;FALSE;FALSE
+222;Cnidaria;Hexacorallia;Dendrophylliidae;Leptopsammia pruvoti;;135193;135113;FALSE;FALSE;FALSE
 223;Porifera;Homoscleromorpha;Oscarellidae;Oscarella;sp.;-;131979;FALSE;FALSE;FALSE
 224;Porifera;Homoscleromorpha;Plakinidae;Plakina trilopha;;133933;131981;FALSE;FALSE;FALSE
-225;Porifera;Demospongiae;Raspailiidae ;Eurypon viride;;168071;131882;FALSE;FALSE;FALSE
+225;Porifera;Demospongiae;Raspailiidae;Eurypon viride;;168071;131882;FALSE;FALSE;FALSE
 226;Porifera;Demospongiae;Clionaidae;Pione vastifica;;157411;157409;FALSE;FALSE;FALSE
-227;Porifera;Demospongiae;Hymedesmiidae;Hymedesmia (Hymedesmia) gracilisigma;cf. ;cf133576;131950;FALSE;FALSE;FALSE
-228;Porifera;Demospongiae;Chalinidae ;Haliclona (Gellius) lacazei;;180826;131834;FALSE;FALSE;FALSE
+227;Porifera;Demospongiae;Hymedesmiidae;Hymedesmia (Hymedesmia) gracilisigma;cf.;cf133576;131950;FALSE;FALSE;FALSE
+228;Porifera;Demospongiae;Chalinidae;Haliclona (Gellius) lacazei;;180826;131834;FALSE;FALSE;FALSE
 229;Porifera;Demospongiae;Chalinidae;Haliclona (Soestella) valliculata;;166651;131834;FALSE;FALSE;FALSE
 230;Porifera;Demospongiae;Phloeodictyidae;Oceanapia;sp.;-;131852;FALSE;FALSE;FALSE
 231;Porifera;Demospongiae;Spirastrellidae;Diplastrella ornata;;134318;132078;FALSE;FALSE;FALSE
 232;Porifera;Demospongiae;Microcionidae;Clathria (Microciona);sp.;-;131868;FALSE;FALSE;FALSE
 233;Porifera;Demospongiae;Hymedesmiidae;Phorbas dives;;133676;131953;FALSE;FALSE;FALSE
-234;Porifera;Demospongiae;Mycalidae ;Mycale (Aegogropila) tunicata;;168550;131907;FALSE;FALSE;FALSE
-235;Porifera;Demospongiae;Mycalidae ;Mycale (Mycale) lingua;;168640;131907;FALSE;FALSE;FALSE
+234;Porifera;Demospongiae;Mycalidae;Mycale (Aegogropila) tunicata;;168550;131907;FALSE;FALSE;FALSE
+235;Porifera;Demospongiae;Mycalidae;Mycale (Mycale) lingua;;168640;131907;FALSE;FALSE;FALSE
 236;Porifera;Demospongiae;Myxillidae;Myxilla (Myxilla) rosacea;;169488;131970;FALSE;FALSE;FALSE
-237;Porifera;Demospongiae;Halichondriidae ;Halichondria (Halichondria) bowerbanki;cf. ;cf165801;131807;FALSE;FALSE;FALSE
+237;Porifera;Demospongiae;Halichondriidae;Halichondria (Halichondria) bowerbanki;cf.;cf165801;131807;FALSE;FALSE;FALSE
 238;Porifera;Demospongiae;Tethyidae;Tethya aurantium;;134311;132077;FALSE;FALSE;FALSE
-239;Porifera;Demospongiae;Clionaidae;Cliona celata;cf. ;cf134121;170319;FALSE;FALSE;FALSE
+239;Porifera;Demospongiae;Clionaidae;Cliona celata;cf.;cf134121;170319;FALSE;FALSE;FALSE
 240;Porifera;Demospongiae;Geodiidae;Calthropella (Corticellopsis) recondita;;555834;131987;FALSE;FALSE;FALSE
 241;Porifera;Demospongiae;Geodiidae;Penares helleri;;133961;131992;FALSE;FALSE;FALSE
 242;Porifera;Demospongiae;Phloeodictyidae;Siphonodictyon infestum;;596684;178375;FALSE;FALSE;FALSE
 243;Porifera;Demospongiae;Chalinidae;Haliclona (Reniera) griessingeri;;166611;131834;FALSE;FALSE;FALSE
-244;Porifera;Calcarea;Syconidae;Sycon humboldti;cf. ;cf132254;131723;FALSE;FALSE;FALSE
-245;Mollusca;Bivalvia;Arcidae ;Acar clathrata;;236692;206083;FALSE;FALSE;TRUE
-246;Mollusca;Bivalvia;Arcidae ;Tetrarca tetragona;;751302;510999;FALSE;FALSE;TRUE
-247;Mollusca;Bivalvia;Arcidae ;Asperarca nodulosa;;138791;137671;FALSE;FALSE;TRUE
-248;Mollusca;Bivalvia;Arcidae ;Asperarca secreta;;138792;137671;FALSE;FALSE;TRUE
+244;Porifera;Calcarea;Syconidae;Sycon humboldti;cf.;cf132254;131723;FALSE;FALSE;FALSE
+245;Mollusca;Bivalvia;Arcidae;Acar clathrata;;236692;206083;FALSE;FALSE;TRUE
+246;Mollusca;Bivalvia;Arcidae;Tetrarca tetragona;;751302;510999;FALSE;FALSE;TRUE
+247;Mollusca;Bivalvia;Arcidae;Asperarca nodulosa;;138791;137671;FALSE;FALSE;TRUE
+248;Mollusca;Bivalvia;Arcidae;Asperarca secreta;;138792;137671;FALSE;FALSE;TRUE
 249;Mollusca;Bivalvia;Chamidae;Chama gryphoides;;139119;137775;FALSE;FALSE;TRUE
 250;Mollusca;Bivalvia;Noetiidae;Striarca lactea;;140571;138256;FALSE;FALSE;TRUE
 251;Annelida;Polychaeta;Serpulidae;Bathyvermilia eliasoni;;536656;129559;FALSE;FALSE;TRUE
@@ -271,24 +271,24 @@ taxonID;phylum;class;family;scientificName;"	identificationQualifier	";scientifi
 278;Annelida;Polychaeta;Serpulidae;Vermiliopsis monodiscus;;131060;129584;FALSE;FALSE;TRUE
 279;Annelida;Polychaeta;Chaetopteridae;Spiochaetopterus typicus;;129924;129233;FALSE;FALSE;TRUE
 280;Annelida;Polychaeta;Chaetopteridae;Spiochaetopterus solitarius;;129923;129233;FALSE;FALSE;TRUE
-281;Bryozoa;Gymnolaemata ;Adeonidae;Adeonella pallasii;;221499;110815;FALSE;FALSE;TRUE
-282;Bryozoa;Gymnolaemata ;Calloporidae;Aplousina filum;;111192;110850;FALSE;FALSE;TRUE
-283;Bryozoa;Gymnolaemata ;Celleporidae;Celleporina caliciformis;;221538;110875;FALSE;FALSE;TRUE
-284;Bryozoa;Gymnolaemata ;Celleporidae;Celleporina caminata;;111271;110875;FALSE;FALSE;TRUE
-285;Bryozoa;Gymnolaemata ;Celleporidae;Celleporina lucida;;111275;110875;FALSE;FALSE;TRUE
-288;Bryozoa;Gymnolaemata ;Cribrilinidae;Cribrilaria setiformis;;471850;467128;FALSE;FALSE;TRUE
-289;Bryozoa;Gymnolaemata ;Microporellidae;Microporella verrucosa;;1524065;110942;FALSE;FALSE;TRUE
-290;Bryozoa;Gymnolaemata ;Escharellidae;Escharella variolosa;;111495;110965;FALSE;FALSE;TRUE
-291;Bryozoa;Gymnolaemata ;Exochellidae;Escharoides mamillata;;111500;110966;FALSE;FALSE;TRUE
-292;Bryozoa;Gymnolaemata ;Phidoloporidae;Hippellozoon mediterraneum;;111441;110953;FALSE;FALSE;TRUE
+281;Bryozoa;Gymnolaemata;Adeonidae;Adeonella pallasii;;221499;110815;FALSE;FALSE;TRUE
+282;Bryozoa;Gymnolaemata;Calloporidae;Aplousina filum;;111192;110850;FALSE;FALSE;TRUE
+283;Bryozoa;Gymnolaemata;Celleporidae;Celleporina caliciformis;;221538;110875;FALSE;FALSE;TRUE
+284;Bryozoa;Gymnolaemata;Celleporidae;Celleporina caminata;;111271;110875;FALSE;FALSE;TRUE
+285;Bryozoa;Gymnolaemata;Celleporidae;Celleporina lucida;;111275;110875;FALSE;FALSE;TRUE
+288;Bryozoa;Gymnolaemata;Cribrilinidae;Cribrilaria setiformis;;471850;467128;FALSE;FALSE;TRUE
+289;Bryozoa;Gymnolaemata;Microporellidae;Microporella verrucosa;;1524065;110942;FALSE;FALSE;TRUE
+290;Bryozoa;Gymnolaemata;Escharellidae;Escharella variolosa;;111495;110965;FALSE;FALSE;TRUE
+291;Bryozoa;Gymnolaemata;Exochellidae;Escharoides mamillata;;111500;110966;FALSE;FALSE;TRUE
+292;Bryozoa;Gymnolaemata;Phidoloporidae;Hippellozoon mediterraneum;;111441;110953;FALSE;FALSE;TRUE
 293;Bryozoa;Stenolaemata;Horneridae;Hornera frondiculata;;111722;111041;FALSE;FALSE;TRUE
-295;Bryozoa;Gymnolaemata ;Onychocellidae;Onychocella marioni;;111437;110950;FALSE;FALSE;TRUE
-296;Bryozoa;Gymnolaemata ;Bryocryptellidae;Palmiskenea skenei;;111120;110834;FALSE;FALSE;TRUE
-297;Bryozoa;Gymnolaemata ;Phidoloporidae;Schizoretepora imperati;;111469;110959;FALSE;FALSE;TRUE
+295;Bryozoa;Gymnolaemata;Onychocellidae;Onychocella marioni;;111437;110950;FALSE;FALSE;TRUE
+296;Bryozoa;Gymnolaemata;Bryocryptellidae;Palmiskenea skenei;;111120;110834;FALSE;FALSE;TRUE
+297;Bryozoa;Gymnolaemata;Phidoloporidae;Schizoretepora imperati;;111469;110959;FALSE;FALSE;TRUE
 302;Mollusca;Bivalvia;Veneridae;Globivenus effossa;;141915;138638;FALSE;FALSE;TRUE
-304;Mollusca;Bivalvia;Pectinidae ;Manupecten pesfelis;;225645;225644;FALSE;FALSE;TRUE
-305;Mollusca;Bivalvia;Pectinidae ;Mimachlamys varia;;236719;236718;FALSE;FALSE;TRUE
-308;Mollusca;Bivalvia;Pectinidae ;Palliolum incomparabile;;140708;138322;FALSE;FALSE;TRUE
+304;Mollusca;Bivalvia;Pectinidae;Manupecten pesfelis;;225645;225644;FALSE;FALSE;TRUE
+305;Mollusca;Bivalvia;Pectinidae;Mimachlamys varia;;236719;236718;FALSE;FALSE;TRUE
+308;Mollusca;Bivalvia;Pectinidae;Palliolum incomparabile;;140708;138322;FALSE;FALSE;TRUE
 309;Mollusca;Bivalvia;Cardiidae;Papillicardium papillosum;;181349;181348;FALSE;FALSE;TRUE
 311;Mollusca;Bivalvia;Anomiidae;Pododesmus squama;;138752;137653;FALSE;FALSE;TRUE
 313;Mollusca;Bivalvia;Veneridae;Venus nux;;141935;138648;FALSE;FALSE;TRUE
@@ -315,20 +315,20 @@ taxonID;phylum;class;family;scientificName;"	identificationQualifier	";scientifi
 345;Mollusca;Gastropoda;Turritellidae;Turritella turbona;;141874;138615;FALSE;FALSE;TRUE
 346;Mollusca;Gastropoda;Marginellidae;Volvarina mitrella;;140330;138167;FALSE;FALSE;TRUE
 347;Mollusca;Gastropoda;Cerithiidae;Bittium reticulatum;;139054;137758;FALSE;FALSE;TRUE
-348;Porifera;Demospongiae;Halichondriidae ;Topsentia vaceleti;;605315;131821;TRUE;FALSE;TRUE
-204;Cnidaria ;Octocorallia;Alcyoniidae ;Alcyonium palmatum;;125334;125284;FALSE;FALSE;TRUE
+348;Porifera;Demospongiae;Halichondriidae;Topsentia vaceleti;;605315;131821;TRUE;FALSE;TRUE
+204;Cnidaria;Octocorallia;Alcyoniidae;Alcyonium palmatum;;125334;125284;FALSE;FALSE;TRUE
 259;Chordata;Ascidiacea;Polyclinidae;Aplidium fuscum;;1502183;103471;FALSE;FALSE;TRUE
-275;Cnidaria ;Hexacorallia;Myriopathidae;Antipathella subpinnata;;289447;267233;TRUE;FALSE;TRUE
-286;Chordata;Ascidiacea;Polycitoridae ;Cystodytes dellechiajei;;103601;103463;TRUE;FALSE;TRUE
-287;Rhodophyta ;Florideophyceae ;Lithophyllaceae;Lithophyllum stictiforme;;374209;144016;TRUE;FALSE;FALSE
-294;Arthropoda;Malacostraca ;Photidae;Gammaropsis dentata;;102360;101558;TRUE;FALSE;FALSE
-298;Arthropoda;Malacostraca ;Maeridae;Quadrimaera inaequipes;;236535;236533;TRUE;FALSE;FALSE
+275;Cnidaria;Hexacorallia;Myriopathidae;Antipathella subpinnata;;289447;267233;TRUE;FALSE;TRUE
+286;Chordata;Ascidiacea;Polycitoridae;Cystodytes dellechiajei;;103601;103463;TRUE;FALSE;TRUE
+287;Rhodophyta;Florideophyceae;Lithophyllaceae;Lithophyllum stictiforme;;374209;144016;TRUE;FALSE;FALSE
+294;Arthropoda;Malacostraca;Photidae;Gammaropsis dentata;;102360;101558;TRUE;FALSE;FALSE
+298;Arthropoda;Malacostraca;Maeridae;Quadrimaera inaequipes;;236535;236533;TRUE;FALSE;FALSE
 299;Porifera;Demospongiae;Axinellidae;Axinella cannabina;;132470;131774;TRUE;FALSE;FALSE
-300;Cnidaria;Hexacorallia;Parazoanthidae ;Savalia savaglia;;383014;383013;TRUE;FALSE;FALSE
-301;Bryozoa;Gymnolaemata ;Margarettidae;Margaretta cereoides;;111409;110937;TRUE;FALSE;FALSE
-303;Rhodophyta ;Florideophyceae;Mesophyllumaceae ;Mesophyllum alternans;;145183;144020;TRUE;FALSE;FALSE
-306;Rhodophyta ;Florideophyceae;Spongitidaceae ;Neogoniolithon hauckii;;1872880;144021;TRUE;FALSE;FALSE
-307;Bryozoa;Gymnolaemata ;Bitectiporidae ;Schizomavella;spp.;110829;110829;TRUE;FALSE;FALSE
+300;Cnidaria;Hexacorallia;Parazoanthidae;Savalia savaglia;;383014;383013;TRUE;FALSE;FALSE
+301;Bryozoa;Gymnolaemata;Margarettidae;Margaretta cereoides;;111409;110937;TRUE;FALSE;FALSE
+303;Rhodophyta;Florideophyceae;Mesophyllumaceae;Mesophyllum alternans;;145183;144020;TRUE;FALSE;FALSE
+306;Rhodophyta;Florideophyceae;Spongitidaceae;Neogoniolithon hauckii;;1872880;144021;TRUE;FALSE;FALSE
+307;Bryozoa;Gymnolaemata;Bitectiporidae;Schizomavella;spp.;110829;110829;TRUE;FALSE;FALSE
 310;Mollusca;Bivalvia;Mytilidae;Gregariella semigranata;;140453;138218;TRUE;FALSE;FALSE
-312;Bryozoa;Gymnolaemata ;Phidoloporidae;Schizoretepora serratimargo;;852833;110959;TRUE;FALSE;FALSE
-315;Bryozoa;Gymnolaemata ;Schizoporellidae;Schizoporella mamillata;;1408048;110975;TRUE;FALSE;FALSE
+312;Bryozoa;Gymnolaemata;Phidoloporidae;Schizoretepora serratimargo;;852833;110959;TRUE;FALSE;FALSE
+315;Bryozoa;Gymnolaemata;Schizoporellidae;Schizoporella mamillata;;1408048;110975;TRUE;FALSE;FALSE
