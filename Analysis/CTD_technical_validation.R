@@ -62,13 +62,10 @@ worms_check <- taxa %>%
 
 worms_check
 
+rm(worms_check)
+
 # Check that that scientificName and taxonID reflect scientificName and aphiaID in Worms
 # 
-library(dplyr)
-library(stringr)
-library(purrr)
-library(worrms)
-
 
 taxa_check <- taxa %>%
   mutate(
@@ -79,6 +76,8 @@ taxa_check <- taxa %>%
     ),
     worms = map(worms_query, safe_worms)
   )
+
+rm(taxa_check)
 
 # OBSERVATION
 # 
@@ -283,24 +282,6 @@ missing_ids <- setdiff(
 
 missing_ids
 
-# Check measurements with the same Location, Taxa and Resource
-
-measurement %>%
-  add_count(scientificName, trait, traitValue, name = "n") %>%
-  filter(n > 1) %>%
-  arrange(scientificName, trait, traitValue)
-
-
-putative_dups <- measurement %>%
-  group_by(scientificName, trait, traitValue, valueType) %>%
-  filter(n() > 1) %>%
-  arrange(scientificName, trait, traitValue, valueType, observationID, measurementID)
-
-putative_dups
-
-rm(putative_dups)
-
-
 # Check for measurements with no observationID ("orphan" measurements)
 
 which(is.na(measurement$observationID))
@@ -423,15 +404,15 @@ missing_ids
 # Check contexts with the same Location, Taxa and Resource
 
 context %>%
-  add_count(scientificName, trait, traitValue, name = "n") %>%
+  add_count(scientificName, location, context, contextValue, name = "n") %>%
   filter(n > 1) %>%
-  arrange(scientificName, trait, traitValue)
+  arrange(scientificName, location, context, contextValue)
 
 
 putative_dups <- context %>%
-  group_by(scientificName, trait, traitValue, valueType) %>%
+  group_by(scientificName, location, context, contextValue, valueType) %>%
   filter(n() > 1) %>%
-  arrange(scientificName, trait, traitValue, valueType, observationID, contextID)
+  arrange(scientificName, location, context, contextValue, valueType, observationID, contextID)
 
 putative_dups
 
@@ -444,8 +425,6 @@ which(is.na(context$observationID))
 
 context %>%
   filter(is.na(observationID))
-
-setdiff(observation$observationID, context$observationID)
 
 setdiff(context$observationID, observation$observationID)
 
@@ -464,33 +443,10 @@ name_mismatch <- context %>%
 name_mismatch
 
 
-
-# Fill empty taxonID in observation
-# 
-observation <- observation %>%
-  left_join(
-    taxa %>%
-      select(scientificName, taxonID_taxa = taxonID),
-    by = "scientificName"
-  ) %>%
-  mutate(
-    taxonID = ifelse(
-      is.na(taxonID) | taxonID == "",
-      taxonID_taxa,
-      taxonID
-    )
-  ) %>%
-  select(-taxonID_taxa)
-
-
-write.csv2(observation, 
-          file = "CTD_observation.csv")
-
-
 # Check mismatches between taxonID and originalaphiaID
 # 
 aphia_mismatch <- observation %>%
-  select(observationID, taxonID, originalAphiaID) %>%
+  select(observationID, taxonID, originalAphiaID, scientificName) %>%
   left_join(
     taxa %>%
       select(taxonID, scientificNameID),
@@ -504,69 +460,6 @@ aphia_mismatch <- observation %>%
 
 aphia_mismatch
 
-
-
-# 
-observation <- observation %>%
-left_join(
-  taxa %>%
-    select(taxonID, scientificNameID),
-  by = "taxonID"
-) %>%
-  mutate(
-    originalTaxonNameInResource = ifelse(
-      (is.na(originalTaxonNameInResource) |
-         originalTaxonNameInResource == "") &
-        !is.na(originalAphiaID) &
-        !is.na(scientificNameID) &
-        originalAphiaID == scientificNameID,
-      scientificName,
-      originalTaxonNameInResource
-    )
-  ) %>%
-  select(-scientificNameID)
-
-
-# Fill empty taxonID in observation
-# 
-measurement <- measurement %>%
-  left_join(
-    taxa %>%
-      select(scientificName, taxonID_taxa = taxonID),
-    by = "scientificName"
-  ) %>%
-  mutate(
-    taxonID = ifelse(
-      is.na(taxonID) | taxonID == "",
-      taxonID_taxa,
-      taxonID
-    )
-  ) %>%
-  select(-taxonID_taxa)
-
-
-write.csv2(measurement, 
-           file = "CTD_measurement.csv")
-
-
-
-# Scientific names missing from taxa
-# 
-observation_new %<>%
-  filter(!if_all(everything(), ~ is.na(.) | . == ""))
-
-obs_comp <- observation_new %>%
-  filter(!observationID %in% observation$observationID) %>%
-  select(observationID, scientificName, taxonID, resourceID)
-
-setdiff(observation$observationID, observation_new$observationID)
-
-#Check for duplicates in contextID
-duplicates <- unique(
-  observation_new$observationID[
-    duplicated(observation_new$observationID)
-  ]
-)
 
 # RESOURCES
 # 
@@ -603,4 +496,308 @@ resource_unused <- resource %>%
 
 resource_unused
 
+# TRAIT CLEANING
+# 
+# 
 
+setdiff(traits$trait, modality$trait)
+
+setdiff(modality$trait, traits$trait)
+
+setdiff(traits$trait, measurement$trait)
+
+setdiff(measurement$trait, traits$trait)
+
+
+
+# Check for traits in measurement that are missing from trait table
+# 
+missing_traits <- measurement %>%
+  filter(!trait %in% traits$trait) %>%
+  distinct(trait)
+
+missing_traits
+
+rm(missing_traits)
+
+# Fill missing traitID in measurement table
+
+measurement <- measurement %>%
+  left_join(
+    traits %>%
+      select(trait, traitID_from_trait = traitID),
+    by = "trait"
+  ) %>%
+  mutate(
+    traitID = ifelse(
+      is.na(traitID) | traitID == "",
+      traitID_from_trait,
+      traitID
+    )
+  ) %>%
+  select(-traitID_from_trait)
+
+
+traitID_mismatches <- measurement %>%
+  left_join(
+    traits %>%
+      select(trait, expected_traitID = traitID),
+    by = "trait"
+  ) %>%
+  filter(
+    !is.na(expected_traitID),
+    traitID != expected_traitID
+  )
+
+traitID_mismatches
+
+
+# Trait measurement summary
+# 
+measurement %>%
+left_join(
+  traits %>%
+    select(trait, expected_traitID = traitID),
+  by = "trait"
+) %>%
+  summarise(
+    n_measurements = n(),
+    missing_trait_match = sum(is.na(expected_traitID)),
+    missing_traitID = sum(is.na(traitID)),
+    traitID_mismatches = sum(
+      !is.na(expected_traitID) &
+        !is.na(traitID) &
+        traitID != expected_traitID
+    )
+  )
+
+# LOCATION  CLEANING
+# 
+# 
+
+setdiff(location$locationID, observation$locationID)
+
+setdiff(observation$locationID, location$locationID)
+
+missing_locationID <- observation %>%
+  filter(!locationID %in% location$locationID)
+
+missing_locationID
+
+# Check for traits in measurement that are missing from trait table
+# 
+missing_location <- observation %>%
+  filter(!location %in% location$location) %>%
+  distinct(location)
+
+missing_location
+
+rm(missing_traits)
+
+# Fill missing traitID in measurement table
+
+measurement <- measurement %>%
+  left_join(
+    traits %>%
+      select(trait, traitID_from_trait = traitID),
+    by = "trait"
+  ) %>%
+  mutate(
+    traitID = ifelse(
+      is.na(traitID) | traitID == "",
+      traitID_from_trait,
+      traitID
+    )
+  ) %>%
+  select(-traitID_from_trait)
+
+
+traitID_mismatches <- measurement %>%
+  left_join(
+    traits %>%
+      select(trait, expected_traitID = traitID),
+    by = "trait"
+  ) %>%
+  filter(
+    !is.na(expected_traitID),
+    traitID != expected_traitID
+  )
+
+traitID_mismatches
+
+
+# Trait measurement summary
+# 
+measurement %>%
+  left_join(
+    traits %>%
+      select(trait, expected_traitID = traitID),
+    by = "trait"
+  ) %>%
+  summarise(
+    n_measurements = n(),
+    missing_trait_match = sum(is.na(expected_traitID)),
+    missing_traitID = sum(is.na(traitID)),
+    traitID_mismatches = sum(
+      !is.na(expected_traitID) &
+        !is.na(traitID) &
+        traitID != expected_traitID
+    )
+  )
+
+# Check  modalities for restricted categorical traits in the measurement table
+# 
+
+cat_restricted <- measurement %>%
+  inner_join(
+    traits %>%
+      filter(dataType == "categorical restricted") %>%
+      select(trait),
+    by = "trait"
+  )
+
+invalid_modalities <- cat_restricted %>%
+  filter(!traitValue %in% modality$modality) %>%
+  select(observationID, measurementID, trait, traitValue)
+
+invalid_modalities
+
+
+
+# Check  modalities for restricted categorical traits in the measurement table
+# 
+
+cat_restricted <- measurement %>%
+  inner_join(
+    traits %>%
+      filter(dataType == "categorical restricted") %>%
+      select(trait),
+    by = "trait"
+  )
+
+invalid_modalities <- cat_restricted %>%
+  filter(!traitValue %in% modality$modality) %>%
+  select(observationID, measurementID, trait, traitValue)
+
+invalid_modalities
+
+# MEASUREMENT DUPLICATES
+# 
+# 
+# Check measurements with the same Location, Taxa and Resource
+
+measurement %>%
+  add_count(scientificName, trait, traitValue, name = "n") %>%
+  filter(n > 1) %>%
+  arrange(scientificName, trait, traitValue)
+
+
+putative_dups <- measurement %>%
+  group_by(scientificName, trait, traitValue, valueType) %>%
+  filter(n() > 1) %>%
+  arrange(scientificName, trait, traitValue, valueType, observationID, measurementID)
+
+putative_dups
+
+rm(putative_dups)
+
+
+# add identificationQualifier to observation
+# 
+
+observation <- observation %>%
+  left_join(
+    taxa %>%
+      select(
+        taxonID,
+        taxaScientificName = scientificName,
+        identificationQualifier
+      ),
+    by = "taxonID"
+  )
+
+observation_name_mismatch <- observation %>%
+  filter(scientificName != taxaScientificName) %>%
+  select(taxonID, 
+         scientificName, originalTaxonNameInResource, originalAphiaID, 
+         taxaScientificName, identificationQualifier)
+
+observation <- observation %>%
+  select(
+    -scientificName
+  ) %>%
+  rename(
+    scientificName = taxaScientificName
+  ) %>%
+  relocate(
+    scientificName,
+    identificationQualifier,
+    .after = 3
+  )
+
+# add identificationQualifier to measurement
+# 
+
+measurement <- measurement %>%
+  left_join(
+    taxa %>%
+      select(
+        taxonID,
+        taxaScientificName = scientificName,
+        identificationQualifier
+      ),
+    by = "taxonID"
+  )
+
+measurement_name_mismatch <- measurement %>%
+  filter(scientificName != taxaScientificName) %>%
+  select(taxonID, 
+         scientificName, 
+         taxaScientificName, identificationQualifier)
+
+measurement <- measurement %>%
+  select(
+    -scientificName
+  ) %>%
+  rename(scientificName = taxaScientificName
+  ) %>%
+  relocate(
+    scientificName,
+    identificationQualifier,
+    .after = 3
+  )
+
+# add identificationQualifier to context
+# 
+
+context <- context %>%
+  left_join(
+    taxa %>%
+      select(
+        taxonID,
+        taxaScientificName = scientificName,
+        identificationQualifier
+      ),
+    by = "taxonID"
+  )
+
+context_name_mismatch <- context %>%
+  filter(scientificName != taxaScientificName) %>%
+  select(taxonID, 
+         scientificName, 
+         taxaScientificName, identificationQualifier)
+
+context <- context %>%
+  select(
+    -scientificName
+  ) %>%
+  rename(
+    scientificName = taxaScientificName
+  ) %>%
+  relocate(
+    scientificName,
+    identificationQualifier,
+    .after = 3
+  )
+
+rm(observation_name_mismatch, measurement_name_mismatch, context_name_mismatch)
