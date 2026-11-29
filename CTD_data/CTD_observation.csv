@@ -375,10 +375,10 @@ observationID;access;contributorID;scientificName;taxonID;originalTaxonNameInRes
 135;0;1;Protula sp.;69;Protula sp.;129575;57;Punta del Faro, Portofino Promontory, Ligurian Sea, Italy;44.2987;9.219;5;<1 km;13;;;
 136;0;1;Amphipholis squamata;70;Amphipholis squamata;125064;57;Punta del Faro, Portofino Promontory, Ligurian Sea, Italy;44.2987;9.219;5;<1 km;13;;;
 137;0;1;Ophiothrix fragilis;71;Ophiothrix fragilis;125131;57;Punta del Faro, Portofino Promontory, Ligurian Sea, Italy;44.2987;9.219;5;<1 km;13;;;
-194;0;1;Neogoniolithon hauckii;306;Neogoniolithon hauckii;1872880;59;Illa Grossa Bay, Columbretes Islands, Spain;39.8971;0.6869;6;Exact coordinates;14;;;
-196;0;1;Neogoniolithon hauckii;306;Neogoniolithon hauckii;1872880;59;Illa Grossa Bay, Columbretes Islands, Spain;39.8971;0.6869;6;Exact coordinates;14;;;
-197;0;1;Neogoniolithon hauckii;306;Neogoniolithon hauckii;1872880;59;Illa Grossa Bay, Columbretes Islands, Spain;39.8971;0.6869;6;Exact coordinates;14;;;
-198;0;1;Neogoniolithon hauckii;306;Neogoniolithon hauckii;1872880;59;Illa Grossa Bay, Columbretes Islands, Spain;39.8971;0.6869;6;Exact coordinates;14;;;
+194;0;1;Neogoniolithon hauckii;306;Neogoniolithon hauckii;1872880;59;Illa Grossa Bay, Columbretes Islands, Spain;39.8971;0.6869;6;Exact coordinates;130;;;
+196;0;1;Neogoniolithon hauckii;306;Neogoniolithon hauckii;1872880;59;Illa Grossa Bay, Columbretes Islands, Spain;39.8971;0.6869;6;Exact coordinates;130;;;
+197;0;1;Neogoniolithon hauckii;306;Neogoniolithon hauckii;1872880;59;Illa Grossa Bay, Columbretes Islands, Spain;39.8971;0.6869;6;Exact coordinates;130;;;
+198;0;1;Neogoniolithon hauckii;306;Neogoniolithon hauckii;1872880;59;Illa Grossa Bay, Columbretes Islands, Spain;39.8971;0.6869;6;Exact coordinates;130;;;
 199;0;1;Eunicella singularis;2;Eunicella stricta;367895;0;Global estimate;;;NA;;16;15;;
 200;0;1;Eunicella singularis;2;Eunicella singularis;125365;0;Global estimate;;;NA;;17;15;;
 202;0;1;Paramuricea clavata;1;Paramuricea clavata;125387;61;Cap Rédéris, Banyuls-sur-Mer, NW Med, France;42.465;3.1635;5;<1 km;17;;;
