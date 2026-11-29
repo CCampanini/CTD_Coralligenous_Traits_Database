@@ -34,3 +34,4 @@ standard_id;standard;unit;standardDescription
 33;Diameter;cm;
 34;Wet weight;g;
 35;The number of eggs (oocytes) in a polyp.;No unit;
+36;Size;micron;
