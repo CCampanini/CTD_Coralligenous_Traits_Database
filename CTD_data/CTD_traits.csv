@@ -30,8 +30,8 @@ traitID;trait;traitURI;traitCategory;traitDefinition;comments;dataType
 29;Gamete type;https://kos.lifewatch.eu/thesauri/traits/c_b6386978;Life-history;Classification of gametes based on their size, shape, and behaviour and possibly differences between sexes.;;categorical restricted
 30;Oogenesis duration;https://kos.lifewatch.eu/thesauri/traits/c_7d0f094d;Life-history;The time required for the development and maturation of female gametes (oocytes).;;numerical
 31;Spermatogenesis duration;https://kos.lifewatch.eu/thesauri/traits/c_dbbddb0d;Life-history;The time required for the development and maturation of male gametes (spermatozoa).;;numerical
-32;Female gamete size at maturity;;Life-history;Size at which male gametes become competent and can successfully fertilize;;numerical
-33;Male gamete size at maturity;;Life-history;Size at which female gametes become competent and can be fertilized and/or successfully sustain;;numerical
+32;Female gamete size at maturity;https://kos.lifewatch.eu/thesauri/traits/c_5ac69b69;Life-history;Size at which male gametes become competent and can successfully fertilize;;numerical
+33;Male gamete size at maturity;https://kos.lifewatch.eu/thesauri/traits/c_51d2eb07;Life-history;Size at which female gametes become competent and can be fertilized and/or successfully sustain;;numerical
 34;Sexual differentiation;https://kos.lifewatch.eu/thesauri/traits/c_8655a20a;Life-history;For species capable of sexual reproduction, the process of diverse development of characters in male and female individuals.;;categorical restricted
 35;Sexual reproduction;https://kos.lifewatch.eu/thesauri/traits/c_b6359139;Life-history;Reproduction in which offspring are produced by combining the genetic material of two parent organisms. This process typically involves the fusion of gametes to form a zygote, which then develops into a new organism.;;categorical restricted
 36;Asexual reproduction;https://kos.lifewatch.eu/thesauri/traits/c_396cf0b1;Life-history;Reproduction which does not involve formation and fusion of gametes and results in progeny with an identical genetic constitution to the parent and to each other.;;categorical restricted
