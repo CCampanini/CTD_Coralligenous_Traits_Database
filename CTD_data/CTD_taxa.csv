@@ -11,7 +11,7 @@ taxonID;phylum;class;family;scientificName;identificationQualifier;scientificNam
 10;Bryozoa;Gymnolaemata;Adeonidae;Adeonella;spp.;-;110815;TRUE;FALSE;FALSE
 11;Bryozoa;Gymnolaemata;Myriaporidae;Myriapora truncata;;111435;110949;TRUE;FALSE;FALSE
 12;Bryozoa;Gymnolaemata;Bitectiporidae;Pentapora fascialis;;111082;110827;TRUE;FALSE;FALSE
-13;Bryozoa;Gymnolaemata;Bitectiporidae;Pentapora;sp.;-;110827;TRUE;FALSE;FALSE
+13;Bryozoa;Gymnolaemata;Bitectiporidae;Pentapora;spp.;-;110827;TRUE;FALSE;FALSE
 14;Bryozoa;Gymnolaemata;Phidoloporidae;Reteporella;spp.;-;110956;TRUE;FALSE;FALSE
 15;Annelida;Polychaeta;Nereididae;Neanthes rubicunda;;334107;129378;TRUE;FALSE;FALSE
 16;Chlorophyta;Ulvophyceae;Caulerpaceae;Caulerpa cylindracea;;660621;143816;TRUE;FALSE;FALSE
