@@ -566,9 +566,9 @@ min^-1";7;2.5;mean;0;range;135;300;;3;ex situ measurement;4;Explicit measurement
 550;583;Corallium rubrum;6;125416;;Age at maturity;19;Time;year;23;2;raw_value;;not specified;;;;5;in situ observation;4;Explicit category
 551;185;Eunicella singularis;2;125365;;Dispersal duration;0;No standard;No unit;;30;raw_value;;;;;"From resource 15: Planulae of both species have a pelagic larval duration of approximately 1?month (Martínez-Quintana et al., 2015; Theodor, 1967; Weinberg & Weinberg, 1979). Larval competence (i.e., period during which pelagic larvae are able to settle) is approximately 8?days for E. singularis and 20?days for C. rubrum (Zelli et al., 2020).";;;;
 552;584;Corallium rubrum;6;125416;;Age at maturity;19;Time;year;23;2;raw_value;;not specified;;;;5;in situ observation;4;Explicit category
-553;826;Corallium rubrum;6;125416;;Bioconstructional guild;NA;No standard;No unit;Observation field;Primary builder;;;;;;;5;in situ observation / specimen analysis ;2;Calculated from raw data (e.g. image) or inferred from text
-554;826;Corallium rubrum;6;125416;;Bioconstruction;NA;No standard;No unit;Observation field;TRUE;;;;;;;5;in situ observation / specimen analysis ;2;Calculated from raw data (e.g. image) or inferred from text
-555;826;Corallium rubrum;6;125416;;Bioerosion;NA;No standard;No unit;Observation field;FALSE;;;;;;;5;in situ observation / specimen analysis ;2;Calculated from raw data (e.g. image) or inferred from text
+553;826;Corallium rubrum;6;125416;;Bioconstructional guild;0;No standard;No unit;Observation field;Primary builder;;;;;;;5;in situ observation / specimen analysis ;2;Calculated from raw data (e.g. image) or inferred from text
+554;826;Corallium rubrum;6;125416;;Bioconstruction;0;No standard;No unit;Observation field;TRUE;;;;;;;5;in situ observation / specimen analysis ;2;Calculated from raw data (e.g. image) or inferred from text
+555;826;Corallium rubrum;6;125416;;Bioerosion;0;No standard;No unit;Observation field;FALSE;;;;;;;5;in situ observation / specimen analysis ;2;Calculated from raw data (e.g. image) or inferred from text
 556;616;Corallium rubrum;6;125416;;Biomass;10;Biomass;g;24;0.58;mean;;not specified;;12;Living biomass of colonies;3;ex situ measurement;4;Explicit measurement values
 557;617;Corallium rubrum;6;125416;;Biomass;10;Biomass;g;24;2.66;mean;;not specified;;14;Living biomass of colonies;3;ex situ measurement;4;Explicit measurement values
 558;618;Corallium rubrum;6;125416;;Biomass;10;Biomass;g;24;7.45;mean;;not specified;;11;Living biomass of colonies;3;ex situ measurement;4;Explicit measurement values
@@ -2637,21 +2637,21 @@ were observed. --- The authors did not observe variation in growth rate, but gro
 2620;221;Corallium rubrum;6;125416;;Fecundity;21;Mature gonads per polyp;No unit;20;2.8;mean;1.5;;;;;3;ex situ measurement;4;Explicit measurement value in text
 2621;221;Corallium rubrum;6;125416;;Fecundity;21;Mature gonads per polyp;No unit;20;7;maximum;;;;;;3;ex situ measurement;4;Explicit measurement value in text
 2622;771;Corallium rubrum;6;125416;;Feeding behaviour;NA;No standard;No unit;Observation field;Passive filter feeding;;;;;;C. rubrum is a characteristic suspension feeder in western Mediterranean;4;in situ experiment / in situ from proxy;4;Explicit measurement value, category or reference in text
-2623;585;Corallium rubrum;6;125416;;Female gamete size at maturity;13;Size;?m;20;98;mean;38;standard_deviation;;ND;;5;in situ observation;4;Explicit category
-2624;586;Corallium rubrum;6;125416;;Female gamete size at maturity;13;Size;?m;20;157;mean;54;standard_deviation;;ND;;5;in situ observation;4;Explicit category
-2625;587;Corallium rubrum;6;125416;;Female gamete size at maturity;13;Size;?m;20;366;mean;98;standard_deviation;;ND;;5;in situ observation;4;Explicit category
-2626;588;Corallium rubrum;6;125416;;Female gamete size at maturity;13;Size;?m;20;469;mean;88;standard_deviation;;ND;;5;in situ observation;4;Explicit category
-2627;589;Corallium rubrum;6;125416;;Female gamete size at maturity;13;Size;?m;20;542;mean;73;standard_deviation;;ND;;1;modeling/ equation;1;Extracted from plot
-2628;590;Corallium rubrum;6;125416;;Female gamete size at maturity;13;Size;?m;20;633;mean;60;standard_deviation;;ND;;5;in situ observation;4;Explicit category
-2629;591;Corallium rubrum;6;125416;;Female gamete size at maturity;13;Size;?m;20;496;raw_value;148;not specified;;ND;;1;modeling/ equation;1;Extracted from plot
-2630;592;Corallium rubrum;6;125416;;Female gamete size at maturity;13;Size;?m;20;0;raw_value;;not specified;;ND;;1;modeling/ equation;1;Extracted from plot
-2631;601;Corallium rubrum;6;125416;;Female gamete size at maturity;13;Size;?m;20;93;mean;38;standard_deviation;;ND;;5;in situ observation;4;Explicit category
-2632;602;Corallium rubrum;6;125416;;Female gamete size at maturity;13;Size;?m;20;156;mean;51;standard_deviation;;ND;;1;modeling/ equation;1;Extracted from plot
-2633;603;Corallium rubrum;6;125416;;Female gamete size at maturity;13;Size;?m;20;343;mean;78;standard_deviation;;ND;;5;in situ observation;4;Explicit category
-2634;604;Corallium rubrum;6;125416;;Female gamete size at maturity;13;Size;?m;20;475;mean;89;standard_deviation;;ND;;1;modeling/ equation;1;Extracted from plot
-2635;605;Corallium rubrum;6;125416;;Female gamete size at maturity;13;Size;?m;20;526;mean;114;standard_deviation;;ND;;1;modeling/ equation;1;Extracted from plot
-2636;606;Corallium rubrum;6;125416;;Female gamete size at maturity;13;Size;?m;20;590;mean;105.7;standard_deviation;;ND;;5;in situ observation;4;Explicit category
-2637;607;Corallium rubrum;6;125416;;Female gamete size at maturity;13;Size;?m;20;0;raw_value;;not specified;;ND;;1;modeling/ equation;1;Extracted from plot
+2623;585;Corallium rubrum;6;125416;;Female gamete size at maturity;36;Size;micron;20;98;mean;38;standard_deviation;;ND;;5;in situ observation;4;Explicit category
+2624;586;Corallium rubrum;6;125416;;Female gamete size at maturity;36;Size;micron;20;157;mean;54;standard_deviation;;ND;;5;in situ observation;4;Explicit category
+2625;587;Corallium rubrum;6;125416;;Female gamete size at maturity;36;Size;micron;20;366;mean;98;standard_deviation;;ND;;5;in situ observation;4;Explicit category
+2626;588;Corallium rubrum;6;125416;;Female gamete size at maturity;36;Size;micron;20;469;mean;88;standard_deviation;;ND;;5;in situ observation;4;Explicit category
+2627;589;Corallium rubrum;6;125416;;Female gamete size at maturity;36;Size;micron;20;542;mean;73;standard_deviation;;ND;;1;modeling/ equation;1;Extracted from plot
+2628;590;Corallium rubrum;6;125416;;Female gamete size at maturity;36;Size;micron;20;633;mean;60;standard_deviation;;ND;;5;in situ observation;4;Explicit category
+2629;591;Corallium rubrum;6;125416;;Female gamete size at maturity;36;Size;micron;20;496;raw_value;148;not specified;;ND;;1;modeling/ equation;1;Extracted from plot
+2630;592;Corallium rubrum;6;125416;;Female gamete size at maturity;36;Size;micron;20;0;raw_value;;not specified;;ND;;1;modeling/ equation;1;Extracted from plot
+2631;601;Corallium rubrum;6;125416;;Female gamete size at maturity;36;Size;micron;20;93;mean;38;standard_deviation;;ND;;5;in situ observation;4;Explicit category
+2632;602;Corallium rubrum;6;125416;;Female gamete size at maturity;36;Size;micron;20;156;mean;51;standard_deviation;;ND;;1;modeling/ equation;1;Extracted from plot
+2633;603;Corallium rubrum;6;125416;;Female gamete size at maturity;36;Size;micron;20;343;mean;78;standard_deviation;;ND;;5;in situ observation;4;Explicit category
+2634;604;Corallium rubrum;6;125416;;Female gamete size at maturity;36;Size;micron;20;475;mean;89;standard_deviation;;ND;;1;modeling/ equation;1;Extracted from plot
+2635;605;Corallium rubrum;6;125416;;Female gamete size at maturity;36;Size;micron;20;526;mean;114;standard_deviation;;ND;;1;modeling/ equation;1;Extracted from plot
+2636;606;Corallium rubrum;6;125416;;Female gamete size at maturity;36;Size;micron;20;590;mean;105.7;standard_deviation;;ND;;5;in situ observation;4;Explicit category
+2637;607;Corallium rubrum;6;125416;;Female gamete size at maturity;36;Size;micron;20;0;raw_value;;not specified;;ND;;1;modeling/ equation;1;Extracted from plot
 2638;601;Corallium rubrum;6;125416;;Gamete type;0;No standard;No unit;20;Isogamy;;;;;;"From original text: oocytes are rounded and light yellow, while male
 gonads are milky, elongated and irregularly shaped.";5;in situ observation;4;Explicit category
 2639;585;Corallium rubrum;6;125416;;Gamete type;NA;No standard;No unit;Microscopy;Oogamy;;;;;;Male and female polyps can be easily distinguished under a dissecting microscope (40, 60, 80 ×).According to Lacaze-Duthiers (1864) and Vighi (1972),oocytes are rounded and light yellow, while male gonads are milky, elongated and irregularly shaped.;3;ex situ measurement;3;Explicit average / range value / synonim in text
