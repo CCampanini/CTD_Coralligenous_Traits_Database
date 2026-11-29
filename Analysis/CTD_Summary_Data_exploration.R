@@ -450,8 +450,6 @@ ggplot(circles) +
 # another try
 # 
 
-library(dplyr)
-library(packcircles)
 
 # Pack circles within each category
 circles <- trait_freq_simplified_tree %>%
@@ -1203,7 +1201,7 @@ ggplot(
   theme_minimal() +
   labs(
     title = "Taxonomic representation in CTD measurements",
-    subtitle = "Labels shown only for taxa contributing ≥ 1.2% of all measurements"
+    subtitle = "Labels shown only for taxa contributing ≥ 1% of all measurements"
   )
 
 
@@ -1293,21 +1291,222 @@ source_summary %>%
     decimals = 0
   )
 
-library(gt)
+# HEATMAP
+# 
+## Heatmap with number of measurements (raw counts)
 
-source_summary %>%
-  gt(rowname_col = "type") %>%
-  tab_header(
-    title = md("**Source of terms**"),
-    subtitle = "Traits and modalities"
+trait_phylum_freq <- measurement %>%
+  select(observationID, trait) %>%
+  left_join(
+    observation %>%
+      select(observationID, taxonID),
+    by = "observationID"
   ) %>%
-  tab_options(
-    table.font.size = px(14),
-    heading.align = "center"
+  left_join(
+    taxa %>%
+      select(taxonID, phylum),
+    by = "taxonID"
   ) %>%
-  cols_align(
-    align = "center",
-    columns = everything()
+  left_join(
+    traits %>%
+      select(trait, traitCategory),
+    by = "trait"
   ) %>%
-  grand_summary_rows()
+  count(
+    traitCategory,
+    trait,
+    phylum,
+    name = "n_measurements"
+  )
 
+trait_order <- trait_freq %>%
+  arrange(desc(n_measurements)) %>%
+  pull(trait)
+
+trait_phylum_freq <- trait_phylum_freq %>%
+  mutate(
+    trait = factor(
+      trait,
+      levels = rev(trait_order)
+    )
+  )
+
+
+ggplot(
+  trait_phylum_freq,
+  aes(
+    x = phylum,
+    y = trait,
+    fill = n_measurements
+  )
+) +
+  geom_tile(
+    colour = "white"
+  ) +
+  facet_grid(
+    traitCategory ~ .,
+    scales = "free_y",
+    space = "free_y"
+  ) +
+  scale_fill_viridis_c(
+    trans = "sqrt",
+    option = "C"
+  ) +
+  theme_bw() +
+  theme(
+    axis.text.x = element_text(
+      angle = 45,
+      hjust = 1
+    ),
+    strip.text.y = element_text(
+      angle = 0,
+      face = "bold"
+    )
+  ) +
+  labs(
+    x = "Phylum",
+    y = NULL,
+    fill = "# measurements"
+  )
+
+
+## Heatmap with %
+## 
+trait_phylum_freq <- trait_phylum_freq %>%
+  group_by(trait) %>%
+  mutate(
+    perc_trait = 100 * n_measurements / sum(n_measurements)
+  ) %>%
+  ungroup()
+
+trait_phylum_freq %<>%
+  mutate(trait = 
+           case_when(
+             trait == "Body shape taxon-specific (categorical restricted)" ~ 
+               paste0("Body shape taxon-specific"),
+             trait == "Body shape verbatim (categorical unrestricted)" ~ 
+               paste0("Body shape verbatim"),
+             TRUE ~ trait
+           )
+  )
+
+trait_phylum_heatmap <- ggplot(
+  trait_phylum_freq,
+  aes(
+    x = phylum,
+    y = trait,
+    fill = perc_trait
+  )
+) +
+  geom_tile(colour = "white") +
+  facet_grid(
+    traitCategory ~ .,
+    scales = "free_y",
+    space = "free_y",
+    switch = "y"
+  ) +
+  scale_fill_viridis_c(
+    name = "% within trait"
+  )+
+  geom_text(
+    aes(
+      label = ifelse(
+        n_measurements > 0,
+        n_measurements,
+        ""
+      )
+    ),
+    size = 2.7
+  )+
+  scale_x_discrete(position = "top")+
+  theme(
+    axis.text.x.top = element_text(
+      angle = 45,
+      hjust = -0.1
+    ),
+    strip.placement = "outside",
+    strip.text.y.left = element_text(
+      angle = 0,
+      face = "bold",
+      hjust = 1
+    )
+  )+
+  xlab("Phylum")+
+  ylab("Trait")+
+  guides(fill = guide_legend(title = "Within trait coverage (%)",
+                             position = "bottom"))
+
+trait_phylum_heatmap
+
+ggsave(trait_phylum_heatmap,
+       filename = "trait_phylum_heatmap.png",
+       path = here("Output"),
+       dpi = 300, width = 7, height = 12)
+
+
+# Normalize measurements per 
+# 
+trait_phylum_freq <- measurement %>%
+  select(observationID, trait) %>%
+  left_join(
+    observation %>%
+      select(observationID, taxonID),
+    by = "observationID"
+  ) %>%
+  left_join(
+    taxa %>%
+      select(taxonID, phylum),
+    by = "taxonID"
+  ) %>%
+  left_join(
+    traits %>%
+      select(trait, traitCategory),
+    by = "trait"
+  ) %>%
+  count(
+    traitCategory,
+    trait,
+    phylum,
+    name = "n_measurements"
+  ) %>%
+  group_by(phylum) %>%
+  mutate(
+    perc_phylum = 100 * n_measurements / sum(n_measurements)
+  ) %>%
+  ungroup()
+
+ggplot(
+  trait_phylum_freq,
+  aes(
+    x = phylum,
+    y = trait,
+    fill = perc_phylum
+  )
+) +
+  geom_tile(
+    colour = "white"
+  ) +
+  facet_grid(
+    traitCategory ~ .,
+    scales = "free_y",
+    space = "free_y"
+  ) +
+  scale_fill_viridis_c(
+    option = "C",
+    name = "% within phylum"
+  ) +
+  theme_bw() +
+  theme(
+    axis.text.x = element_text(
+      angle = 45,
+      hjust = 1
+    ),
+    strip.text.y = element_text(
+      angle = 0,
+      face = "bold"
+    )
+  ) +
+  labs(
+    x = "Phylum",
+    y = NULL
+  )
