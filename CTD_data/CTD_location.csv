@@ -1,105 +1,103 @@
 locationID;location;latitude;longitude;meowEcoregion;ecoregionSensuNotarbartolo2010;country;isPresentCTD;isPresentBIO
 0;Global estimate;;;;;;TRUE;FALSE
-1;Els 3 frares;42.3376;3.2949;25035;Algero-Provencal;Spain;TRUE;FALSE
-2;El bau de fora;42.3429;3.2779;25035;Algero-Provencal;Spain;TRUE;FALSE
-3;El gat;42.2419;3.2841;25035;Algero-Provencal;Spain;TRUE;FALSE
-4;Bau Cap trencat;42.2378;3.2277;25035;Algero-Provencal;Spain;TRUE;FALSE
-5;Els forcats;42.3144;3.3186;25035;Algero-Provencal;Spain;TRUE;FALSE
-6;Massa d'Or;42.3197;3.3319;25035;Algero-Provencal;Spain;TRUE;FALSE
-7;Punta falconera;42.2376;3.2462;25035;Algero-Provencal;Spain;TRUE;FALSE
-8;Medallot, Medes islands;42.0517;3.2219;25035;Algero-Provencal;Spain;TRUE;FALSE
-9;Tascons, Medes islands;42.0422;3.2263;25035;Algero-Provencal;Spain;TRUE;FALSE
-10;Carall Bernat, Medes islands;42.042;3.2306;25035;Algero-Provencal;Spain;TRUE;FALSE
-11;Pedra de deu, Medes islands;;;25035;Algero-Provencal;Spain;TRUE;FALSE
-12;Pota de Llop, Medes islands;;;25035;Algero-Provencal;Spain;TRUE;FALSE
-13;Reina, Medes islands;;;25035;Algero-Provencal;Spain;TRUE;FALSE
-14;Tamariu Canyons, Costa Brava;;;25035;Algero-Provencal;Spain;TRUE;FALSE
-15;Columbretes islands;;;25035;Algero-Provencal;Spain;TRUE;FALSE
-16;Hormigón, Cabo de Palos;;;25035;Algero-Provencal;Spain;TRUE;FALSE
-17;Mosquito, Cabo de Palos;;;25035;Algero-Provencal;Spain;TRUE;FALSE
-18;Cala Bona, Cap de Creus;;;25035;Algero-Provencal;Spain;TRUE;FALSE
-19;La Reparada, Cap de Creus;;;25035;Algero-Provencal;Spain;TRUE;FALSE
-20;Rossinyol, Montgri;;;25035;Algero-Provencal;Spain;TRUE;FALSE
-21;Punta Salines, Montgri;;;25035;Algero-Provencal;Spain;TRUE;FALSE
-22;Arquets, Montgri;;;25035;Algero-Provencal;Spain;TRUE;FALSE
-23;Tarragona;;;25035;Algero-Provencal;Spain;TRUE;FALSE
-24;Gandia T74;;;25035;Algero-Provencal;Spain;TRUE;FALSE
-25;Gandia T52;;;25035;Algero-Provencal;Spain;TRUE;FALSE
-26;Gandia T57;;;25035;Algero-Provencal;Spain;TRUE;FALSE
-27;Valencia T5;;;25035;Algero-Provencal;Spain;TRUE;FALSE
-28;Hormiga;;;25035;Algero-Provencal;Spain;TRUE;FALSE
-29;Occhio di Dio, Tavolara Island, Sardinia;40.8963;9.7073;25035;Thyrrenian Sea;Italy;TRUE;FALSE
-30;Maledetti shoal, Ligurian Sea, Italy ;;;25035;Algero-Provencal;Italy;TRUE;FALSE
-31;Maledetti shoal R1, Ligurian Sea, Italy ;;;25035;Algero-Provencal;Italy;TRUE;FALSE
-32;Maledetti shoal R2, Ligurian Sea, Italy ;;;25035;Algero-Provencal;Italy;TRUE;FALSE
-33;Maledetti shoal R3, Ligurian Sea, Italy ;;;25035;Algero-Provencal;Italy;TRUE;FALSE
-34;Maledetti shoal R1, Ligurian Sea, Italy ;;;25035;Algero-Provencal;Italy;TRUE;FALSE
-35;Maledetti shoal R2, Ligurian Sea, Italy ;;;25035;Algero-Provencal;Italy;TRUE;FALSE
-36;Maledetti shoal R3, Ligurian Sea, Italy ;;;25035;Algero-Provencal;Italy;TRUE;FALSE
+1;Els 3 frares;42.3376;3.2949;25035;Algero-Provencal Basin;Spain;TRUE;FALSE
+2;El bau de fora;42.3429;3.2779;25035;Algero-Provencal Basin;Spain;TRUE;FALSE
+3;El gat;42.2419;3.2841;25035;Algero-Provencal Basin;Spain;TRUE;FALSE
+4;Bau Cap trencat;42.2378;3.2277;25035;Algero-Provencal Basin;Spain;TRUE;FALSE
+5;Els forcats;42.3144;3.3186;25035;Algero-Provencal Basin;Spain;TRUE;FALSE
+6;Massa d'Or;42.3197;3.3319;25035;Algero-Provencal Basin;Spain;TRUE;FALSE
+7;Punta falconera;42.2376;3.2462;25035;Algero-Provencal Basin;Spain;TRUE;FALSE
+8;Medallot, Medes islands;42.0517;3.2219;25035;Algero-Provencal Basin;Spain;TRUE;FALSE
+9;Tascons, Medes islands;42.0422;3.2263;25035;Algero-Provencal Basin;Spain;TRUE;FALSE
+10;Carall Bernat, Medes islands;42.042;3.2306;25035;Algero-Provencal Basin;Spain;TRUE;FALSE
+11;Pedra de deu, Medes islands;;;25035;Algero-Provencal Basin;Spain;TRUE;FALSE
+12;Pota de Llop, Medes islands;;;25035;Algero-Provencal Basin;Spain;TRUE;FALSE
+13;Reina, Medes islands;;;25035;Algero-Provencal Basin;Spain;TRUE;FALSE
+14;Tamariu Canyons, Costa Brava;;;25035;Algero-Provencal Basin;Spain;TRUE;FALSE
+15;Columbretes islands;;;25035;Algero-Provencal Basin;Spain;TRUE;FALSE
+16;Hormigón, Cabo de Palos;;;25035;Algero-Provencal Basin;Spain;TRUE;FALSE
+17;Mosquito, Cabo de Palos;;;25035;Algero-Provencal Basin;Spain;TRUE;FALSE
+18;Cala Bona, Cap de Creus;;;25035;Algero-Provencal Basin;Spain;TRUE;FALSE
+19;La Reparada, Cap de Creus;;;25035;Algero-Provencal Basin;Spain;TRUE;FALSE
+20;Rossinyol, Montgri;;;25035;Algero-Provencal Basin;Spain;TRUE;FALSE
+21;Punta Salines, Montgri;;;25035;Algero-Provencal Basin;Spain;TRUE;FALSE
+22;Arquets, Montgri;;;25035;Algero-Provencal Basin;Spain;TRUE;FALSE
+23;Tarragona;;;25035;Algero-Provencal Basin;Spain;TRUE;FALSE
+24;Gandia T74;;;25035;Algero-Provencal Basin;Spain;TRUE;FALSE
+25;Gandia T52;;;25035;Algero-Provencal Basin;Spain;TRUE;FALSE
+26;Gandia T57;;;25035;Algero-Provencal Basin;Spain;TRUE;FALSE
+27;Valencia T5;;;25035;Algero-Provencal Basin;Spain;TRUE;FALSE
+28;Hormiga;;;25035;Algero-Provencal Basin;Spain;TRUE;FALSE
+29;Occhio di Dio, Tavolara Island, Sardinia;40.8963;9.7073;25035;Tyrrhenian Sea;Italy;TRUE;FALSE
+30;Maledetti shoal, Ligurian Sea, Italy ;;;25035;Algero-Provencal Basin;Italy;TRUE;FALSE
+31;Maledetti shoal R1, Ligurian Sea, Italy ;;;25035;Algero-Provencal Basin;Italy;TRUE;FALSE
+32;Maledetti shoal R2, Ligurian Sea, Italy ;;;25035;Algero-Provencal Basin;Italy;TRUE;FALSE
+33;Maledetti shoal R3, Ligurian Sea, Italy ;;;25035;Algero-Provencal Basin;Italy;TRUE;FALSE
+34;Maledetti shoal R1, Ligurian Sea, Italy ;;;25035;Algero-Provencal Basin;Italy;TRUE;FALSE
+35;Maledetti shoal R2, Ligurian Sea, Italy ;;;25035;Algero-Provencal Basin;Italy;TRUE;FALSE
+36;Maledetti shoal R3, Ligurian Sea, Italy ;;;25035;Algero-Provencal Basin;Italy;TRUE;FALSE
 37;Gymnasium Cave, Plemmirio Marine Protected Area, SE Sicily;;;25034;Ionian Sea;Italy;TRUE;FALSE
-38;South side, Gallinara Island, Ligurian Sea, Italy;44.02379424;8.227156508;25035;Algero-Provencal;Italy;TRUE;FALSE
-39;Cala piccola, Argentario, Tuscany, Italy;42.4053;11.0561;25035;Thyrrenian Sea;Italy;TRUE;FALSE
-40;Asinara Island, Sardinia, Italy;41.134;8.29106;25035;Algero-Provencal;Italy;TRUE;FALSE
-41;Capraia, Tuscan Archipelago, Italy;43.0144;9.86828;25035;Thyrrenian Sea;Italy;TRUE;FALSE
-42;Isola Rossa, Costa Paradiso, NW Sardinia, Italy;41.1867;8.95867;25035;Thyrrenian Sea;Italy;TRUE;FALSE
-43;lo Scoglietto, Elba Island, Tuscan Archipelago, Italy;42.8299;10.3321;25035;Thyrrenian Sea;Italy;TRUE;FALSE
-44;Punta Gabbianara, Giglio Island, Tuscan Archipelago, Italy;42.367;10.93;25035;Thyrrenian Sea;Italy;TRUE;FALSE
-45;Gorgona Scalo, Gorgona Island, Tuscan Archipelago, Italy;43.4289;9.91068;25035;Thyrrenian Sea;Italy;TRUE;FALSE
-46;Livorno, Tuscany, Tyrrhenian Sea, Italy;43.4211;10.2893;25035;Thyrrenian Sea;Italy;TRUE;FALSE
-47;Montecristo Island, Tuscan Archipelago, Italy;42.3086;10.3513;25035;Thyrrenian Sea;Italy;TRUE;FALSE
-48;Scoglio del Catalano, Oristano, Sardinia, Italy;39.8833;8.27684;25035;Thyrrenian Sea;Italy;TRUE;FALSE
-49;Piombino, Tuscany, Tyrrhenian Sea, Italy;43.0289;10.4839;25035;Thyrrenian Sea;Italy;TRUE;FALSE
-50;Ponza Island, Pontine Islands, Tyrrhenian Sea, Italy;40.8578;12.9405;25035;Thyrrenian Sea;Italy;TRUE;FALSE
-51;Villasimius, Sardinia, Tyrrhenian Sea, Italy;39.0741;9.38202;25035;Thyrrenian Sea;Italy;TRUE;FALSE
-52;Strait of Messina, Italy;38.2013;15.5995;25035;Thyrrenian Sea;Italy;TRUE;FALSE
-53;Egadi Islands Marine Protected Area, Italy;37.9724;12.1991;25035;Thyrrenian Sea;Italy;TRUE;FALSE
+38;South side, Gallinara Island, Ligurian Sea, Italy;44.02379424;8.227156508;25035;Algero-Provencal Basin;Italy;TRUE;FALSE
+39;Cala piccola, Argentario, Tuscany, Italy;42.4053;11.0561;25035;Tyrrhenian Sea;Italy;TRUE;FALSE
+40;Asinara Island, Sardinia, Italy;41.134;8.29106;25035;Algero-Provencal Basin;Italy;TRUE;FALSE
+41;Capraia, Tuscan Archipelago, Italy;43.0144;9.86828;25035;Tyrrhenian Sea;Italy;TRUE;FALSE
+42;Isola Rossa, Costa Paradiso, NW Sardinia, Italy;41.1867;8.95867;25035;Tyrrhenian Sea;Italy;TRUE;FALSE
+43;lo Scoglietto, Elba Island, Tuscan Archipelago, Italy;42.8299;10.3321;25035;Tyrrhenian Sea;Italy;TRUE;FALSE
+44;Punta Gabbianara, Giglio Island, Tuscan Archipelago, Italy;42.367;10.93;25035;Tyrrhenian Sea;Italy;TRUE;FALSE
+45;Gorgona Scalo, Gorgona Island, Tuscan Archipelago, Italy;43.4289;9.91068;25035;Tyrrhenian Sea;Italy;TRUE;FALSE
+46;Livorno, Tuscany, Tyrrhenian Sea, Italy;43.4211;10.2893;25035;Tyrrhenian Sea;Italy;TRUE;FALSE
+47;Montecristo Island, Tuscan Archipelago, Italy;42.3086;10.3513;25035;Tyrrhenian Sea;Italy;TRUE;FALSE
+48;Scoglio del Catalano, Oristano, Sardinia, Italy;39.8833;8.27684;25035;Tyrrhenian Sea;Italy;TRUE;FALSE
+49;Piombino, Tuscany, Tyrrhenian Sea, Italy;43.0289;10.4839;25035;Tyrrhenian Sea;Italy;TRUE;FALSE
+50;Ponza Island, Pontine Islands, Tyrrhenian Sea, Italy;40.8578;12.9405;25035;Tyrrhenian Sea;Italy;TRUE;FALSE
+51;Villasimius, Sardinia, Tyrrhenian Sea, Italy;39.0741;9.38202;25035;Tyrrhenian Sea;Italy;TRUE;FALSE
+52;Strait of Messina, Italy;38.2013;15.5995;25035;Tyrrhenian Sea;Italy;TRUE;FALSE
+53;Egadi Islands Marine Protected Area, Italy;37.9724;12.1991;25035;Tyrrhenian Sea;Italy;TRUE;FALSE
 54;SW Fourni Island, Greece;37.3055;26.2433;25031;Aegean Sea;Greece;TRUE;FALSE
 55;Lachea Island, Marine Protected Area Isole Ciclopi, Sicily, Italy;37.5613;15.1515;20030;Adriatic Sea;Italy;TRUE;FALSE
 56;Sv. Nedjelja, Boka Kotorska Bay, Montenegro, Adriatic Sea;42.458;18.6755;20030;Adriatic Sea;Montenegro;TRUE;FALSE
-57;Punta del Faro, Portofino Promontory, Ligurian Sea, Italy;44.2987;9.219;25035;Thyrrenian Sea;Italy;TRUE;FALSE
-58;Harbour of Port Vendres, Port Vendres, NW Med, France;42.5213;3.1146;25035;Algero-Provencal;Italy;TRUE;FALSE
-59;Cap Béar, Port Vendres, NW Med, France;42.5156;3.1428;25035;Algero-Provencal;France;TRUE;FALSE
-60;île Grosse, Banyuls-sur-Mer, NW Med, France;42.482;3.137;25035;Algero-Provencal;France;TRUE;FALSE
-61;Cap Rédéris, Banyuls-sur-Mer, NW Med, France;42.465;3.1635;25035;Algero-Provencal;France;TRUE;FALSE
-62;Banyuls-sur-Mer, NW Med, France;42.4833;3.1346;25035;Algero-Provencal;France;TRUE;FALSE
-63;Cap Couronne, Côte Bleue, NW Med, France;43.3249;5.0541;25035;Algero-Provencal;France;TRUE;FALSE
-64;Lavéra, Côte Bleue, NW Med, France;43.38;4.9877;25035;Algero-Provencal;France;TRUE;FALSE
-65;Meloria Shoals, Area Marina Protetta Secche della Meloria, Livorno, Tuscany, Italy;43.5535;10.2481;25035;Thyrrenian Sea;Italy;TRUE;FALSE
-66;Calafuria, Livorno, Tuscany, Italy;43.4774;10.3199;25035;Thyrrenian Sea;Italy;TRUE;FALSE
-67;Tiboulen du Frioul, Frioul Archipelago, Marseille, France;43.27901403;5.286491089;25035;Algero-Provencal;France;FALSE;FALSE
-68;Riou Archipelago, Marseille, France;43.177778;5.397222;25035;Algero-Provencal;France;FALSE;FALSE
-69;Marine Natural Park of Cap Corse and Agriate (MNPCCA) ;42.8258;9.2972;25035;Thyrrenian Sea;France;TRUE;FALSE
-70;Scandola Nature Reserve (SNR);42.3549;8.5436;25035;Algero-Provencal;France;TRUE;FALSE
-71;Bonifacio Straits Nature Reserve (BNSR);41.3625;9.2326;25035;Thyrrenian Sea;France;TRUE;FALSE
+57;Punta del Faro, Portofino Promontory, Ligurian Sea, Italy;44.2987;9.219;25035;Tyrrhenian Sea;Italy;TRUE;FALSE
+58;Harbour of Port Vendres, Port Vendres, NW Med, France;42.5213;3.1146;25035;Algero-Provencal Basin;Italy;TRUE;FALSE
+59;Cap Béar, Port Vendres, NW Med, France;42.5156;3.1428;25035;Algero-Provencal Basin;France;TRUE;FALSE
+60;île Grosse, Banyuls-sur-Mer, NW Med, France;42.482;3.137;25035;Algero-Provencal Basin;France;TRUE;FALSE
+61;Cap Rédéris, Banyuls-sur-Mer, NW Med, France;42.465;3.1635;25035;Algero-Provencal Basin;France;TRUE;FALSE
+62;Banyuls-sur-Mer, NW Med, France;42.4833;3.1346;25035;Algero-Provencal Basin;France;TRUE;FALSE
+63;Cap Couronne, Côte Bleue, NW Med, France;43.3249;5.0541;25035;Algero-Provencal Basin;France;TRUE;FALSE
+64;Lavéra, Côte Bleue, NW Med, France;43.38;4.9877;25035;Algero-Provencal Basin;France;TRUE;FALSE
+65;Meloria Shoals, Area Marina Protetta Secche della Meloria, Livorno, Tuscany, Italy;43.5535;10.2481;25035;Tyrrhenian Sea;Italy;TRUE;FALSE
+66;Calafuria, Livorno, Tuscany, Italy;43.4774;10.3199;25035;Tyrrhenian Sea;Italy;TRUE;FALSE
+67;Tiboulen du Frioul, Frioul Archipelago, Marseille, France;43.27901403;5.286491089;25035;Algero-Provencal Basin;France;FALSE;FALSE
+68;Riou Archipelago, Marseille, France;43.177778;5.397222;25035;Algero-Provencal Basin;France;FALSE;FALSE
+69;Marine Natural Park of Cap Corse and Agriate (MNPCCA) ;42.8258;9.2972;25035;Tyrrhenian Sea;France;TRUE;FALSE
+70;Scandola Nature Reserve (SNR);42.3549;8.5436;25035;Algero-Provencal Basin;France;TRUE;FALSE
+71;Bonifacio Straits Nature Reserve (BNSR);41.3625;9.2326;25035;Tyrrhenian Sea;France;TRUE;FALSE
 72;Punta de Cerro Gordo, Gualchos-Castell de Ferro;36.7022;-3.3949;25036;Alboran Sea;Spain;TRUE;FALSE
 73;Benitez Beach, Ceuta, North Africa;35.8985;-5.3352;25036;Alboran Sea;Spain;TRUE;FALSE
-74;Illes Medes, Catalunya;42.0448;3.2249;25035;Algero-Provencal;Spain;TRUE;FALSE
-75;Tavolara, Punta Coda Cavallo Marine Protected Area (NE Sardinia, Italy);40.5256;9.4217;25035;Thyrrenian Sea;Italy;TRUE;FALSE
-76;Skomer Marine Nature Reserve Bull Hole site;51.4427;5.1839;20026;BLANK;United Kingdom;FALSE;FALSE
-77;Skomer Marine Nature Reserve Bernies Rock site;51.4465;5.1565;20026;BLANK;United Kingdom;FALSE;FALSE
-78;East Tennants Reef;50.391;2.523;20026;BLANK;United Kingdom;FALSE;FALSE
+74;Illes Medes, Catalunya;42.0448;3.2249;25035;Algero-Provencal Basin;Spain;TRUE;FALSE
+75;Tavolara, Punta Coda Cavallo Marine Protected Area (NE Sardinia, Italy);40.5256;9.4217;25035;Tyrrhenian Sea;Italy;TRUE;FALSE
+76;Tavolara-Punta Coda Cavallo;40.8932;9.7132;25035;Tyrrhenian Sea;Italy;TRUE;FALSE
 79;Riou Archipelago, Marseille, France;43.104;5.235;25035;Algero-Provencal Basin;France;TRUE;FALSE
 80;Medes Islands Marine Protected Area (NW);42.05;3.2166;25035;Algero-Provencal Basin;Spain;TRUE;FALSE
 81;Marzamemi village (SW Sicily, Italy);36.7277;15.1652;25034;Ionian Sea;Italy;TRUE;FALSE
-82;Isuelina, Portofino Marine Protected Area, Ligurian Sea;44.3218;9.1462;25035;Thyrrenian Sea;Italy;TRUE;FALSE
-83;Santo Stefano Shoal;43.8361;7.9293;25035;Thyrrenian Sea;Italy;TRUE;FALSE
-84;Bogliasco, Ligurian Sea;44.3759;9.0661;25035;Thyrrenian Sea;Italy;TRUE;FALSE
-85;Punta Manara;44.2474;9.4052;25035;Thyrrenian Sea;Italy;TRUE;FALSE
+82;Isuelina, Portofino Marine Protected Area, Ligurian Sea;44.3218;9.1462;25035;Tyrrhenian Sea;Italy;TRUE;FALSE
+83;Santo Stefano Shoal;43.8361;7.9293;25035;Tyrrhenian Sea;Italy;TRUE;FALSE
+84;Bogliasco, Ligurian Sea;44.3759;9.0661;25035;Tyrrhenian Sea;Italy;TRUE;FALSE
+85;Punta Manara;44.2474;9.4052;25035;Tyrrhenian Sea;Italy;TRUE;FALSE
 86;Porto Cesareo MPA, Ionian Sea;40.2132;17.8689;25034;Ionian Sea;Italy;TRUE;FALSE
-87;Calafuria, Ligurian Sea;43.4664;10.3216;25035;Thyrrenian Sea;Italy;TRUE;FALSE
+87;Calafuria, Ligurian Sea;43.4664;10.3216;25035;Tyrrhenian Sea;Italy;TRUE;FALSE
 88;Palazzu, Scandola MPA, Corsica;42.3805;8.5527;25035;Algero-Provencal Basin;France;TRUE;FALSE
 89;Baja Casju, Scandola MPA, Corsica;42.3443;8.5513;25035;Algero-Provencal Basin;France;TRUE;FALSE
 90;Punta Muchillina, Scandola MPA, Corsica;42.3356;8.5515;25035;Algero-Provencal Basin;France;TRUE;FALSE
 91;Palazzinu, Scandola MPA, Corsica;42.3794;8.5533;25035;Algero-Provencal Basin;France;TRUE;FALSE
 92;Aegadian Archipelago, NW of Levanzo;38.016;12.2403;25034;Ionian Sea;Italy;FALSE;FALSE
-93;SE coast of Spain;38.439287;-0.32353;25035;NW Mediterranean ;Spain;TRUE;FALSE
-94;Cap de Creus;42.32;3.326111;25035;Algero-Provencal;Spain;FALSE;FALSE
-95;Jarre, Marseille, France;43.196389;5.3625;25035;NW Mediterranean ;France;FALSE;FALSE
-96;Castelvieille, Marseille, France;43.200278;5.494167;25035;NW Mediterranean ;France;FALSE;FALSE
-97;Pharillons, Marseille, France;43.2075;5.338333;25035;NW Mediterranean ;France;FALSE;FALSE
-98;Imbuttu, Scandola, France;42.378056;8.551389;25035;NW Mediterranean ;France;FALSE;FALSE
-99;Palazzinu, Scandola, France;42.38;8.55;25035;NW Mediterranean ;France;FALSE;FALSE
-100;Gargallu, Scandola, France;42.3725;8.534722;25035;NW Mediterranean ;France;FALSE;FALSE
+93;SE coast of Spain;38.439287;-0.32353;25035;Algero-Provencal Basin;Spain;TRUE;FALSE
+94;Cap de Creus;42.32;3.326111;25035;Algero-Provencal Basin;Spain;FALSE;FALSE
+95;Jarre, Marseille, France;43.196389;5.3625;25035;Algero-Provencal Basin;France;FALSE;FALSE
+96;Castelvieille, Marseille, France;43.200278;5.494167;25035;Algero-Provencal Basin;France;FALSE;FALSE
+97;Pharillons, Marseille, France;43.2075;5.338333;25035;Algero-Provencal Basin;France;FALSE;FALSE
+98;Imbuttu, Scandola, France;42.378056;8.551389;25035;Algero-Provencal Basin;France;FALSE;FALSE
+99;Palazzinu, Scandola, France;42.38;8.55;25035;Algero-Provencal Basin;France;FALSE;FALSE
+100;Gargallu, Scandola, France;42.3725;8.534722;25035;Algero-Provencal Basin;France;FALSE;FALSE
 101;Mana, Kornati, Croatia;43.800278;15.266389;20030;CE Adriatic Sea;Croatia;FALSE;FALSE
 102;Balun, Kornati, Croatia;43.803889;15.255;20030;CE Adriatic Sea;Croatia;FALSE;FALSE
 103;Obrucan, Kornati, Croatia;43.836389;15.22;20030;CE Adriatic Sea;Croatia;FALSE;FALSE
@@ -113,33 +111,33 @@ locationID;location;latitude;longitude;meowEcoregion;ecoregionSensuNotarbartolo2
 111;Spilia, Chalkidiki, Greece;39.943889;23.958611;25031;Aegean Sea;Greece;FALSE;FALSE
 112;Kalloni, Lesvos, Greece;39.079444;26.090278;25031;Aegean Sea;Greece;FALSE;FALSE
 113;Palios, Lesvos, Greece;39.328333;26.436111;25031;Aegean Sea;Greece;FALSE;FALSE
-114;Prvic, Croatia;44.886667;14.836944;;CE Adriatic Sea;Croatia;FALSE;FALSE
+114;Prvic, Croatia;44.886667;14.836944;20030;CE Adriatic Sea;Croatia;FALSE;FALSE
 115;Cutin Mali, Croatia;44.724722;14.493333;20030;CE Adriatic Sea;Croatia;FALSE;FALSE
 116;Lun, Croatia;44.704167;14.733889;20030;CE Adriatic Sea;Croatia;FALSE;FALSE
 117;Mulo, Croatia;43.513333;15.918611;20030;CE Adriatic Sea;Croatia;FALSE;FALSE
-118;Cerbère-Banyuls Reserve, France;42.471667;3.164722;25035;Western Mediterranean;France;FALSE;FALSE
-119;Calanques National Park, France;43.209444;5.449167;25035;Western Mediterranean;France;FALSE;FALSE
-120;Maire island, Marseille, France;43.2104;5.3412;25035;Western Mediterranean;France;FALSE;FALSE
-121;Ile Plane, Marseille, France;43.1878;5.3825;25035;Western Mediterranean;France;FALSE;FALSE
-122;Ile Moyade, Marseille, France;43.1766;5.37118;25035;Western Mediterranean;France;FALSE;FALSE
-123;Ile Riou, Grotte Sud, Marseille, France;43.1778;5.3972;25035;Western Mediterranean;France;FALSE;FALSE
-124;Imperial du Milieu, Marseille, France;43.1713;5.3937;25035;Western Mediterranean;France;FALSE;FALSE
-125;Pointe Caramasaigne, Marseille, France;43.1735;5.3986;25035;Western Mediterranean;France;FALSE;FALSE
-126;Grand Conglue, Marseille, France;43.176;5.3999;25035;Western Mediterranean;France;FALSE;FALSE
-127;Petit Conglue, Marseille, France;43.1789;5.3967;25035;Western Mediterranean;France;FALSE;FALSE
-128;Marine Reserve Carry-le-Rouet, France;43.3266;5.161;25035;Western Mediterranean;France;FALSE;FALSE
-129;Cap de Creus, Spain;42.3179;3.3219;25035;Western Mediterranean;Spain;FALSE;FALSE
-130;Elba Island, Tuscany, Tyrrhenian Sea, Italy;42.75;10.4;25035;Western Mediterranean;Italy;TRUE;FALSE
-131;Palinuro, Tyrrhenian Sea, Italy;40.033333;15.266667;25035;Western Mediterranean;Italy;TRUE;FALSE
-132;Scilla, Calabria, Tyrrhenian Sea, Italy;38.257;15.7187;25035;Western Mediterranean;Italy;TRUE;FALSE
-133;Genova, Liguria, Ligurian Sea, Italy;;;25035;Western Mediterranean;Italy;TRUE;FALSE
-134;Pantelleria Island, Sicily, Italy;;;25034;;Italy;TRUE;FALSE
+118;Cerbère-Banyuls Reserve, France;42.471667;3.164722;25035;Algero-Provencal Basin;France;FALSE;FALSE
+119;Calanques National Park, France;43.209444;5.449167;25035;Algero-Provencal Basin;France;FALSE;FALSE
+120;Maire island, Marseille, France;43.2104;5.3412;25035;Algero-Provencal Basin;France;FALSE;FALSE
+121;Ile Plane, Marseille, France;43.1878;5.3825;25035;Algero-Provencal Basin;France;FALSE;FALSE
+122;Ile Moyade, Marseille, France;43.1766;5.37118;25035;Algero-Provencal Basin;France;FALSE;FALSE
+123;Ile Riou, Grotte Sud, Marseille, France;43.1778;5.3972;25035;Algero-Provencal Basin;France;FALSE;FALSE
+124;Imperial du Milieu, Marseille, France;43.1713;5.3937;25035;Algero-Provencal Basin;France;FALSE;FALSE
+125;Pointe Caramasaigne, Marseille, France;43.1735;5.3986;25035;Algero-Provencal Basin;France;FALSE;FALSE
+126;Grand Conglue, Marseille, France;43.176;5.3999;25035;Algero-Provencal Basin;France;FALSE;FALSE
+127;Petit Conglue, Marseille, France;43.1789;5.3967;25035;Algero-Provencal Basin;France;FALSE;FALSE
+128;Marine Reserve Carry-le-Rouet, France;43.3266;5.161;25035;Algero-Provencal Basin;France;FALSE;FALSE
+129;Cap de Creus, Spain;42.3179;3.3219;25035;Algero-Provencal Basin;Spain;FALSE;FALSE
+130;Elba Island, Tuscany, Tyrrhenian Sea, Italy;42.75;10.4;25035;Tyrrhenian Sea;Italy;TRUE;FALSE
+131;Palinuro, Tyrrhenian Sea, Italy;40.033333;15.266667;25035;Tyrrhenian Sea;Italy;TRUE;FALSE
+132;Scilla, Calabria, Tyrrhenian Sea, Italy;38.257;15.7187;25035;Tyrrhenian Sea;Italy;TRUE;FALSE
+133;Genova, Liguria, Ligurian Sea, Italy;;;25035;Tyrrhenian Sea;Italy;TRUE;FALSE
+134;Pantelleria Island, Sicily, Italy;;;25034;Tunisian Plateau - Gulf of Sidra;Italy;TRUE;FALSE
 135;Kassandra, Chalkidiki Peninsula, Greece;39.9801;23.6776;25031;Aegean Sea;Greece;TRUE;FALSE
 136;Praia a Mare, Mar Grande of Taranto;40.432222;17.238611;25034;Ionian Sea;Italy;TRUE;FALSE
-137;Portofino Promontory, Ligurian Sea, Italy;44.309353;9.176017;25035;Thyrrenian Sea;Italy;TRUE;FALSE
-138;Costacuti Shoal, Latium, Tyrrhenian Sea, Italy;41.365144;12.627812;25035;Thyrrenian Sea;Italy;TRUE;FALSE
-139;Mortoriotto site, Portorotondo, Sardinia, Italy;41.08714368;9.623073925;25035;Thyrrenian Sea;Italy;TRUE;FALSE
-140;Ustica Island, Sicily, Italy;38.69512947;13.18126605;25035;Thyrrenian Sea;Italy;TRUE;FALSE
-141;NW cliff of Tino Island, Liguria, Italy;44.028941;9.84732;25035;Thyrrenian Sea;Italy;TRUE;FALSE
+137;Portofino Promontory, Ligurian Sea, Italy;44.309353;9.176017;25035;Tyrrhenian Sea;Italy;TRUE;FALSE
+138;Costacuti Shoal, Latium, Tyrrhenian Sea, Italy;41.365144;12.627812;25035;Tyrrhenian Sea;Italy;TRUE;FALSE
+139;Mortoriotto site, Portorotondo, Sardinia, Italy;41.08714368;9.623073925;25035;Tyrrhenian Sea;Italy;TRUE;FALSE
+140;Ustica Island, Sicily, Italy;38.69512947;13.18126605;25035;Tyrrhenian Sea;Italy;TRUE;FALSE
+141;NW cliff of Tino Island, Liguria, Italy;44.028941;9.84732;25035;Tyrrhenian Sea;Italy;TRUE;FALSE
 142;Grmac, Velebit Channel, Croatia;44.87930045;14.89250576;20030;Adriatic Sea;Croatia;TRUE;FALSE
-143;Illa Grossa Bay, Columbretes Island, Spain;39.897083;0.6869;25035;Algero-Provencal;Spain;TRUE;FALSE
+143;Illa Grossa Bay, Columbretes Island, Spain;39.897083;0.6869;25035;Algero-Provencal Basin;Spain;TRUE;FALSE
